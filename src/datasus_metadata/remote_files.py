@@ -26,7 +26,7 @@ class DataPartition:
             case _:
                 partition = ""
         if subpartition := self.subpartition:
-            partition += f"-{subpartition}"
+            partition = f"{partition}-{subpartition}" if partition else subpartition
         return partition.lower()
 
 
@@ -103,6 +103,14 @@ def _parse_uf_filename(m: re.Match) -> dict:
     }
 
 
+def _parse_any_filename(m: re.Match) -> dict:
+    # Sem UF, ano ou mês no nome: o nome sem extensão (em minúsculas) é a
+    # subpartição, que o datasus-fetcher chama de `version`.
+    return {
+        "subpartition": m.group(1),
+    }
+
+
 def _parse_uf_year2_month_filename_sia_pa(m: re.Match) -> dict:
     uf = m.group(1)
     year_ = m.group(2)
@@ -150,6 +158,8 @@ def parse_filename(m: re.Match, pattern: str) -> dict:
             return _parse_uf_year_filename(m)
         case meta.uf_cnv_pattern:
             return _parse_uf_filename(m)
+        case meta.any_pattern:
+            return _parse_any_filename(m)
         case "base_territorial":
             return {}
         case _:
