@@ -163,7 +163,7 @@ def update_index(metadata_dir_path: Path):
         data = load_json(metadata_filepath)
         n_files = len(data)
         total_size = sum(file["size"] for file in data)
-        latest_update = max(file["datetime"] for file in data)
+        latest_update = max((file["datetime"] for file in data), default=None)
         metadata_index["documentation"][slug] = {
             "source_name": source_name,
             "n_files": n_files,
@@ -177,7 +177,7 @@ def update_index(metadata_dir_path: Path):
         data = load_json(metadata_filepath)
         n_files = len(data)
         total_size = sum(file["size"] for file in data)
-        latest_update = max(file["datetime"] for file in data)
+        latest_update = max((file["datetime"] for file in data), default=None)
         metadata_index["auxiliary"][slug] = {
             "source_name": source_name,
             "n_files": n_files,
