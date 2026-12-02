@@ -1,0 +1,32 @@
+# Chama o workflow de testes compartilhado (Quantilica/.github). O que é próprio
+# deste repositório fica em `with:`; o resto (matriz reduzida no push/PR e completa
+# na tag e no agendamento, cache do uv, zizmor) vive lá.
+name: Test
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+    paths-ignore: ["*.md", "LICENSE", "metadata/**"]
+  pull_request:
+    branches: [main]
+    paths-ignore: ["*.md", "LICENSE", "metadata/**"]
+  schedule:
+    - cron: "50 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
+jobs:
+  test:
+    uses: Quantilica/.github/.github/workflows/python-tests.yml@abedfb203a67d1cd04d82e78224b745a11b80db9 # python-tests.yml do Quantilica/.github
+    with:
+      python-versions: '["3.12","3.13","3.14"]'
+      python-versions-quick: '["3.12","3.13"]'
+      coverage: false
+      pyright: "off"
