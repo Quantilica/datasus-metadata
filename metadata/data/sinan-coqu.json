@@ -272,9 +272,9 @@
  {
   "filename": "COQUBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/COQUBR25.dbc",
-  "datetime": "2026-10-23T12:44:00",
+  "datetime": "2026-11-30T15:25:00",
   "extension": "dbc",
-  "size": 925351,
+  "size": 928019,
   "dataset": "sinan-coqu",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "COQUBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/COQUBR26.dbc",
-  "datetime": "2026-10-29T10:47:00",
+  "datetime": "2026-11-30T15:25:00",
   "extension": "dbc",
-  "size": 207810,
+  "size": 218381,
   "dataset": "sinan-coqu",
   "partition": {
    "uf": "br",

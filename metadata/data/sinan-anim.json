@@ -272,9 +272,9 @@
  {
   "filename": "ANIMBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/ANIMBR25.dbc",
-  "datetime": "2026-10-29T08:58:00",
+  "datetime": "2026-12-01T07:44:00",
   "extension": "dbc",
-  "size": 15238653,
+  "size": 15215449,
   "dataset": "sinan-anim",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "ANIMBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/ANIMBR26.dbc",
-  "datetime": "2026-10-29T08:58:00",
+  "datetime": "2026-12-01T07:44:00",
   "extension": "dbc",
-  "size": 12283199,
+  "size": 13072437,
   "dataset": "sinan-anim",
   "partition": {
    "uf": "br",

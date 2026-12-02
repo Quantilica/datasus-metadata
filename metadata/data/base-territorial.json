@@ -268,5 +268,50 @@
    "subpartition": null
   },
   "preliminary": false
+ },
+ {
+  "filename": "02-base_territorial_fev26.zip",
+  "full_path": "/territorio/tabelas/2026/02-base_territorial_fev26.zip",
+  "datetime": "2026-02-23T07:28:00",
+  "extension": "zip",
+  "size": 1733670,
+  "dataset": "base-territorial",
+  "partition": {
+   "uf": null,
+   "year": null,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "04-base_territorial_abr26.zip",
+  "full_path": "/territorio/tabelas/2026/04-base_territorial_abr26.zip",
+  "datetime": "2026-04-27T16:34:00",
+  "extension": "zip",
+  "size": 1730744,
+  "dataset": "base-territorial",
+  "partition": {
+   "uf": null,
+   "year": null,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "06-base_territorial_jun26.zip",
+  "full_path": "/territorio/tabelas/2026/06-base_territorial_jun26.zip",
+  "datetime": "2026-06-24T10:46:00",
+  "extension": "zip",
+  "size": 1766516,
+  "dataset": "base-territorial",
+  "partition": {
+   "uf": null,
+   "year": null,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": false
  }
 ]

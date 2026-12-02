@@ -272,9 +272,9 @@
  {
   "filename": "DIFTBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/DIFTBR25.dbc",
-  "datetime": "2026-10-23T12:44:00",
+  "datetime": "2026-11-30T15:25:00",
   "extension": "dbc",
-  "size": 6466,
+  "size": 6471,
   "dataset": "sinan-dift",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "DIFTBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/DIFTBR26.dbc",
-  "datetime": "2026-10-29T10:49:00",
+  "datetime": "2026-11-30T15:25:00",
   "extension": "dbc",
-  "size": 5213,
+  "size": 5363,
   "dataset": "sinan-dift",
   "partition": {
    "uf": "br",
