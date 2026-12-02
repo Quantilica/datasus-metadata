@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # Diretório absoluto onde este script está localizado
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -8,7 +9,7 @@ SERVICE_NAME="datasus-metadata"
 # ==============================================================================
 # MODO DE INSTALAÇÃO: Executado com './cron-update.sh install'
 # ==============================================================================
-if [ "$1" == "install" ]; then
+if [ "${1:-}" == "install" ]; then
     echo "⚙️  Instalando timer systemd para rodar este script..."
 
     SYSTEMD_USER_DIR="${HOME}/.config/systemd/user"
@@ -60,18 +61,46 @@ fi
 # Entra na pasta do repositório
 cd "$REPO_DIR" || exit 1
 
-echo "[$(date -u +'%Y-%m-%dT%H:%M:%SZ')] Iniciando atualização..."
+log() { echo "[$(date -u +'%Y-%m-%dT%H:%M:%SZ')] $*"; }
 
-# Se você estiver usando o 'uv' do ecossistema Quantilica, pode alterar para:
-uv run python update-metadata.py
-# python3 update-metadata.py
+# Volta metadata/ ao último commit: nada parcial fica para a próxima execução.
+descartar() {
+    git checkout -q -- metadata
+    git clean -qfd -- metadata
+}
 
-# Faz commit e push se houver alterações
-if [[ -n $(git status -s) ]]; then
-    git add .
-    git commit -m "chore: atualiza metadados do DATASUS - $(date +'%Y-%m-%d')"
-    git push
-    echo "[$(date -u +'%Y-%m-%dT%H:%M:%SZ')] Atualização concluída e enviada ao remote."
-else
-    echo "[$(date -u +'%Y-%m-%dT%H:%M:%SZ')] Nenhuma alteração detectada nos metadados."
+# Envia commits que ficaram sem push (inclusive de uma noite anterior em que o push falhou).
+enviar_pendentes() {
+    if [ -n "$(git log --oneline '@{u}..HEAD' 2>/dev/null)" ]; then
+        git push -q
+        log "Commits pendentes enviados ao remote."
+    fi
+}
+
+log "Iniciando atualização..."
+
+# Qualquer erro (FTP fora do ar, listagem que quebra o índice) encerra com código diferente
+# de zero, sem commit: o systemd registra a falha em vez de "Finished".
+if ! uv run python update-metadata.py; then
+    log "ERRO: a atualização falhou; metadata/ descartado, nada publicado."
+    descartar
+    exit 1
 fi
+
+if [ -z "$(git status --porcelain -- metadata)" ]; then
+    log "Nenhuma alteração detectada nos metadados."
+    enviar_pendentes
+    exit 0
+fi
+
+# Recusa publicar listas que zeraram ou encolheram demais (listagem incompleta do FTP).
+if ! uv run python -m datasus_metadata.guarda; then
+    log "ERRO: guarda recusou a atualização; metadata/ descartado, nada publicado."
+    descartar
+    exit 1
+fi
+
+git add -- metadata
+git commit -q -m "chore: atualiza metadados do DATASUS - $(date +'%Y-%m-%d')"
+enviar_pendentes
+log "Atualização concluída e enviada ao remote."
