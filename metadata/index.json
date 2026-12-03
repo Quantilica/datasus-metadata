@@ -712,13 +712,13 @@
    "name": "Febre de Chikungunya",
    "source": "sinan",
    "n_files": 13,
-   "total_size": 100446324,
+   "total_size": 100918315,
    "partition_n_ufs": 1,
    "partition_period_start": "2014",
    "partition_period_end": "2026",
    "partition_n_periods": 13,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-11-23T12:07:00"
+   "latest_update": "2026-12-01T16:51:00"
   },
   "sinan-cole": {
    "name": "Cólera",
@@ -748,13 +748,13 @@
    "name": "Dengue",
    "source": "sinan",
    "n_files": 27,
-   "total_size": 1077324105,
+   "total_size": 1078149480,
    "partition_n_ufs": 1,
    "partition_period_start": "2000",
    "partition_period_end": "2026",
    "partition_n_periods": 27,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-11-23T12:07:00"
+   "latest_update": "2026-12-01T16:53:00"
   },
   "sinan-derm": {
    "name": "Dermatoses ocupacionais",
@@ -1227,14 +1227,14 @@
   "sinan-tube": {
    "name": "Tuberculose",
    "source": "sinan",
-   "n_files": 25,
-   "total_size": 113259258,
+   "n_files": 26,
+   "total_size": 117155763,
    "partition_n_ufs": 1,
    "partition_period_start": "2001",
-   "partition_period_end": "2025",
-   "partition_n_periods": 25,
+   "partition_period_end": "2026",
+   "partition_n_periods": 26,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-05-07T16:08:00"
+   "latest_update": "2026-12-02T10:41:00"
   },
   "sinan-varc": {
    "name": "Varicela",
@@ -1264,13 +1264,13 @@
    "name": "Zika Vírus",
    "source": "sinan",
    "n_files": 12,
-   "total_size": 14206650,
+   "total_size": 14207411,
    "partition_n_ufs": 1,
    "partition_period_start": "2015",
    "partition_period_end": "2026",
    "partition_n_periods": 12,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-11-18T14:19:00"
+   "latest_update": "2026-12-01T16:54:00"
   },
   "sinasc-dn": {
    "name": "Declarações de nascidos vivos",

@@ -287,9 +287,9 @@
  {
   "filename": "TUBEBR20.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/TUBEBR20.dbc",
-  "datetime": "2026-05-07T16:08:00",
+  "datetime": "2026-12-02T10:40:00",
   "extension": "dbc",
-  "size": 4732006,
+  "size": 4813514,
   "dataset": "sinan-tube",
   "partition": {
    "uf": "br",
@@ -302,9 +302,9 @@
  {
   "filename": "TUBEBR21.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/TUBEBR21.dbc",
-  "datetime": "2026-05-07T16:08:00",
+  "datetime": "2026-12-02T10:41:00",
   "extension": "dbc",
-  "size": 5035428,
+  "size": 5111823,
   "dataset": "sinan-tube",
   "partition": {
    "uf": "br",
@@ -317,9 +317,9 @@
  {
   "filename": "TUBEBR22.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/TUBEBR22.dbc",
-  "datetime": "2026-05-07T16:08:00",
+  "datetime": "2026-12-02T10:41:00",
   "extension": "dbc",
-  "size": 5691427,
+  "size": 5777292,
   "dataset": "sinan-tube",
   "partition": {
    "uf": "br",
@@ -332,9 +332,9 @@
  {
   "filename": "TUBEBR23.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/TUBEBR23.dbc",
-  "datetime": "2026-05-07T16:08:00",
+  "datetime": "2026-12-02T10:41:00",
   "extension": "dbc",
-  "size": 5969498,
+  "size": 6111428,
   "dataset": "sinan-tube",
   "partition": {
    "uf": "br",
@@ -347,9 +347,9 @@
  {
   "filename": "TUBEBR24.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/TUBEBR24.dbc",
-  "datetime": "2026-05-07T16:08:00",
+  "datetime": "2026-12-02T10:41:00",
   "extension": "dbc",
-  "size": 6118830,
+  "size": 6277219,
   "dataset": "sinan-tube",
   "partition": {
    "uf": "br",
@@ -362,13 +362,28 @@
  {
   "filename": "TUBEBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/TUBEBR25.dbc",
-  "datetime": "2026-05-07T16:08:00",
+  "datetime": "2026-12-02T10:41:00",
   "extension": "dbc",
-  "size": 5831495,
+  "size": 6290607,
   "dataset": "sinan-tube",
   "partition": {
    "uf": "br",
    "year": 2025,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": true
+ },
+ {
+  "filename": "TUBEBR26.dbc",
+  "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/TUBEBR26.dbc",
+  "datetime": "2026-12-02T10:41:00",
+  "extension": "dbc",
+  "size": 2893306,
+  "dataset": "sinan-tube",
+  "partition": {
+   "uf": "br",
+   "year": 2026,
    "month": null,
    "subpartition": null
   },
