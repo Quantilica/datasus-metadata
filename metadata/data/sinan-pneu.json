@@ -257,9 +257,9 @@
  {
   "filename": "PNEUBR23.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/PNEUBR23.dbc",
-  "datetime": "2026-09-02T10:19:00",
+  "datetime": "2026-11-30T15:35:00",
   "extension": "dbc",
-  "size": 28002,
+  "size": 28010,
   "dataset": "sinan-pneu",
   "partition": {
    "uf": "br",
@@ -272,9 +272,9 @@
  {
   "filename": "PNEUBR24.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/PNEUBR24.dbc",
-  "datetime": "2026-09-02T10:19:00",
+  "datetime": "2026-11-30T15:35:00",
   "extension": "dbc",
-  "size": 24704,
+  "size": 24916,
   "dataset": "sinan-pneu",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "PNEUBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/PNEUBR25.dbc",
-  "datetime": "2026-09-02T10:19:00",
+  "datetime": "2026-11-30T15:35:00",
   "extension": "dbc",
-  "size": 29757,
+  "size": 29667,
   "dataset": "sinan-pneu",
   "partition": {
    "uf": "br",
@@ -302,9 +302,9 @@
  {
   "filename": "PNEUBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/PNEUBR26.dbc",
-  "datetime": "2026-09-02T10:19:00",
+  "datetime": "2026-11-30T15:35:00",
   "extension": "dbc",
-  "size": 17560,
+  "size": 25595,
   "dataset": "sinan-pneu",
   "partition": {
    "uf": "br",

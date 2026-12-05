@@ -257,7 +257,7 @@
  {
   "filename": "ACBIBR23.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/ACBIBR23.dbc",
-  "datetime": "2026-10-23T18:17:00",
+  "datetime": "2026-12-01T15:07:00",
   "extension": "dbc",
   "size": 4126840,
   "dataset": "sinan-acbi",
@@ -272,9 +272,9 @@
  {
   "filename": "ACBIBR24.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/ACBIBR24.dbc",
-  "datetime": "2026-10-23T18:17:00",
+  "datetime": "2026-12-01T12:01:00",
   "extension": "dbc",
-  "size": 4623948,
+  "size": 4630038,
   "dataset": "sinan-acbi",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "ACBIBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/ACBIBR25.dbc",
-  "datetime": "2026-10-23T18:17:00",
+  "datetime": "2026-12-01T12:01:00",
   "extension": "dbc",
-  "size": 5229383,
+  "size": 5243390,
   "dataset": "sinan-acbi",
   "partition": {
    "uf": "br",
@@ -302,9 +302,9 @@
  {
   "filename": "ACBIBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/ACBIBR26.dbc",
-  "datetime": "2026-10-23T18:17:00",
+  "datetime": "2026-12-01T12:01:00",
   "extension": "dbc",
-  "size": 3759084,
+  "size": 4285416,
   "dataset": "sinan-acbi",
   "partition": {
    "uf": "br",

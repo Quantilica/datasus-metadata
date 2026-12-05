@@ -604,13 +604,13 @@
    "name": "Acidente de trabalho com material biológico",
    "source": "sinan",
    "n_files": 21,
-   "total_size": 57515942,
+   "total_size": 58062371,
    "partition_n_ufs": 1,
    "partition_period_start": "2006",
    "partition_period_end": "2026",
    "partition_n_periods": 21,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-10-23T18:17:00"
+   "latest_update": "2026-12-01T15:07:00"
   },
   "sinan-acgr": {
    "name": "Acidente de trabalho",
@@ -688,13 +688,13 @@
    "name": "Câncer relacionado ao trabalho",
    "source": "sinan",
    "n_files": 20,
-   "total_size": 575873,
+   "total_size": 617231,
    "partition_n_ufs": 1,
    "partition_period_start": "2007",
    "partition_period_end": "2026",
    "partition_n_periods": 20,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-09-03T09:24:00"
+   "latest_update": "2026-12-01T12:06:00"
   },
   "sinan-chag": {
    "name": "Doença de Chagas Aguda",
@@ -760,13 +760,13 @@
    "name": "Dermatoses ocupacionais",
    "source": "sinan",
    "n_files": 21,
-   "total_size": 690948,
+   "total_size": 712839,
    "partition_n_ufs": 1,
    "partition_period_start": "2006",
    "partition_period_end": "2026",
    "partition_n_periods": 21,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-09-03T09:27:00"
+   "latest_update": "2026-12-01T12:07:00"
   },
   "sinan-dift": {
    "name": "Difteria",
@@ -964,13 +964,13 @@
    "name": "LER/Dort",
    "source": "sinan",
    "n_files": 21,
-   "total_size": 8524923,
+   "total_size": 8751680,
    "partition_n_ufs": 1,
    "partition_period_start": "2006",
    "partition_period_end": "2026",
    "partition_n_periods": 21,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-09-02T10:16:00"
+   "latest_update": "2026-11-30T15:38:00"
   },
   "sinan-ltan": {
    "name": "Leishmaniose Tegumentar Americana",
@@ -1012,13 +1012,13 @@
    "name": "Transtornos mentais relacionados ao trabalho",
    "source": "sinan",
    "n_files": 21,
-   "total_size": 1951013,
+   "total_size": 2061269,
    "partition_n_ufs": 1,
    "partition_period_start": "2006",
    "partition_period_end": "2026",
    "partition_n_periods": 21,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-09-02T10:18:00"
+   "latest_update": "2026-11-30T15:39:00"
   },
   "sinan-ntra": {
    "name": "Notificação de Tracoma",
@@ -1036,13 +1036,13 @@
    "name": "Perda auditiva por ruído relacionado ao trabalho",
    "source": "sinan",
    "n_files": 21,
-   "total_size": 599060,
+   "total_size": 607383,
    "partition_n_ufs": 1,
    "partition_period_start": "2006",
    "partition_period_end": "2026",
    "partition_n_periods": 21,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-09-02T10:19:00"
+   "latest_update": "2026-11-30T15:36:00"
   },
   "sinan-pest": {
    "name": "Peste",
@@ -1072,13 +1072,13 @@
    "name": "Pneumoconioses relacionadas ao trabalho",
    "source": "sinan",
    "n_files": 21,
-   "total_size": 386372,
+   "total_size": 394537,
    "partition_n_ufs": 1,
    "partition_period_start": "2006",
    "partition_period_end": "2026",
    "partition_n_periods": 21,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-09-02T10:19:00"
+   "latest_update": "2026-11-30T15:35:00"
   },
   "sinan-raiv": {
    "name": "Raiva",

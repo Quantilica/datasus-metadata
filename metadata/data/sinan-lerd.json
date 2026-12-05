@@ -257,9 +257,9 @@
  {
   "filename": "LERDBR23.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/LERDBR23.dbc",
-  "datetime": "2026-09-02T10:16:00",
+  "datetime": "2026-11-30T15:38:00",
   "extension": "dbc",
-  "size": 686970,
+  "size": 684553,
   "dataset": "sinan-lerd",
   "partition": {
    "uf": "br",
@@ -272,9 +272,9 @@
  {
   "filename": "LERDBR24.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/LERDBR24.dbc",
-  "datetime": "2026-09-02T10:16:00",
+  "datetime": "2026-11-30T15:38:00",
   "extension": "dbc",
-  "size": 759213,
+  "size": 759186,
   "dataset": "sinan-lerd",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "LERDBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/LERDBR25.dbc",
-  "datetime": "2026-09-02T10:16:00",
+  "datetime": "2026-11-30T15:38:00",
   "extension": "dbc",
-  "size": 839552,
+  "size": 842099,
   "dataset": "sinan-lerd",
   "partition": {
    "uf": "br",
@@ -302,9 +302,9 @@
  {
   "filename": "LERDBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/LERDBR26.dbc",
-  "datetime": "2026-09-02T10:16:00",
+  "datetime": "2026-11-30T15:38:00",
   "extension": "dbc",
-  "size": 501586,
+  "size": 728240,
   "dataset": "sinan-lerd",
   "partition": {
    "uf": "br",
