@@ -272,9 +272,9 @@
  {
   "filename": "MENIBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/MENIBR25.dbc",
-  "datetime": "2026-10-29T09:38:00",
+  "datetime": "2026-11-30T15:52:00",
   "extension": "dbc",
-  "size": 2673048,
+  "size": 2676179,
   "dataset": "sinan-meni",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "MENIBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/MENIBR26.dbc",
-  "datetime": "2026-10-29T09:38:00",
+  "datetime": "2026-11-30T15:52:00",
   "extension": "dbc",
-  "size": 2211517,
+  "size": 2364778,
   "dataset": "sinan-meni",
   "partition": {
    "uf": "br",

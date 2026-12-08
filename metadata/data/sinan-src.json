@@ -257,9 +257,9 @@
  {
   "filename": "SRCBR24.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/SRCBR24.dbc",
-  "datetime": "2026-09-25T16:40:00",
+  "datetime": "2026-12-01T16:27:00",
   "extension": "dbc",
-  "size": 7369,
+  "size": 7374,
   "dataset": "sinan-src",
   "partition": {
    "uf": "br",
@@ -272,9 +272,9 @@
  {
   "filename": "SRCBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/SRCBR25.dbc",
-  "datetime": "2026-09-25T16:40:00",
+  "datetime": "2026-12-01T16:27:00",
   "extension": "dbc",
-  "size": 5502,
+  "size": 5511,
   "dataset": "sinan-src",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "SRCBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/SRCBR26.dbc",
-  "datetime": "2026-09-25T16:40:00",
+  "datetime": "2026-12-01T16:27:00",
   "extension": "dbc",
-  "size": 5214,
+  "size": 5592,
   "dataset": "sinan-src",
   "partition": {
    "uf": "br",

@@ -287,9 +287,9 @@
  {
   "filename": "HANTBR18.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/FINAIS/HANTBR18.dbc",
-  "datetime": "2026-03-25T14:17:00",
+  "datetime": "2026-12-03T11:43:00",
   "extension": "dbc",
-  "size": 122999,
+  "size": 114635,
   "dataset": "sinan-hant",
   "partition": {
    "uf": "br",
@@ -391,10 +391,10 @@
  },
  {
   "filename": "HANTBR25.dbc",
-  "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/HANTBR25.dbc",
-  "datetime": "2026-03-25T14:17:00",
+  "full_path": "/dissemin/publicos/SINAN/DADOS/FINAIS/HANTBR25.dbc",
+  "datetime": "2026-12-03T11:43:00",
   "extension": "dbc",
-  "size": 89271,
+  "size": 88819,
   "dataset": "sinan-hant",
   "partition": {
    "uf": "br",
@@ -402,14 +402,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "HANTBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/HANTBR26.dbc",
-  "datetime": "2026-05-15T11:48:00",
+  "datetime": "2026-12-03T11:43:00",
   "extension": "dbc",
-  "size": 28334,
+  "size": 68291,
   "dataset": "sinan-hant",
   "partition": {
    "uf": "br",

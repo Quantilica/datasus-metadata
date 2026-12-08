@@ -257,7 +257,7 @@
  {
   "filename": "EXANBR24.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/EXANBR24.dbc",
-  "datetime": "2026-11-09T08:10:00",
+  "datetime": "2026-12-01T16:14:00",
   "extension": "dbc",
   "size": 197322,
   "dataset": "sinan-exan",
@@ -272,9 +272,9 @@
  {
   "filename": "EXANBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/EXANBR25.dbc",
-  "datetime": "2026-11-09T08:10:00",
+  "datetime": "2026-12-01T16:13:00",
   "extension": "dbc",
-  "size": 309950,
+  "size": 310472,
   "dataset": "sinan-exan",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "EXANBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/EXANBR26.dbc",
-  "datetime": "2026-11-09T08:10:00",
+  "datetime": "2026-12-01T16:14:00",
   "extension": "dbc",
-  "size": 325042,
+  "size": 337608,
   "dataset": "sinan-exan",
   "partition": {
    "uf": "br",
