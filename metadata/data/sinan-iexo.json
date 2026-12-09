@@ -287,9 +287,9 @@
  {
   "filename": "IEXOBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/IEXOBR25.dbc",
-  "datetime": "2026-10-29T10:46:00",
+  "datetime": "2026-11-30T15:32:00",
   "extension": "dbc",
-  "size": 23969114,
+  "size": 23925593,
   "dataset": "sinan-iexo",
   "partition": {
    "uf": "br",
@@ -302,9 +302,9 @@
  {
   "filename": "IEXOBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/IEXOBR26.dbc",
-  "datetime": "2026-10-29T10:45:00",
+  "datetime": "2026-11-30T15:32:00",
   "extension": "dbc",
-  "size": 19640080,
+  "size": 21179976,
   "dataset": "sinan-iexo",
   "partition": {
    "uf": "br",

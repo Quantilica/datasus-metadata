@@ -87,14 +87,14 @@
   "ciha": {
    "name": "Sistema de Comunicação de Informação Hospitalar e Ambulatorial",
    "source": "ciha",
-   "n_files": 4843,
-   "total_size": 5798953332,
+   "n_files": 4874,
+   "total_size": 5839886393,
    "partition_n_ufs": 26,
    "partition_period_start": "2011-01",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 189,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 190,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-13T13:26:00"
+   "latest_update": "2026-12-08T12:53:00"
   },
   "cnes-dc": {
    "name": "Dados Complementares",
@@ -928,13 +928,13 @@
    "name": "Intoxicação Exógena",
    "source": "sinan",
    "n_files": 21,
-   "total_size": 212325063,
+   "total_size": 213821438,
    "partition_n_ufs": 1,
    "partition_period_start": "2006",
    "partition_period_end": "2026",
    "partition_n_periods": 21,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-10-29T10:46:00"
+   "latest_update": "2026-11-30T15:32:00"
   },
   "sinan-leiv": {
    "name": "Leishmaniose Visceral",
