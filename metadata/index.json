@@ -40,13 +40,13 @@
    "name": "Base Territorial - Conversão",
    "source": "base-territorial",
    "n_files": 28,
-   "total_size": 21088521,
+   "total_size": 19561522,
    "partition_n_ufs": 28,
    "partition_period_start": null,
    "partition_period_end": null,
    "partition_n_periods": 0,
    "partition_periodicity": null,
-   "latest_update": "2026-11-24T20:44:00"
+   "latest_update": "2026-12-09T18:25:00"
   },
   "base-territorial-mapas": {
    "name": "Base Territorial - Mapas",
@@ -1453,8 +1453,8 @@
   "ciha": {
    "source_name": "CIHA: Sistema de Comunicação de Informação Hospitalar e Ambulatorial",
    "n_files": 1,
-   "total_size": 69109685,
-   "latest_update": "2026-11-24T20:50:00"
+   "total_size": 69034100,
+   "latest_update": "2026-12-09T18:36:00"
   },
   "cmd": {
    "source_name": "CMD: Conjunto Mínimo de Dados",
@@ -1465,8 +1465,8 @@
   "cnes": {
    "source_name": "CNES: Cadastro Nacional de Estabelecimentos de Saúde",
    "n_files": 1,
-   "total_size": 128279014,
-   "latest_update": "2026-11-24T21:18:00"
+   "total_size": 128203430,
+   "latest_update": "2026-12-09T18:53:00"
   },
   "pce": {
    "source_name": "PCE: Programa de Controle da Esquistossomose",
@@ -1489,14 +1489,14 @@
   "sia": {
    "source_name": "SIA: Sistema de Informações Ambulatoriais",
    "n_files": 4,
-   "total_size": 88920412,
-   "latest_update": "2026-11-24T21:06:00"
+   "total_size": 88844887,
+   "latest_update": "2026-12-09T19:06:00"
   },
   "sih": {
    "source_name": "SIH: Sistema de Informação Hospitalar",
    "n_files": 4,
-   "total_size": 15053201,
-   "latest_update": "2026-11-24T21:11:00"
+   "total_size": 14977632,
+   "latest_update": "2026-12-09T19:14:00"
   },
   "sim": {
    "source_name": "SIM: Sistema de Informação de Mortalidade",
