@@ -712,13 +712,13 @@
    "name": "Febre de Chikungunya",
    "source": "sinan",
    "n_files": 13,
-   "total_size": 100918315,
+   "total_size": 100401894,
    "partition_n_ufs": 1,
    "partition_period_start": "2014",
    "partition_period_end": "2026",
    "partition_n_periods": 13,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-12-01T16:51:00"
+   "latest_update": "2026-12-07T15:46:00"
   },
   "sinan-cole": {
    "name": "Cólera",
@@ -748,13 +748,13 @@
    "name": "Dengue",
    "source": "sinan",
    "n_files": 27,
-   "total_size": 1078149480,
+   "total_size": 1078597656,
    "partition_n_ufs": 1,
    "partition_period_start": "2000",
    "partition_period_end": "2026",
    "partition_n_periods": 27,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-12-01T16:53:00"
+   "latest_update": "2026-12-07T16:41:00"
   },
   "sinan-derm": {
    "name": "Dermatoses ocupacionais",
@@ -1264,13 +1264,13 @@
    "name": "Zika Vírus",
    "source": "sinan",
    "n_files": 12,
-   "total_size": 14207411,
+   "total_size": 14220917,
    "partition_n_ufs": 1,
    "partition_period_start": "2015",
    "partition_period_end": "2026",
    "partition_n_periods": 12,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-12-01T16:54:00"
+   "latest_update": "2026-12-07T15:46:00"
   },
   "sinasc-dn": {
    "name": "Declarações de nascidos vivos",
@@ -1427,8 +1427,8 @@
   "sinan": {
    "source_name": "SINAN: Sistema de Informação de Agravos de Notificação",
    "n_files": 9,
-   "total_size": 69168573,
-   "latest_update": "2026-11-11T16:01:00"
+   "total_size": 69488761,
+   "latest_update": "2026-12-10T18:24:00"
   },
   "sinasc": {
    "source_name": "SINASC: Sistema de Informação de Nascidos Vivos",

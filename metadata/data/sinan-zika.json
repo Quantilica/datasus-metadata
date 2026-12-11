@@ -167,9 +167,9 @@
  {
   "filename": "ZIKABR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/ZIKABR26.dbc",
-  "datetime": "2026-12-01T16:54:00",
+  "datetime": "2026-12-07T15:46:00",
   "extension": "dbc",
-  "size": 403532,
+  "size": 417038,
   "dataset": "sinan-zika",
   "partition": {
    "uf": "br",
