@@ -257,9 +257,9 @@
  {
   "filename": "TETABR24.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/TETABR24.dbc",
-  "datetime": "2026-10-29T10:50:00",
+  "datetime": "2026-12-10T12:03:00",
   "extension": "dbc",
-  "size": 42415,
+  "size": 42279,
   "dataset": "sinan-teta",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "TETABR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/TETABR26.dbc",
-  "datetime": "2026-11-30T15:26:00",
+  "datetime": "2026-12-10T12:03:00",
   "extension": "dbc",
-  "size": 45350,
+  "size": 47427,
   "dataset": "sinan-teta",
   "partition": {
    "uf": "br",
