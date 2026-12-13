@@ -70352,9 +70352,9 @@
  {
   "filename": "ERAC2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 15927,
+  "size": 16019,
   "dataset": "sih-er",
   "partition": {
    "uf": "ac",
@@ -70367,9 +70367,9 @@
  {
   "filename": "ERAL2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 74739,
+  "size": 74433,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -70382,9 +70382,9 @@
  {
   "filename": "ERAM2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 30393,
+  "size": 30171,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -70397,9 +70397,9 @@
  {
   "filename": "ERAP2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 5087,
+  "size": 5127,
   "dataset": "sih-er",
   "partition": {
    "uf": "ap",
@@ -70412,9 +70412,9 @@
  {
   "filename": "ERBA2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 435960,
+  "size": 435063,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -70427,9 +70427,9 @@
  {
   "filename": "ERCE2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 65456,
+  "size": 65941,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -70442,7 +70442,7 @@
  {
   "filename": "ERDF2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
   "size": 8540,
   "dataset": "sih-er",
@@ -70457,9 +70457,9 @@
  {
   "filename": "ERES2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 24139,
+  "size": 24309,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -70472,9 +70472,9 @@
  {
   "filename": "ERGO2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 43873,
+  "size": 44663,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -70487,9 +70487,9 @@
  {
   "filename": "ERMA2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 16497,
+  "size": 16500,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -70502,9 +70502,9 @@
  {
   "filename": "ERMG2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 107888,
+  "size": 107673,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -70517,9 +70517,9 @@
  {
   "filename": "ERMS2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 19669,
+  "size": 19597,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -70532,9 +70532,9 @@
  {
   "filename": "ERMT2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 97437,
+  "size": 99221,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -70547,9 +70547,9 @@
  {
   "filename": "ERPA2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 20791,
+  "size": 20770,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -70562,9 +70562,9 @@
  {
   "filename": "ERPB2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 33137,
+  "size": 32699,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -70577,9 +70577,9 @@
  {
   "filename": "ERPE2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 95373,
+  "size": 95888,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -70592,9 +70592,9 @@
  {
   "filename": "ERPI2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 10926,
+  "size": 10945,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -70607,9 +70607,9 @@
  {
   "filename": "ERPR2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 104187,
+  "size": 103997,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -70622,9 +70622,9 @@
  {
   "filename": "ERRJ2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 95918,
+  "size": 96269,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -70637,9 +70637,9 @@
  {
   "filename": "ERRN2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 27131,
+  "size": 27705,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -70652,9 +70652,9 @@
  {
   "filename": "ERRO2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 17115,
+  "size": 17105,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -70667,9 +70667,9 @@
  {
   "filename": "ERRR2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 2272,
+  "size": 2293,
   "dataset": "sih-er",
   "partition": {
    "uf": "rr",
@@ -70682,9 +70682,9 @@
  {
   "filename": "ERRS2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 83485,
+  "size": 83515,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -70697,9 +70697,9 @@
  {
   "filename": "ERSC2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 92242,
+  "size": 92273,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -70712,9 +70712,9 @@
  {
   "filename": "ERSE2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 4037,
+  "size": 3998,
   "dataset": "sih-er",
   "partition": {
    "uf": "se",
@@ -70727,9 +70727,9 @@
  {
   "filename": "ERSP2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 280304,
+  "size": 280657,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -70742,9 +70742,9 @@
  {
   "filename": "ERTO2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2511.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 19121,
+  "size": 19116,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
@@ -70757,9 +70757,9 @@
  {
   "filename": "ERAC2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 19249,
+  "size": 19325,
   "dataset": "sih-er",
   "partition": {
    "uf": "ac",
@@ -70772,9 +70772,9 @@
  {
   "filename": "ERAL2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 69857,
+  "size": 70131,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -70787,9 +70787,9 @@
  {
   "filename": "ERAM2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 22811,
+  "size": 22898,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -70802,9 +70802,9 @@
  {
   "filename": "ERAP2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 6737,
+  "size": 6792,
   "dataset": "sih-er",
   "partition": {
    "uf": "ap",
@@ -70817,9 +70817,9 @@
  {
   "filename": "ERBA2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 439063,
+  "size": 438316,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -70832,9 +70832,9 @@
  {
   "filename": "ERCE2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 68345,
+  "size": 66918,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -70847,9 +70847,9 @@
  {
   "filename": "ERDF2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 8072,
+  "size": 8212,
   "dataset": "sih-er",
   "partition": {
    "uf": "df",
@@ -70862,9 +70862,9 @@
  {
   "filename": "ERES2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 23376,
+  "size": 23518,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -70877,9 +70877,9 @@
  {
   "filename": "ERGO2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 48972,
+  "size": 48753,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -70892,9 +70892,9 @@
  {
   "filename": "ERMA2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 10439,
+  "size": 11187,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -70907,9 +70907,9 @@
  {
   "filename": "ERMG2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 109554,
+  "size": 108039,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -70922,9 +70922,9 @@
  {
   "filename": "ERMS2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 27724,
+  "size": 27180,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -70937,9 +70937,9 @@
  {
   "filename": "ERMT2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 87737,
+  "size": 88340,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -70952,9 +70952,9 @@
  {
   "filename": "ERPA2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 23472,
+  "size": 23329,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -70967,9 +70967,9 @@
  {
   "filename": "ERPB2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 29143,
+  "size": 29434,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -70982,9 +70982,9 @@
  {
   "filename": "ERPE2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 108496,
+  "size": 107942,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -70997,9 +70997,9 @@
  {
   "filename": "ERPI2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 9857,
+  "size": 9722,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -71012,9 +71012,9 @@
  {
   "filename": "ERPR2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 80834,
+  "size": 81280,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -71027,9 +71027,9 @@
  {
   "filename": "ERRJ2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 89967,
+  "size": 90183,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -71042,9 +71042,9 @@
  {
   "filename": "ERRN2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 21686,
+  "size": 21871,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -71057,9 +71057,9 @@
  {
   "filename": "ERRO2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 17749,
+  "size": 17688,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -71072,9 +71072,9 @@
  {
   "filename": "ERRR2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 2201,
+  "size": 2205,
   "dataset": "sih-er",
   "partition": {
    "uf": "rr",
@@ -71087,9 +71087,9 @@
  {
   "filename": "ERRS2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 81764,
+  "size": 81668,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -71102,9 +71102,9 @@
  {
   "filename": "ERSC2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 81220,
+  "size": 81497,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -71117,9 +71117,9 @@
  {
   "filename": "ERSE2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 13758,
+  "size": 13736,
   "dataset": "sih-er",
   "partition": {
    "uf": "se",
@@ -71132,9 +71132,9 @@
  {
   "filename": "ERSP2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 271397,
+  "size": 273075,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -71147,9 +71147,9 @@
  {
   "filename": "ERTO2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2512.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 13889,
+  "size": 13822,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
@@ -71162,9 +71162,9 @@
  {
   "filename": "ERAC2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 18625,
+  "size": 18598,
   "dataset": "sih-er",
   "partition": {
    "uf": "ac",
@@ -71177,9 +71177,9 @@
  {
   "filename": "ERAL2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 80283,
+  "size": 79431,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -71192,9 +71192,9 @@
  {
   "filename": "ERAM2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 27330,
+  "size": 27511,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -71207,9 +71207,9 @@
  {
   "filename": "ERAP2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 5013,
+  "size": 5041,
   "dataset": "sih-er",
   "partition": {
    "uf": "ap",
@@ -71222,9 +71222,9 @@
  {
   "filename": "ERBA2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 433061,
+  "size": 433614,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -71237,9 +71237,9 @@
  {
   "filename": "ERCE2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 76389,
+  "size": 76596,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -71252,9 +71252,9 @@
  {
   "filename": "ERDF2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 9062,
+  "size": 9049,
   "dataset": "sih-er",
   "partition": {
    "uf": "df",
@@ -71267,9 +71267,9 @@
  {
   "filename": "ERES2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 19874,
+  "size": 19791,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -71282,9 +71282,9 @@
  {
   "filename": "ERGO2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 47854,
+  "size": 48403,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -71297,9 +71297,9 @@
  {
   "filename": "ERMA2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 17059,
+  "size": 20340,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -71312,9 +71312,9 @@
  {
   "filename": "ERMG2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 111705,
+  "size": 112243,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -71327,9 +71327,9 @@
  {
   "filename": "ERMS2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 18285,
+  "size": 18453,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -71342,9 +71342,9 @@
  {
   "filename": "ERMT2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 89050,
+  "size": 88021,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -71357,9 +71357,9 @@
  {
   "filename": "ERPA2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 43691,
+  "size": 43764,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -71372,9 +71372,9 @@
  {
   "filename": "ERPB2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 26978,
+  "size": 26605,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -71387,9 +71387,9 @@
  {
   "filename": "ERPE2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 97544,
+  "size": 97371,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -71402,9 +71402,9 @@
  {
   "filename": "ERPI2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 15463,
+  "size": 15538,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -71417,9 +71417,9 @@
  {
   "filename": "ERPR2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 88253,
+  "size": 87946,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -71432,9 +71432,9 @@
  {
   "filename": "ERRJ2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 96265,
+  "size": 96207,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -71447,9 +71447,9 @@
  {
   "filename": "ERRN2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 20859,
+  "size": 20852,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -71462,9 +71462,9 @@
  {
   "filename": "ERRO2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 14826,
+  "size": 14780,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -71477,9 +71477,9 @@
  {
   "filename": "ERRR2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 5226,
+  "size": 5255,
   "dataset": "sih-er",
   "partition": {
    "uf": "rr",
@@ -71492,9 +71492,9 @@
  {
   "filename": "ERRS2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 73671,
+  "size": 74010,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -71507,9 +71507,9 @@
  {
   "filename": "ERSC2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 70101,
+  "size": 70521,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -71522,9 +71522,9 @@
  {
   "filename": "ERSE2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 12758,
+  "size": 12704,
   "dataset": "sih-er",
   "partition": {
    "uf": "se",
@@ -71537,9 +71537,9 @@
  {
   "filename": "ERSP2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 331424,
+  "size": 331325,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -71552,9 +71552,9 @@
  {
   "filename": "ERTO2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2601.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 17934,
+  "size": 17936,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
@@ -71567,9 +71567,9 @@
  {
   "filename": "ERAC2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 19534,
+  "size": 19714,
   "dataset": "sih-er",
   "partition": {
    "uf": "ac",
@@ -71582,9 +71582,9 @@
  {
   "filename": "ERAL2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 101216,
+  "size": 101329,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -71597,9 +71597,9 @@
  {
   "filename": "ERAM2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 21488,
+  "size": 21757,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -71612,9 +71612,9 @@
  {
   "filename": "ERAP2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 7042,
+  "size": 7027,
   "dataset": "sih-er",
   "partition": {
    "uf": "ap",
@@ -71627,9 +71627,9 @@
  {
   "filename": "ERBA2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 354106,
+  "size": 354523,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -71642,9 +71642,9 @@
  {
   "filename": "ERCE2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 83115,
+  "size": 82385,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -71657,9 +71657,9 @@
  {
   "filename": "ERDF2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 9592,
+  "size": 9580,
   "dataset": "sih-er",
   "partition": {
    "uf": "df",
@@ -71672,9 +71672,9 @@
  {
   "filename": "ERES2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 17318,
+  "size": 17347,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -71687,9 +71687,9 @@
  {
   "filename": "ERGO2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 37894,
+  "size": 37831,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -71702,9 +71702,9 @@
  {
   "filename": "ERMA2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 28615,
+  "size": 28808,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -71717,9 +71717,9 @@
  {
   "filename": "ERMG2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 118186,
+  "size": 118131,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -71732,9 +71732,9 @@
  {
   "filename": "ERMS2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 20808,
+  "size": 20923,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -71747,9 +71747,9 @@
  {
   "filename": "ERMT2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 101502,
+  "size": 100863,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -71762,9 +71762,9 @@
  {
   "filename": "ERPA2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 30476,
+  "size": 30360,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -71777,9 +71777,9 @@
  {
   "filename": "ERPB2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 44041,
+  "size": 43770,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -71792,9 +71792,9 @@
  {
   "filename": "ERPE2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 93505,
+  "size": 92946,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -71807,9 +71807,9 @@
  {
   "filename": "ERPI2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 15633,
+  "size": 15605,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -71822,9 +71822,9 @@
  {
   "filename": "ERPR2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 106573,
+  "size": 107496,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -71837,9 +71837,9 @@
  {
   "filename": "ERRJ2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 86840,
+  "size": 86033,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -71852,9 +71852,9 @@
  {
   "filename": "ERRN2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 14010,
+  "size": 13998,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -71867,9 +71867,9 @@
  {
   "filename": "ERRO2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 18598,
+  "size": 18646,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -71882,9 +71882,9 @@
  {
   "filename": "ERRR2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 2514,
+  "size": 2515,
   "dataset": "sih-er",
   "partition": {
    "uf": "rr",
@@ -71897,9 +71897,9 @@
  {
   "filename": "ERRS2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 76479,
+  "size": 75923,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -71912,9 +71912,9 @@
  {
   "filename": "ERSC2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 89365,
+  "size": 89133,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -71927,9 +71927,9 @@
  {
   "filename": "ERSE2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 5249,
+  "size": 5287,
   "dataset": "sih-er",
   "partition": {
    "uf": "se",
@@ -71942,9 +71942,9 @@
  {
   "filename": "ERSP2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 303520,
+  "size": 303069,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -71957,9 +71957,9 @@
  {
   "filename": "ERTO2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2602.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 16555,
+  "size": 16589,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
@@ -71972,9 +71972,9 @@
  {
   "filename": "ERAC2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 19809,
+  "size": 19703,
   "dataset": "sih-er",
   "partition": {
    "uf": "ac",
@@ -71987,9 +71987,9 @@
  {
   "filename": "ERAL2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 81397,
+  "size": 81736,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -72002,9 +72002,9 @@
  {
   "filename": "ERAM2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 23813,
+  "size": 24026,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -72017,9 +72017,9 @@
  {
   "filename": "ERAP2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 5112,
+  "size": 5101,
   "dataset": "sih-er",
   "partition": {
    "uf": "ap",
@@ -72032,9 +72032,9 @@
  {
   "filename": "ERBA2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 356866,
+  "size": 357404,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -72047,9 +72047,9 @@
  {
   "filename": "ERCE2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 109723,
+  "size": 108490,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -72062,9 +72062,9 @@
  {
   "filename": "ERDF2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 14538,
+  "size": 14532,
   "dataset": "sih-er",
   "partition": {
    "uf": "df",
@@ -72077,9 +72077,9 @@
  {
   "filename": "ERES2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 21766,
+  "size": 21665,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -72092,9 +72092,9 @@
  {
   "filename": "ERGO2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 50919,
+  "size": 50779,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -72107,9 +72107,9 @@
  {
   "filename": "ERMA2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 15611,
+  "size": 15728,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -72122,9 +72122,9 @@
  {
   "filename": "ERMG2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 88902,
+  "size": 88233,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -72137,9 +72137,9 @@
  {
   "filename": "ERMS2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 16835,
+  "size": 16786,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -72152,9 +72152,9 @@
  {
   "filename": "ERMT2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 97201,
+  "size": 98096,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -72167,9 +72167,9 @@
  {
   "filename": "ERPA2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 33664,
+  "size": 34172,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -72182,9 +72182,9 @@
  {
   "filename": "ERPB2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 31845,
+  "size": 31585,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -72197,9 +72197,9 @@
  {
   "filename": "ERPE2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 97981,
+  "size": 98525,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -72212,9 +72212,9 @@
  {
   "filename": "ERPI2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 16331,
+  "size": 16280,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -72227,9 +72227,9 @@
  {
   "filename": "ERPR2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 94233,
+  "size": 94682,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -72242,9 +72242,9 @@
  {
   "filename": "ERRJ2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 94602,
+  "size": 94407,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -72257,9 +72257,9 @@
  {
   "filename": "ERRN2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 21717,
+  "size": 21781,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -72272,9 +72272,9 @@
  {
   "filename": "ERRO2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 22855,
+  "size": 22426,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -72287,9 +72287,9 @@
  {
   "filename": "ERRR2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 1841,
+  "size": 1857,
   "dataset": "sih-er",
   "partition": {
    "uf": "rr",
@@ -72302,9 +72302,9 @@
  {
   "filename": "ERRS2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 73633,
+  "size": 73300,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -72317,9 +72317,9 @@
  {
   "filename": "ERSC2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 88274,
+  "size": 87884,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -72332,9 +72332,9 @@
  {
   "filename": "ERSE2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 5023,
+  "size": 5029,
   "dataset": "sih-er",
   "partition": {
    "uf": "se",
@@ -72347,9 +72347,9 @@
  {
   "filename": "ERSP2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 323943,
+  "size": 323698,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -72362,9 +72362,9 @@
  {
   "filename": "ERTO2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2603.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 20443,
+  "size": 20363,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
@@ -72377,9 +72377,9 @@
  {
   "filename": "ERAC2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 18330,
+  "size": 18515,
   "dataset": "sih-er",
   "partition": {
    "uf": "ac",
@@ -72392,9 +72392,9 @@
  {
   "filename": "ERAL2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 82605,
+  "size": 81774,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -72407,9 +72407,9 @@
  {
   "filename": "ERAM2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 27252,
+  "size": 27309,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -72422,9 +72422,9 @@
  {
   "filename": "ERAP2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 3626,
+  "size": 3624,
   "dataset": "sih-er",
   "partition": {
    "uf": "ap",
@@ -72437,9 +72437,9 @@
  {
   "filename": "ERBA2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 388433,
+  "size": 388642,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -72452,9 +72452,9 @@
  {
   "filename": "ERCE2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 100665,
+  "size": 99997,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -72467,9 +72467,9 @@
  {
   "filename": "ERDF2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 10040,
+  "size": 9998,
   "dataset": "sih-er",
   "partition": {
    "uf": "df",
@@ -72482,9 +72482,9 @@
  {
   "filename": "ERES2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 25786,
+  "size": 25651,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -72497,9 +72497,9 @@
  {
   "filename": "ERGO2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 55524,
+  "size": 55146,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -72512,9 +72512,9 @@
  {
   "filename": "ERMA2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 16741,
+  "size": 16692,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -72527,9 +72527,9 @@
  {
   "filename": "ERMG2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 101331,
+  "size": 101193,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -72542,9 +72542,9 @@
  {
   "filename": "ERMS2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 17824,
+  "size": 17894,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -72557,9 +72557,9 @@
  {
   "filename": "ERMT2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 93371,
+  "size": 93695,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -72572,9 +72572,9 @@
  {
   "filename": "ERPA2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 33104,
+  "size": 33437,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -72587,9 +72587,9 @@
  {
   "filename": "ERPB2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 35123,
+  "size": 35075,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -72602,9 +72602,9 @@
  {
   "filename": "ERPE2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 113793,
+  "size": 113785,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -72617,9 +72617,9 @@
  {
   "filename": "ERPI2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 12647,
+  "size": 12532,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -72632,9 +72632,9 @@
  {
   "filename": "ERPR2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 91999,
+  "size": 90619,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -72647,9 +72647,9 @@
  {
   "filename": "ERRJ2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 82721,
+  "size": 84060,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -72662,9 +72662,9 @@
  {
   "filename": "ERRN2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 23815,
+  "size": 24020,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -72677,9 +72677,9 @@
  {
   "filename": "ERRO2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 18228,
+  "size": 18507,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -72692,9 +72692,9 @@
  {
   "filename": "ERRR2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 2312,
+  "size": 2317,
   "dataset": "sih-er",
   "partition": {
    "uf": "rr",
@@ -72707,9 +72707,9 @@
  {
   "filename": "ERRS2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 73164,
+  "size": 72944,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -72722,9 +72722,9 @@
  {
   "filename": "ERSC2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 96071,
+  "size": 95725,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -72737,9 +72737,9 @@
  {
   "filename": "ERSE2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 4452,
+  "size": 4494,
   "dataset": "sih-er",
   "partition": {
    "uf": "se",
@@ -72752,9 +72752,9 @@
  {
   "filename": "ERSP2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 365349,
+  "size": 363302,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -72767,9 +72767,9 @@
  {
   "filename": "ERTO2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2604.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 20694,
+  "size": 20797,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
@@ -72782,9 +72782,9 @@
  {
   "filename": "ERAC2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 23080,
+  "size": 23218,
   "dataset": "sih-er",
   "partition": {
    "uf": "ac",
@@ -72797,9 +72797,9 @@
  {
   "filename": "ERAL2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 75500,
+  "size": 75337,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -72812,9 +72812,9 @@
  {
   "filename": "ERAM2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 23736,
+  "size": 23515,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -72827,9 +72827,9 @@
  {
   "filename": "ERAP2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 4022,
+  "size": 4024,
   "dataset": "sih-er",
   "partition": {
    "uf": "ap",
@@ -72842,9 +72842,9 @@
  {
   "filename": "ERBA2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 426272,
+  "size": 426313,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -72857,9 +72857,9 @@
  {
   "filename": "ERCE2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 97548,
+  "size": 97707,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -72872,9 +72872,9 @@
  {
   "filename": "ERDF2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 13121,
+  "size": 13084,
   "dataset": "sih-er",
   "partition": {
    "uf": "df",
@@ -72887,9 +72887,9 @@
  {
   "filename": "ERES2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 26583,
+  "size": 26521,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -72902,9 +72902,9 @@
  {
   "filename": "ERGO2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 53625,
+  "size": 53853,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -72917,9 +72917,9 @@
  {
   "filename": "ERMA2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 16956,
+  "size": 16859,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -72932,9 +72932,9 @@
  {
   "filename": "ERMG2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 105034,
+  "size": 104973,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -72947,9 +72947,9 @@
  {
   "filename": "ERMS2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 20549,
+  "size": 20326,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -72962,9 +72962,9 @@
  {
   "filename": "ERMT2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 101254,
+  "size": 99875,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -72977,9 +72977,9 @@
  {
   "filename": "ERPA2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 50964,
+  "size": 50797,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -72992,9 +72992,9 @@
  {
   "filename": "ERPB2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 39917,
+  "size": 39880,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -73007,9 +73007,9 @@
  {
   "filename": "ERPE2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 120825,
+  "size": 119647,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -73022,9 +73022,9 @@
  {
   "filename": "ERPI2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 9204,
+  "size": 9246,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -73037,9 +73037,9 @@
  {
   "filename": "ERPR2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 117907,
+  "size": 117142,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -73052,9 +73052,9 @@
  {
   "filename": "ERRJ2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 95845,
+  "size": 95967,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -73067,9 +73067,9 @@
  {
   "filename": "ERRN2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 25168,
+  "size": 25053,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -73082,9 +73082,9 @@
  {
   "filename": "ERRO2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 20600,
+  "size": 20670,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -73097,7 +73097,7 @@
  {
   "filename": "ERRR2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
   "size": 1815,
   "dataset": "sih-er",
@@ -73112,9 +73112,9 @@
  {
   "filename": "ERRS2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 71681,
+  "size": 71107,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -73127,9 +73127,9 @@
  {
   "filename": "ERSC2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 92093,
+  "size": 92599,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -73142,9 +73142,9 @@
  {
   "filename": "ERSE2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 9531,
+  "size": 9589,
   "dataset": "sih-er",
   "partition": {
    "uf": "se",
@@ -73157,9 +73157,9 @@
  {
   "filename": "ERSP2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 328661,
+  "size": 328760,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -73172,9 +73172,9 @@
  {
   "filename": "ERTO2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2605.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 18672,
+  "size": 18744,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
@@ -73187,9 +73187,9 @@
  {
   "filename": "ERAC2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 24384,
+  "size": 24456,
   "dataset": "sih-er",
   "partition": {
    "uf": "ac",
@@ -73202,9 +73202,9 @@
  {
   "filename": "ERAL2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 79905,
+  "size": 80529,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -73217,9 +73217,9 @@
  {
   "filename": "ERAM2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 29030,
+  "size": 28841,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -73232,9 +73232,9 @@
  {
   "filename": "ERAP2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 3661,
+  "size": 3656,
   "dataset": "sih-er",
   "partition": {
    "uf": "ap",
@@ -73247,9 +73247,9 @@
  {
   "filename": "ERBA2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 375839,
+  "size": 377892,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -73262,9 +73262,9 @@
  {
   "filename": "ERCE2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 90712,
+  "size": 90248,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -73277,9 +73277,9 @@
  {
   "filename": "ERDF2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 16420,
+  "size": 16343,
   "dataset": "sih-er",
   "partition": {
    "uf": "df",
@@ -73292,9 +73292,9 @@
  {
   "filename": "ERES2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 23029,
+  "size": 24649,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -73307,9 +73307,9 @@
  {
   "filename": "ERGO2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 55303,
+  "size": 54896,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -73322,9 +73322,9 @@
  {
   "filename": "ERMA2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 15249,
+  "size": 15528,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -73337,9 +73337,9 @@
  {
   "filename": "ERMG2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 105825,
+  "size": 106594,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -73352,9 +73352,9 @@
  {
   "filename": "ERMS2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 19219,
+  "size": 19257,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -73367,9 +73367,9 @@
  {
   "filename": "ERMT2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 120785,
+  "size": 121147,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -73382,9 +73382,9 @@
  {
   "filename": "ERPA2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 46910,
+  "size": 47218,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -73397,9 +73397,9 @@
  {
   "filename": "ERPB2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 46657,
+  "size": 46512,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -73412,9 +73412,9 @@
  {
   "filename": "ERPE2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 119350,
+  "size": 119291,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -73427,9 +73427,9 @@
  {
   "filename": "ERPI2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 8343,
+  "size": 8336,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -73442,9 +73442,9 @@
  {
   "filename": "ERPR2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 106361,
+  "size": 106468,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -73457,9 +73457,9 @@
  {
   "filename": "ERRJ2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 96860,
+  "size": 97488,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -73472,9 +73472,9 @@
  {
   "filename": "ERRN2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 22310,
+  "size": 22206,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -73487,9 +73487,9 @@
  {
   "filename": "ERRO2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 20183,
+  "size": 20279,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -73502,9 +73502,9 @@
  {
   "filename": "ERRR2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 2538,
+  "size": 2534,
   "dataset": "sih-er",
   "partition": {
    "uf": "rr",
@@ -73517,9 +73517,9 @@
  {
   "filename": "ERRS2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 69448,
+  "size": 69751,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -73532,9 +73532,9 @@
  {
   "filename": "ERSC2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 67595,
+  "size": 67567,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -73547,9 +73547,9 @@
  {
   "filename": "ERSE2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 7040,
+  "size": 6928,
   "dataset": "sih-er",
   "partition": {
    "uf": "se",
@@ -73562,9 +73562,9 @@
  {
   "filename": "ERSP2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 341754,
+  "size": 342009,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -73577,9 +73577,9 @@
  {
   "filename": "ERTO2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2606.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 24414,
+  "size": 24530,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
@@ -73592,9 +73592,9 @@
  {
   "filename": "ERAC2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 30194,
+  "size": 30149,
   "dataset": "sih-er",
   "partition": {
    "uf": "ac",
@@ -73607,9 +73607,9 @@
  {
   "filename": "ERAL2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 84959,
+  "size": 85126,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -73622,9 +73622,9 @@
  {
   "filename": "ERAM2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 24041,
+  "size": 23887,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -73637,9 +73637,9 @@
  {
   "filename": "ERAP2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 5432,
+  "size": 5463,
   "dataset": "sih-er",
   "partition": {
    "uf": "ap",
@@ -73652,9 +73652,9 @@
  {
   "filename": "ERBA2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 502900,
+  "size": 479851,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -73667,9 +73667,9 @@
  {
   "filename": "ERCE2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 80767,
+  "size": 79583,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -73682,9 +73682,9 @@
  {
   "filename": "ERDF2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 17400,
+  "size": 17562,
   "dataset": "sih-er",
   "partition": {
    "uf": "df",
@@ -73697,9 +73697,9 @@
  {
   "filename": "ERES2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 23251,
+  "size": 24764,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -73712,9 +73712,9 @@
  {
   "filename": "ERGO2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 59928,
+  "size": 61319,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -73727,9 +73727,9 @@
  {
   "filename": "ERMA2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 10945,
+  "size": 12101,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -73742,9 +73742,9 @@
  {
   "filename": "ERMG2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 114844,
+  "size": 117405,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -73757,9 +73757,9 @@
  {
   "filename": "ERMS2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 21971,
+  "size": 21990,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -73772,9 +73772,9 @@
  {
   "filename": "ERMT2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 119014,
+  "size": 124283,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -73787,9 +73787,9 @@
  {
   "filename": "ERPA2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 64995,
+  "size": 65812,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -73802,9 +73802,9 @@
  {
   "filename": "ERPB2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 62875,
+  "size": 62540,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -73817,9 +73817,9 @@
  {
   "filename": "ERPE2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 128221,
+  "size": 129193,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -73832,9 +73832,9 @@
  {
   "filename": "ERPI2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 6658,
+  "size": 6707,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -73847,9 +73847,9 @@
  {
   "filename": "ERPR2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 113631,
+  "size": 114440,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -73862,9 +73862,9 @@
  {
   "filename": "ERRJ2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 92100,
+  "size": 92762,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -73877,9 +73877,9 @@
  {
   "filename": "ERRN2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 27727,
+  "size": 27659,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -73892,9 +73892,9 @@
  {
   "filename": "ERRO2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 19021,
+  "size": 19135,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -73907,9 +73907,9 @@
  {
   "filename": "ERRR2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 2130,
+  "size": 2123,
   "dataset": "sih-er",
   "partition": {
    "uf": "rr",
@@ -73922,9 +73922,9 @@
  {
   "filename": "ERRS2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 101025,
+  "size": 82609,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -73937,9 +73937,9 @@
  {
   "filename": "ERSC2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 88831,
+  "size": 89180,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -73952,9 +73952,9 @@
  {
   "filename": "ERSE2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 3904,
+  "size": 3942,
   "dataset": "sih-er",
   "partition": {
    "uf": "se",
@@ -73967,9 +73967,9 @@
  {
   "filename": "ERSP2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 389174,
+  "size": 389076,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -73982,9 +73982,9 @@
  {
   "filename": "ERTO2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2607.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 15587,
+  "size": 15635,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
@@ -73995,11 +73995,26 @@
   "preliminary": false
  },
  {
+  "filename": "ERAC2608.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2608.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 17481,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "ac",
+   "year": 2026,
+   "month": 8,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
   "filename": "ERAL2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 82990,
+  "size": 83136,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -74012,9 +74027,9 @@
  {
   "filename": "ERAM2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 23037,
+  "size": 23263,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -74027,7 +74042,7 @@
  {
   "filename": "ERAP2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
   "size": 3496,
   "dataset": "sih-er",
@@ -74042,9 +74057,9 @@
  {
   "filename": "ERBA2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 411638,
+  "size": 400306,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -74057,9 +74072,9 @@
  {
   "filename": "ERCE2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 80281,
+  "size": 80289,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -74072,9 +74087,9 @@
  {
   "filename": "ERDF2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 18162,
+  "size": 18176,
   "dataset": "sih-er",
   "partition": {
    "uf": "df",
@@ -74087,9 +74102,9 @@
  {
   "filename": "ERES2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 20864,
+  "size": 20933,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -74102,9 +74117,9 @@
  {
   "filename": "ERGO2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 64617,
+  "size": 64612,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -74117,9 +74132,9 @@
  {
   "filename": "ERMA2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 14507,
+  "size": 14816,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -74132,9 +74147,9 @@
  {
   "filename": "ERMG2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 106074,
+  "size": 106770,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -74147,9 +74162,9 @@
  {
   "filename": "ERMS2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 23079,
+  "size": 23014,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -74162,9 +74177,9 @@
  {
   "filename": "ERMT2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 111634,
+  "size": 115744,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -74177,9 +74192,9 @@
  {
   "filename": "ERPA2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 61883,
+  "size": 61657,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -74192,9 +74207,9 @@
  {
   "filename": "ERPB2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 53457,
+  "size": 53664,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -74207,9 +74222,9 @@
  {
   "filename": "ERPE2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 117098,
+  "size": 116360,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -74222,9 +74237,9 @@
  {
   "filename": "ERPI2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 10167,
+  "size": 10237,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -74237,9 +74252,9 @@
  {
   "filename": "ERPR2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 126885,
+  "size": 126933,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -74252,9 +74267,9 @@
  {
   "filename": "ERRJ2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 75821,
+  "size": 76262,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -74267,9 +74282,9 @@
  {
   "filename": "ERRN2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 27690,
+  "size": 27829,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -74282,9 +74297,9 @@
  {
   "filename": "ERRO2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 18962,
+  "size": 19097,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -74297,9 +74312,9 @@
  {
   "filename": "ERRR2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 591,
+  "size": 2891,
   "dataset": "sih-er",
   "partition": {
    "uf": "rr",
@@ -74312,9 +74327,9 @@
  {
   "filename": "ERRS2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 84335,
+  "size": 84524,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -74327,9 +74342,9 @@
  {
   "filename": "ERSC2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 87545,
+  "size": 86998,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -74342,7 +74357,7 @@
  {
   "filename": "ERSE2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
   "size": 3103,
   "dataset": "sih-er",
@@ -74357,9 +74372,9 @@
  {
   "filename": "ERSP2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 377941,
+  "size": 377554,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -74372,9 +74387,9 @@
  {
   "filename": "ERTO2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2608.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 17152,
+  "size": 17193,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
@@ -74385,11 +74400,26 @@
   "preliminary": false
  },
  {
+  "filename": "ERAC2609.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2609.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 24707,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "ac",
+   "year": 2026,
+   "month": 9,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
   "filename": "ERAL2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 86685,
+  "size": 85265,
   "dataset": "sih-er",
   "partition": {
    "uf": "al",
@@ -74402,9 +74432,9 @@
  {
   "filename": "ERAM2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 22745,
+  "size": 23339,
   "dataset": "sih-er",
   "partition": {
    "uf": "am",
@@ -74417,9 +74447,9 @@
  {
   "filename": "ERAP2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:44:00",
   "extension": "dbc",
-  "size": 2675,
+  "size": 2646,
   "dataset": "sih-er",
   "partition": {
    "uf": "ap",
@@ -74432,9 +74462,9 @@
  {
   "filename": "ERBA2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 399932,
+  "size": 391489,
   "dataset": "sih-er",
   "partition": {
    "uf": "ba",
@@ -74447,9 +74477,9 @@
  {
   "filename": "ERCE2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 78361,
+  "size": 79801,
   "dataset": "sih-er",
   "partition": {
    "uf": "ce",
@@ -74462,9 +74492,9 @@
  {
   "filename": "ERDF2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 15197,
+  "size": 15248,
   "dataset": "sih-er",
   "partition": {
    "uf": "df",
@@ -74477,9 +74507,9 @@
  {
   "filename": "ERES2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 17610,
+  "size": 18641,
   "dataset": "sih-er",
   "partition": {
    "uf": "es",
@@ -74492,9 +74522,9 @@
  {
   "filename": "ERGO2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 49176,
+  "size": 53962,
   "dataset": "sih-er",
   "partition": {
    "uf": "go",
@@ -74507,9 +74537,9 @@
  {
   "filename": "ERMA2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 25238,
+  "size": 25930,
   "dataset": "sih-er",
   "partition": {
    "uf": "ma",
@@ -74522,9 +74552,9 @@
  {
   "filename": "ERMG2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 104902,
+  "size": 108567,
   "dataset": "sih-er",
   "partition": {
    "uf": "mg",
@@ -74537,9 +74567,9 @@
  {
   "filename": "ERMS2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 19053,
+  "size": 22071,
   "dataset": "sih-er",
   "partition": {
    "uf": "ms",
@@ -74552,9 +74582,9 @@
  {
   "filename": "ERMT2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 118563,
+  "size": 123164,
   "dataset": "sih-er",
   "partition": {
    "uf": "mt",
@@ -74567,9 +74597,9 @@
  {
   "filename": "ERPA2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 50395,
+  "size": 51433,
   "dataset": "sih-er",
   "partition": {
    "uf": "pa",
@@ -74582,9 +74612,9 @@
  {
   "filename": "ERPB2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 35431,
+  "size": 35442,
   "dataset": "sih-er",
   "partition": {
    "uf": "pb",
@@ -74597,9 +74627,9 @@
  {
   "filename": "ERPE2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 108290,
+  "size": 109327,
   "dataset": "sih-er",
   "partition": {
    "uf": "pe",
@@ -74612,9 +74642,9 @@
  {
   "filename": "ERPI2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 6547,
+  "size": 6939,
   "dataset": "sih-er",
   "partition": {
    "uf": "pi",
@@ -74627,9 +74657,9 @@
  {
   "filename": "ERPR2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 120347,
+  "size": 121103,
   "dataset": "sih-er",
   "partition": {
    "uf": "pr",
@@ -74642,9 +74672,9 @@
  {
   "filename": "ERRJ2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 90335,
+  "size": 90514,
   "dataset": "sih-er",
   "partition": {
    "uf": "rj",
@@ -74657,9 +74687,9 @@
  {
   "filename": "ERRN2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 4319,
+  "size": 26485,
   "dataset": "sih-er",
   "partition": {
    "uf": "rn",
@@ -74672,9 +74702,9 @@
  {
   "filename": "ERRO2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 26359,
+  "size": 26208,
   "dataset": "sih-er",
   "partition": {
    "uf": "ro",
@@ -74685,11 +74715,26 @@
   "preliminary": false
  },
  {
+  "filename": "ERRR2609.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRR2609.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 590,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "rr",
+   "year": 2026,
+   "month": 9,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
   "filename": "ERRS2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 89437,
+  "size": 95783,
   "dataset": "sih-er",
   "partition": {
    "uf": "rs",
@@ -74702,9 +74747,9 @@
  {
   "filename": "ERSC2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 98637,
+  "size": 98399,
   "dataset": "sih-er",
   "partition": {
    "uf": "sc",
@@ -74717,9 +74762,9 @@
  {
   "filename": "ERSE2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 16557,
+  "size": 16531,
   "dataset": "sih-er",
   "partition": {
    "uf": "se",
@@ -74732,9 +74777,9 @@
  {
   "filename": "ERSP2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 407127,
+  "size": 408862,
   "dataset": "sih-er",
   "partition": {
    "uf": "sp",
@@ -74747,14 +74792,404 @@
  {
   "filename": "ERTO2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2609.dbc",
-  "datetime": "2026-11-10T18:53:00",
+  "datetime": "2026-12-12T23:43:00",
   "extension": "dbc",
-  "size": 13253,
+  "size": 13385,
   "dataset": "sih-er",
   "partition": {
    "uf": "to",
    "year": 2026,
    "month": 9,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERAC2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAC2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 25532,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "ac",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERAL2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAL2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 81952,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "al",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERAM2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAM2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 28776,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "am",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERAP2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERAP2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 3327,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "ap",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERBA2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERBA2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 420987,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "ba",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERCE2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERCE2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 89509,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "ce",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERDF2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERDF2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 15847,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "df",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERES2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERES2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 19118,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "es",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERGO2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERGO2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 48853,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "go",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERMA2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMA2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 14125,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "ma",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERMG2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMG2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 93671,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "mg",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERMS2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMS2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 16485,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "ms",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERMT2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERMT2610.dbc",
+  "datetime": "2026-12-12T23:43:00",
+  "extension": "dbc",
+  "size": 114925,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "mt",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERPA2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPA2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 41415,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "pa",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERPB2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPB2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 34270,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "pb",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERPE2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPE2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 140551,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "pe",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERPI2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPI2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 6893,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "pi",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERPR2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERPR2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 128696,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "pr",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERRJ2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRJ2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 86739,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "rj",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERRN2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRN2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 30679,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "rn",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERRO2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRO2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 24160,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "ro",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERRS2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERRS2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 100465,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "rs",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERSC2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSC2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 71369,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "sc",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERSE2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSE2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 3585,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "se",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERSP2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERSP2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 344497,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "sp",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ERTO2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/ERTO2610.dbc",
+  "datetime": "2026-12-12T23:44:00",
+  "extension": "dbc",
+  "size": 16189,
+  "dataset": "sih-er",
+  "partition": {
+   "uf": "to",
+   "year": 2026,
+   "month": 10,
    "subpartition": null
   },
   "preliminary": false

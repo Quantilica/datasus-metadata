@@ -435,38 +435,38 @@
   "sih-er": {
    "name": "ER - AIH Rejeitadas com código de erro",
    "source": "sih",
-   "n_files": 4984,
-   "total_size": 323554112,
+   "n_files": 5013,
+   "total_size": 325613780,
    "partition_n_ufs": 27,
    "partition_period_start": "2011-01",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 189,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 190,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-10T18:53:00"
+   "latest_update": "2026-12-12T23:44:00"
   },
   "sih-rd": {
    "name": "RD - AIH Reduzida",
    "source": "sih",
-   "n_files": 11237,
-   "total_size": 25719233767,
+   "n_files": 11266,
+   "total_size": 25821700264,
    "partition_n_ufs": 27,
    "partition_period_start": "1992-01",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 417,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 418,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-10T19:02:00"
+   "latest_update": "2026-12-12T23:49:00"
   },
   "sih-rj": {
    "name": "RJ - AIH Rejeitadas",
    "source": "sih",
-   "n_files": 5913,
-   "total_size": 950999784,
+   "n_files": 5942,
+   "total_size": 955999455,
    "partition_n_ufs": 27,
    "partition_period_start": "2008-01",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 225,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 226,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-10T19:12:00"
+   "latest_update": "2026-12-12T23:55:00"
   },
   "sih-sp": {
    "name": "SP - Serviços Profissionais",

@@ -164147,9 +164147,9 @@
  {
   "filename": "RDAC2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2511.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 330991,
+  "size": 331122,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ac",
@@ -164162,9 +164162,9 @@
  {
   "filename": "RDAL2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1096002,
+  "size": 1095731,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -164177,9 +164177,9 @@
  {
   "filename": "RDAM2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1550124,
+  "size": 1549552,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -164192,9 +164192,9 @@
  {
   "filename": "RDAP2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 304783,
+  "size": 304726,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -164207,9 +164207,9 @@
  {
   "filename": "RDBA2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5882116,
+  "size": 5879920,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -164222,9 +164222,9 @@
  {
   "filename": "RDCE2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3710200,
+  "size": 3720336,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -164237,9 +164237,9 @@
  {
   "filename": "RDDF2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1592637,
+  "size": 1590246,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -164252,9 +164252,9 @@
  {
   "filename": "RDES2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2025885,
+  "size": 2027191,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -164267,9 +164267,9 @@
  {
   "filename": "RDGO2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2862284,
+  "size": 2863941,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -164282,9 +164282,9 @@
  {
   "filename": "RDMA2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2875285,
+  "size": 2877651,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -164297,9 +164297,9 @@
  {
   "filename": "RDMG2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 10158914,
+  "size": 10160219,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -164312,9 +164312,9 @@
  {
   "filename": "RDMS2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1303668,
+  "size": 1304110,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -164327,9 +164327,9 @@
  {
   "filename": "RDMT2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1598331,
+  "size": 1597050,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -164342,9 +164342,9 @@
  {
   "filename": "RDPA2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3404792,
+  "size": 3416012,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -164357,9 +164357,9 @@
  {
   "filename": "RDPB2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1601165,
+  "size": 1602898,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -164372,9 +164372,9 @@
  {
   "filename": "RDPE2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4098887,
+  "size": 4068677,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -164387,9 +164387,9 @@
  {
   "filename": "RDPI2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1374256,
+  "size": 1378070,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -164402,9 +164402,9 @@
  {
   "filename": "RDPR2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 7051104,
+  "size": 6999018,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -164417,9 +164417,9 @@
  {
   "filename": "RDRJ2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6002358,
+  "size": 6011988,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -164432,9 +164432,9 @@
  {
   "filename": "RDRN2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1359282,
+  "size": 1367613,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -164447,9 +164447,9 @@
  {
   "filename": "RDRO2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 857722,
+  "size": 855895,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -164462,9 +164462,9 @@
  {
   "filename": "RDRR2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 205024,
+  "size": 205209,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rr",
@@ -164477,9 +164477,9 @@
  {
   "filename": "RDRS2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5765150,
+  "size": 5787022,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -164492,9 +164492,9 @@
  {
   "filename": "RDSC2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4571132,
+  "size": 4607504,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -164507,9 +164507,9 @@
  {
   "filename": "RDSE2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 801207,
+  "size": 802069,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -164522,9 +164522,9 @@
  {
   "filename": "RDSP2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 18940888,
+  "size": 19016636,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -164537,9 +164537,9 @@
  {
   "filename": "RDTO2511.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2511.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 643388,
+  "size": 642985,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
@@ -164552,9 +164552,9 @@
  {
   "filename": "RDAC2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2512.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 326478,
+  "size": 327758,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ac",
@@ -164567,9 +164567,9 @@
  {
   "filename": "RDAL2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1051577,
+  "size": 1052675,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -164582,9 +164582,9 @@
  {
   "filename": "RDAM2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1547730,
+  "size": 1541574,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -164597,9 +164597,9 @@
  {
   "filename": "RDAP2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 331879,
+  "size": 331581,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -164612,9 +164612,9 @@
  {
   "filename": "RDBA2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5706040,
+  "size": 5665097,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -164627,9 +164627,9 @@
  {
   "filename": "RDCE2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3620722,
+  "size": 3615867,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -164642,9 +164642,9 @@
  {
   "filename": "RDDF2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1632157,
+  "size": 1632340,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -164657,9 +164657,9 @@
  {
   "filename": "RDES2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1982866,
+  "size": 1957045,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -164672,9 +164672,9 @@
  {
   "filename": "RDGO2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2791654,
+  "size": 2779565,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -164687,9 +164687,9 @@
  {
   "filename": "RDMA2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2758504,
+  "size": 2754464,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -164702,9 +164702,9 @@
  {
   "filename": "RDMG2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 10040304,
+  "size": 10037308,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -164717,9 +164717,9 @@
  {
   "filename": "RDMS2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1256472,
+  "size": 1256441,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -164732,9 +164732,9 @@
  {
   "filename": "RDMT2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1540767,
+  "size": 1540434,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -164747,9 +164747,9 @@
  {
   "filename": "RDPA2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3414115,
+  "size": 3437974,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -164762,9 +164762,9 @@
  {
   "filename": "RDPB2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1501361,
+  "size": 1488021,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -164777,9 +164777,9 @@
  {
   "filename": "RDPE2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4153035,
+  "size": 4155772,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -164792,9 +164792,9 @@
  {
   "filename": "RDPI2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1428355,
+  "size": 1431685,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -164807,9 +164807,9 @@
  {
   "filename": "RDPR2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6875278,
+  "size": 6895451,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -164822,9 +164822,9 @@
  {
   "filename": "RDRJ2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5909820,
+  "size": 5956801,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -164837,9 +164837,9 @@
  {
   "filename": "RDRN2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1293284,
+  "size": 1299250,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -164852,9 +164852,9 @@
  {
   "filename": "RDRO2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 804859,
+  "size": 800258,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -164867,9 +164867,9 @@
  {
   "filename": "RDRR2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 157616,
+  "size": 157839,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rr",
@@ -164882,9 +164882,9 @@
  {
   "filename": "RDRS2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5486232,
+  "size": 5533303,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -164897,9 +164897,9 @@
  {
   "filename": "RDSC2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4382328,
+  "size": 4357420,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -164912,9 +164912,9 @@
  {
   "filename": "RDSE2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 797886,
+  "size": 794936,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -164927,9 +164927,9 @@
  {
   "filename": "RDSP2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 18300555,
+  "size": 18234730,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -164942,9 +164942,9 @@
  {
   "filename": "RDTO2512.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2512.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 596933,
+  "size": 598425,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
@@ -164957,9 +164957,9 @@
  {
   "filename": "RDAC2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2601.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 345308,
+  "size": 344854,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ac",
@@ -164972,9 +164972,9 @@
  {
   "filename": "RDAL2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1084739,
+  "size": 1087522,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -164987,9 +164987,9 @@
  {
   "filename": "RDAM2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1541619,
+  "size": 1541446,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -165002,9 +165002,9 @@
  {
   "filename": "RDAP2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 336020,
+  "size": 335483,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -165017,9 +165017,9 @@
  {
   "filename": "RDBA2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5735428,
+  "size": 5735310,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -165032,9 +165032,9 @@
  {
   "filename": "RDCE2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3654700,
+  "size": 3653445,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -165047,9 +165047,9 @@
  {
   "filename": "RDDF2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1576561,
+  "size": 1577687,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -165062,9 +165062,9 @@
  {
   "filename": "RDES2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1984647,
+  "size": 1986344,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -165077,9 +165077,9 @@
  {
   "filename": "RDGO2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2783726,
+  "size": 2805346,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -165092,9 +165092,9 @@
  {
   "filename": "RDMA2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2848991,
+  "size": 2860640,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -165107,9 +165107,9 @@
  {
   "filename": "RDMG2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 10414590,
+  "size": 10390366,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -165122,9 +165122,9 @@
  {
   "filename": "RDMS2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1375591,
+  "size": 1377789,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -165137,9 +165137,9 @@
  {
   "filename": "RDMT2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1620979,
+  "size": 1627367,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -165152,9 +165152,9 @@
  {
   "filename": "RDPA2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3291236,
+  "size": 3308759,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -165167,9 +165167,9 @@
  {
   "filename": "RDPB2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1639604,
+  "size": 1638142,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -165182,9 +165182,9 @@
  {
   "filename": "RDPE2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3945107,
+  "size": 3945268,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -165197,9 +165197,9 @@
  {
   "filename": "RDPI2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1514314,
+  "size": 1513272,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -165212,9 +165212,9 @@
  {
   "filename": "RDPR2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 7158641,
+  "size": 7193669,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -165227,9 +165227,9 @@
  {
   "filename": "RDRJ2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5724674,
+  "size": 5724937,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -165242,9 +165242,9 @@
  {
   "filename": "RDRN2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1357488,
+  "size": 1347103,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -165257,9 +165257,9 @@
  {
   "filename": "RDRO2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 824253,
+  "size": 818921,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -165272,9 +165272,9 @@
  {
   "filename": "RDRR2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 194929,
+  "size": 194590,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rr",
@@ -165287,9 +165287,9 @@
  {
   "filename": "RDRS2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5494452,
+  "size": 5490048,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -165302,9 +165302,9 @@
  {
   "filename": "RDSC2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4550311,
+  "size": 4527486,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -165317,9 +165317,9 @@
  {
   "filename": "RDSE2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 790036,
+  "size": 794280,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -165332,9 +165332,9 @@
  {
   "filename": "RDSP2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 18942754,
+  "size": 18933597,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -165347,9 +165347,9 @@
  {
   "filename": "RDTO2601.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2601.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 677510,
+  "size": 678291,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
@@ -165362,9 +165362,9 @@
  {
   "filename": "RDAC2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2602.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 329783,
+  "size": 329792,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ac",
@@ -165377,9 +165377,9 @@
  {
   "filename": "RDAL2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1031445,
+  "size": 1032433,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -165392,9 +165392,9 @@
  {
   "filename": "RDAM2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1457215,
+  "size": 1469748,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -165407,9 +165407,9 @@
  {
   "filename": "RDAP2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 314628,
+  "size": 313755,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -165422,9 +165422,9 @@
  {
   "filename": "RDBA2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5825653,
+  "size": 5858711,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -165437,9 +165437,9 @@
  {
   "filename": "RDCE2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3462994,
+  "size": 3459514,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -165452,9 +165452,9 @@
  {
   "filename": "RDDF2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1468262,
+  "size": 1470191,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -165467,9 +165467,9 @@
  {
   "filename": "RDES2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1968496,
+  "size": 1967975,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -165482,9 +165482,9 @@
  {
   "filename": "RDGO2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2798275,
+  "size": 2800656,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -165497,9 +165497,9 @@
  {
   "filename": "RDMA2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2701111,
+  "size": 2702999,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -165512,9 +165512,9 @@
  {
   "filename": "RDMG2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 10127188,
+  "size": 10128193,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -165527,9 +165527,9 @@
  {
   "filename": "RDMS2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1316990,
+  "size": 1317140,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -165542,9 +165542,9 @@
  {
   "filename": "RDMT2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1565290,
+  "size": 1570129,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -165557,9 +165557,9 @@
  {
   "filename": "RDPA2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3216725,
+  "size": 3188574,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -165572,9 +165572,9 @@
  {
   "filename": "RDPB2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1537813,
+  "size": 1529567,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -165587,9 +165587,9 @@
  {
   "filename": "RDPE2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3807390,
+  "size": 3838321,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -165602,9 +165602,9 @@
  {
   "filename": "RDPI2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1397387,
+  "size": 1399398,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -165617,9 +165617,9 @@
  {
   "filename": "RDPR2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6889224,
+  "size": 6893323,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -165632,9 +165632,9 @@
  {
   "filename": "RDRJ2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5680565,
+  "size": 5679642,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -165647,9 +165647,9 @@
  {
   "filename": "RDRN2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1271724,
+  "size": 1275226,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -165662,9 +165662,9 @@
  {
   "filename": "RDRO2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 816385,
+  "size": 819093,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -165677,9 +165677,9 @@
  {
   "filename": "RDRR2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 226188,
+  "size": 225761,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rr",
@@ -165692,9 +165692,9 @@
  {
   "filename": "RDRS2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5317746,
+  "size": 5322100,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -165707,9 +165707,9 @@
  {
   "filename": "RDSC2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4288235,
+  "size": 4286745,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -165722,9 +165722,9 @@
  {
   "filename": "RDSE2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 809610,
+  "size": 809899,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -165737,9 +165737,9 @@
  {
   "filename": "RDSP2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 18247213,
+  "size": 18299834,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -165752,9 +165752,9 @@
  {
   "filename": "RDTO2602.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2602.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 711137,
+  "size": 710618,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
@@ -165767,9 +165767,9 @@
  {
   "filename": "RDAC2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2603.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 369244,
+  "size": 370079,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ac",
@@ -165782,9 +165782,9 @@
  {
   "filename": "RDAL2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1169016,
+  "size": 1187046,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -165797,9 +165797,9 @@
  {
   "filename": "RDAM2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1671623,
+  "size": 1677077,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -165812,9 +165812,9 @@
  {
   "filename": "RDAP2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 366880,
+  "size": 366085,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -165827,9 +165827,9 @@
  {
   "filename": "RDBA2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6201795,
+  "size": 6208083,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -165842,9 +165842,9 @@
  {
   "filename": "RDCE2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3952295,
+  "size": 3949137,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -165857,9 +165857,9 @@
  {
   "filename": "RDDF2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1669779,
+  "size": 1670750,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -165872,9 +165872,9 @@
  {
   "filename": "RDES2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2075284,
+  "size": 2074270,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -165887,9 +165887,9 @@
  {
   "filename": "RDGO2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3002375,
+  "size": 3006696,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -165902,9 +165902,9 @@
  {
   "filename": "RDMA2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3046520,
+  "size": 3057682,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -165917,9 +165917,9 @@
  {
   "filename": "RDMG2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 10971097,
+  "size": 10962615,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -165932,9 +165932,9 @@
  {
   "filename": "RDMS2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1330724,
+  "size": 1331308,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -165947,9 +165947,9 @@
  {
   "filename": "RDMT2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1739585,
+  "size": 1746633,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -165962,9 +165962,9 @@
  {
   "filename": "RDPA2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3555480,
+  "size": 3576926,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -165977,9 +165977,9 @@
  {
   "filename": "RDPB2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1808756,
+  "size": 1820399,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -165992,9 +165992,9 @@
  {
   "filename": "RDPE2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4374979,
+  "size": 4382357,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -166007,9 +166007,9 @@
  {
   "filename": "RDPI2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1401501,
+  "size": 1402872,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -166022,9 +166022,9 @@
  {
   "filename": "RDPR2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 7275783,
+  "size": 7311227,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -166037,9 +166037,9 @@
  {
   "filename": "RDRJ2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6366883,
+  "size": 6332696,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -166052,9 +166052,9 @@
  {
   "filename": "RDRN2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1415085,
+  "size": 1413500,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -166067,9 +166067,9 @@
  {
   "filename": "RDRO2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 954406,
+  "size": 951530,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -166082,9 +166082,9 @@
  {
   "filename": "RDRR2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 237323,
+  "size": 237497,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rr",
@@ -166097,9 +166097,9 @@
  {
   "filename": "RDRS2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5788075,
+  "size": 5730767,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -166112,9 +166112,9 @@
  {
   "filename": "RDSC2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4634268,
+  "size": 4671243,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -166127,9 +166127,9 @@
  {
   "filename": "RDSE2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 896754,
+  "size": 897761,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -166142,9 +166142,9 @@
  {
   "filename": "RDSP2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 20135507,
+  "size": 20380679,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -166157,9 +166157,9 @@
  {
   "filename": "RDTO2603.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2603.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 738217,
+  "size": 738298,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
@@ -166172,9 +166172,9 @@
  {
   "filename": "RDAC2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2604.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 351685,
+  "size": 351799,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ac",
@@ -166187,9 +166187,9 @@
  {
   "filename": "RDAL2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1189833,
+  "size": 1209165,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -166202,9 +166202,9 @@
  {
   "filename": "RDAM2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1664661,
+  "size": 1665436,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -166217,9 +166217,9 @@
  {
   "filename": "RDAP2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 372443,
+  "size": 372868,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -166232,9 +166232,9 @@
  {
   "filename": "RDBA2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6095011,
+  "size": 6096218,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -166247,9 +166247,9 @@
  {
   "filename": "RDCE2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3717786,
+  "size": 3722773,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -166262,9 +166262,9 @@
  {
   "filename": "RDDF2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1583623,
+  "size": 1581798,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -166277,9 +166277,9 @@
  {
   "filename": "RDES2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2027145,
+  "size": 2026560,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -166292,9 +166292,9 @@
  {
   "filename": "RDGO2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2946969,
+  "size": 2950988,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -166307,9 +166307,9 @@
  {
   "filename": "RDMA2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2892920,
+  "size": 2898030,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -166322,9 +166322,9 @@
  {
   "filename": "RDMG2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 10594512,
+  "size": 10608299,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -166337,9 +166337,9 @@
  {
   "filename": "RDMS2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1362346,
+  "size": 1361988,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -166352,9 +166352,9 @@
  {
   "filename": "RDMT2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1734471,
+  "size": 1733232,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -166367,9 +166367,9 @@
  {
   "filename": "RDPA2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3484935,
+  "size": 3497044,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -166382,9 +166382,9 @@
  {
   "filename": "RDPB2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1731115,
+  "size": 1727654,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -166397,9 +166397,9 @@
  {
   "filename": "RDPE2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4305875,
+  "size": 4303781,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -166412,9 +166412,9 @@
  {
   "filename": "RDPI2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1367349,
+  "size": 1364125,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -166427,9 +166427,9 @@
  {
   "filename": "RDPR2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6504612,
+  "size": 6517950,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -166442,9 +166442,9 @@
  {
   "filename": "RDRJ2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6181728,
+  "size": 6193932,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -166457,9 +166457,9 @@
  {
   "filename": "RDRN2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1385106,
+  "size": 1389958,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -166472,9 +166472,9 @@
  {
   "filename": "RDRO2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 871594,
+  "size": 866874,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -166487,9 +166487,9 @@
  {
   "filename": "RDRR2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 223400,
+  "size": 223000,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rr",
@@ -166502,9 +166502,9 @@
  {
   "filename": "RDRS2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5841180,
+  "size": 5842456,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -166517,9 +166517,9 @@
  {
   "filename": "RDSC2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4593460,
+  "size": 4615574,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -166532,9 +166532,9 @@
  {
   "filename": "RDSE2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 858476,
+  "size": 860465,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -166547,9 +166547,9 @@
  {
   "filename": "RDSP2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 19884238,
+  "size": 19892895,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -166562,9 +166562,9 @@
  {
   "filename": "RDTO2604.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2604.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 705299,
+  "size": 706313,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
@@ -166577,9 +166577,9 @@
  {
   "filename": "RDAC2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2605.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 384443,
+  "size": 384734,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ac",
@@ -166592,9 +166592,9 @@
  {
   "filename": "RDAL2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1199500,
+  "size": 1223269,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -166607,9 +166607,9 @@
  {
   "filename": "RDAM2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1677385,
+  "size": 1678562,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -166622,9 +166622,9 @@
  {
   "filename": "RDAP2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 397239,
+  "size": 398099,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -166637,9 +166637,9 @@
  {
   "filename": "RDBA2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6119545,
+  "size": 6121500,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -166652,9 +166652,9 @@
  {
   "filename": "RDCE2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4073070,
+  "size": 4075504,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -166667,9 +166667,9 @@
  {
   "filename": "RDDF2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1716292,
+  "size": 1716019,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -166682,9 +166682,9 @@
  {
   "filename": "RDES2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2110355,
+  "size": 2110341,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -166697,9 +166697,9 @@
  {
   "filename": "RDGO2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3116156,
+  "size": 3116024,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -166712,9 +166712,9 @@
  {
   "filename": "RDMA2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2966752,
+  "size": 2986098,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -166727,9 +166727,9 @@
  {
   "filename": "RDMG2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 10749268,
+  "size": 10788962,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -166742,9 +166742,9 @@
  {
   "filename": "RDMS2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1353922,
+  "size": 1353702,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -166757,9 +166757,9 @@
  {
   "filename": "RDMT2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1838164,
+  "size": 1839830,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -166772,9 +166772,9 @@
  {
   "filename": "RDPA2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3467764,
+  "size": 3451909,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -166787,9 +166787,9 @@
  {
   "filename": "RDPB2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1663738,
+  "size": 1667124,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -166802,9 +166802,9 @@
  {
   "filename": "RDPE2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4465308,
+  "size": 4440909,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -166817,9 +166817,9 @@
  {
   "filename": "RDPI2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1470158,
+  "size": 1470936,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -166832,9 +166832,9 @@
  {
   "filename": "RDPR2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 7570068,
+  "size": 7619818,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -166847,9 +166847,9 @@
  {
   "filename": "RDRJ2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6385374,
+  "size": 6369345,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -166862,9 +166862,9 @@
  {
   "filename": "RDRN2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1419101,
+  "size": 1415324,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -166877,9 +166877,9 @@
  {
   "filename": "RDRO2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 835874,
+  "size": 924921,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -166892,9 +166892,9 @@
  {
   "filename": "RDRR2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 226846,
+  "size": 227682,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rr",
@@ -166907,9 +166907,9 @@
  {
   "filename": "RDRS2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5815561,
+  "size": 5811867,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -166922,9 +166922,9 @@
  {
   "filename": "RDSC2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4611174,
+  "size": 4608776,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -166937,9 +166937,9 @@
  {
   "filename": "RDSE2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 798050,
+  "size": 798188,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -166952,9 +166952,9 @@
  {
   "filename": "RDSP2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 20473860,
+  "size": 20468088,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -166967,9 +166967,9 @@
  {
   "filename": "RDTO2605.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2605.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 785894,
+  "size": 788770,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
@@ -166982,9 +166982,9 @@
  {
   "filename": "RDAC2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2606.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 365535,
+  "size": 365191,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ac",
@@ -166997,9 +166997,9 @@
  {
   "filename": "RDAL2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1156424,
+  "size": 1181284,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -167012,9 +167012,9 @@
  {
   "filename": "RDAM2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1646520,
+  "size": 1647057,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -167027,9 +167027,9 @@
  {
   "filename": "RDAP2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 390341,
+  "size": 390314,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -167042,9 +167042,9 @@
  {
   "filename": "RDBA2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5873545,
+  "size": 5916924,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -167057,9 +167057,9 @@
  {
   "filename": "RDCE2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4140920,
+  "size": 4141330,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -167072,9 +167072,9 @@
  {
   "filename": "RDDF2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1683902,
+  "size": 1683532,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -167087,9 +167087,9 @@
  {
   "filename": "RDES2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2102592,
+  "size": 2123996,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -167102,9 +167102,9 @@
  {
   "filename": "RDGO2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3065177,
+  "size": 3043515,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -167117,9 +167117,9 @@
  {
   "filename": "RDMA2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2801861,
+  "size": 2836613,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -167132,9 +167132,9 @@
  {
   "filename": "RDMG2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 10717780,
+  "size": 10756451,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -167147,9 +167147,9 @@
  {
   "filename": "RDMS2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1363859,
+  "size": 1364662,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -167162,9 +167162,9 @@
  {
   "filename": "RDMT2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1865880,
+  "size": 1866869,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -167177,9 +167177,9 @@
  {
   "filename": "RDPA2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3413517,
+  "size": 3423893,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -167192,9 +167192,9 @@
  {
   "filename": "RDPB2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1698290,
+  "size": 1686806,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -167207,9 +167207,9 @@
  {
   "filename": "RDPE2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4259915,
+  "size": 4251098,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -167222,9 +167222,9 @@
  {
   "filename": "RDPI2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1437997,
+  "size": 1440473,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -167237,9 +167237,9 @@
  {
   "filename": "RDPR2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 7213402,
+  "size": 7280211,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -167252,9 +167252,9 @@
  {
   "filename": "RDRJ2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6462283,
+  "size": 6475082,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -167267,9 +167267,9 @@
  {
   "filename": "RDRN2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1403024,
+  "size": 1416788,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -167282,9 +167282,9 @@
  {
   "filename": "RDRO2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 778794,
+  "size": 875111,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -167297,9 +167297,9 @@
  {
   "filename": "RDRR2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 284666,
+  "size": 285687,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rr",
@@ -167312,9 +167312,9 @@
  {
   "filename": "RDRS2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5945575,
+  "size": 5993999,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -167327,9 +167327,9 @@
  {
   "filename": "RDSC2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4761423,
+  "size": 4727710,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -167342,9 +167342,9 @@
  {
   "filename": "RDSE2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 820311,
+  "size": 821136,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -167357,9 +167357,9 @@
  {
   "filename": "RDSP2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 19989131,
+  "size": 19928918,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -167372,9 +167372,9 @@
  {
   "filename": "RDTO2606.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2606.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 733592,
+  "size": 735428,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
@@ -167387,9 +167387,9 @@
  {
   "filename": "RDAC2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 364122,
+  "size": 364089,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ac",
@@ -167402,9 +167402,9 @@
  {
   "filename": "RDAL2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1174325,
+  "size": 1199983,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -167417,9 +167417,9 @@
  {
   "filename": "RDAM2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1718698,
+  "size": 1717144,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -167432,9 +167432,9 @@
  {
   "filename": "RDAP2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 414814,
+  "size": 414879,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -167447,9 +167447,9 @@
  {
   "filename": "RDBA2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6193137,
+  "size": 6289276,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -167462,9 +167462,9 @@
  {
   "filename": "RDCE2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4014549,
+  "size": 4025671,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -167477,9 +167477,9 @@
  {
   "filename": "RDDF2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1779819,
+  "size": 1781858,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -167492,9 +167492,9 @@
  {
   "filename": "RDES2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2096937,
+  "size": 2129518,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -167507,9 +167507,9 @@
  {
   "filename": "RDGO2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3087105,
+  "size": 3100311,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -167522,9 +167522,9 @@
  {
   "filename": "RDMA2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2810914,
+  "size": 2966933,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -167537,9 +167537,9 @@
  {
   "filename": "RDMG2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 11254669,
+  "size": 11368551,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -167552,9 +167552,9 @@
  {
   "filename": "RDMS2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1407363,
+  "size": 1406833,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -167567,9 +167567,9 @@
  {
   "filename": "RDMT2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1739216,
+  "size": 1822422,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -167582,9 +167582,9 @@
  {
   "filename": "RDPA2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3365081,
+  "size": 3391752,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -167597,9 +167597,9 @@
  {
   "filename": "RDPB2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1705295,
+  "size": 1703159,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -167612,9 +167612,9 @@
  {
   "filename": "RDPE2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4513780,
+  "size": 4526052,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -167627,9 +167627,9 @@
  {
   "filename": "RDPI2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1441232,
+  "size": 1441238,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -167642,9 +167642,9 @@
  {
   "filename": "RDPR2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 7526608,
+  "size": 7414447,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -167657,9 +167657,9 @@
  {
   "filename": "RDRJ2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6667909,
+  "size": 6749108,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -167672,9 +167672,9 @@
  {
   "filename": "RDRN2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1447575,
+  "size": 1436710,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -167687,9 +167687,9 @@
  {
   "filename": "RDRO2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 745716,
+  "size": 889641,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -167702,9 +167702,9 @@
  {
   "filename": "RDRR2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 298796,
+  "size": 299302,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rr",
@@ -167717,9 +167717,9 @@
  {
   "filename": "RDRS2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6038195,
+  "size": 6127103,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -167732,9 +167732,9 @@
  {
   "filename": "RDSC2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5023844,
+  "size": 5029900,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -167747,9 +167747,9 @@
  {
   "filename": "RDSE2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 874787,
+  "size": 875309,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -167762,9 +167762,9 @@
  {
   "filename": "RDSP2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 20297150,
+  "size": 20302336,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -167777,9 +167777,9 @@
  {
   "filename": "RDTO2607.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2607.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 731829,
+  "size": 734160,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
@@ -167790,11 +167790,26 @@
   "preliminary": false
  },
  {
+  "filename": "RDAC2608.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2608.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 366092,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "ac",
+   "year": 2026,
+   "month": 8,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
   "filename": "RDAL2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1186719,
+  "size": 1214395,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -167807,9 +167822,9 @@
  {
   "filename": "RDAM2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1591769,
+  "size": 1664713,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -167822,9 +167837,9 @@
  {
   "filename": "RDAP2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 387331,
+  "size": 387235,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -167837,9 +167852,9 @@
  {
   "filename": "RDBA2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6647085,
+  "size": 6739291,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -167852,9 +167867,9 @@
  {
   "filename": "RDCE2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4054374,
+  "size": 4075312,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -167867,9 +167882,9 @@
  {
   "filename": "RDDF2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1690139,
+  "size": 1693069,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -167882,9 +167897,9 @@
  {
   "filename": "RDES2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1986679,
+  "size": 1998003,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -167897,9 +167912,9 @@
  {
   "filename": "RDGO2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3100566,
+  "size": 3137149,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -167912,9 +167927,9 @@
  {
   "filename": "RDMA2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2710342,
+  "size": 2864132,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -167927,9 +167942,9 @@
  {
   "filename": "RDMG2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 11261940,
+  "size": 11395575,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -167942,9 +167957,9 @@
  {
   "filename": "RDMS2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1406796,
+  "size": 1406298,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -167957,9 +167972,9 @@
  {
   "filename": "RDMT2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1778171,
+  "size": 1826921,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -167972,9 +167987,9 @@
  {
   "filename": "RDPA2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3363629,
+  "size": 3443475,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -167987,9 +168002,9 @@
  {
   "filename": "RDPB2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1849631,
+  "size": 1855958,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -168002,9 +168017,9 @@
  {
   "filename": "RDPE2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4516991,
+  "size": 4537996,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -168017,9 +168032,9 @@
  {
   "filename": "RDPI2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1457223,
+  "size": 1474815,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -168032,9 +168047,9 @@
  {
   "filename": "RDPR2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 7673698,
+  "size": 7668590,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -168047,9 +168062,9 @@
  {
   "filename": "RDRJ2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6712689,
+  "size": 6755687,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -168062,9 +168077,9 @@
  {
   "filename": "RDRN2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1504487,
+  "size": 1514479,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -168077,9 +168092,9 @@
  {
   "filename": "RDRO2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 706564,
+  "size": 728647,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -168092,9 +168107,9 @@
  {
   "filename": "RDRR2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 43491,
+  "size": 352780,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rr",
@@ -168107,9 +168122,9 @@
  {
   "filename": "RDRS2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5967937,
+  "size": 6028048,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -168122,9 +168137,9 @@
  {
   "filename": "RDSC2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4937497,
+  "size": 4947258,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -168137,9 +168152,9 @@
  {
   "filename": "RDSE2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 860192,
+  "size": 878625,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -168152,9 +168167,9 @@
  {
   "filename": "RDSP2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 20808353,
+  "size": 20717567,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -168167,9 +168182,9 @@
  {
   "filename": "RDTO2608.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2608.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 758848,
+  "size": 759055,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
@@ -168180,11 +168195,26 @@
   "preliminary": false
  },
  {
+  "filename": "RDAC2609.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2609.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 329346,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "ac",
+   "year": 2026,
+   "month": 9,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
   "filename": "RDAL2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2609.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1128083,
+  "size": 1163794,
   "dataset": "sih-rd",
   "partition": {
    "uf": "al",
@@ -168197,9 +168227,9 @@
  {
   "filename": "RDAM2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2609.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1457557,
+  "size": 1587953,
   "dataset": "sih-rd",
   "partition": {
    "uf": "am",
@@ -168212,9 +168242,9 @@
  {
   "filename": "RDAP2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2609.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 412725,
+  "size": 413564,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ap",
@@ -168227,9 +168257,9 @@
  {
   "filename": "RDBA2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2609.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5861216,
+  "size": 6131010,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ba",
@@ -168242,9 +168272,9 @@
  {
   "filename": "RDCE2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2609.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3805782,
+  "size": 4035905,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ce",
@@ -168257,9 +168287,9 @@
  {
   "filename": "RDDF2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2609.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1685206,
+  "size": 1685390,
   "dataset": "sih-rd",
   "partition": {
    "uf": "df",
@@ -168272,9 +168302,9 @@
  {
   "filename": "RDES2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2609.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1967305,
+  "size": 1991800,
   "dataset": "sih-rd",
   "partition": {
    "uf": "es",
@@ -168287,9 +168317,9 @@
  {
   "filename": "RDGO2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2609.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2838852,
+  "size": 3015405,
   "dataset": "sih-rd",
   "partition": {
    "uf": "go",
@@ -168302,9 +168332,9 @@
  {
   "filename": "RDMA2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2609.dbc",
-  "datetime": "2026-11-10T19:01:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 2432048,
+  "size": 2664573,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ma",
@@ -168317,9 +168347,9 @@
  {
   "filename": "RDMG2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 10223916,
+  "size": 11042023,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mg",
@@ -168332,9 +168362,9 @@
  {
   "filename": "RDMS2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1172775,
+  "size": 1400769,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ms",
@@ -168347,9 +168377,9 @@
  {
   "filename": "RDMT2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1504275,
+  "size": 1636737,
   "dataset": "sih-rd",
   "partition": {
    "uf": "mt",
@@ -168362,9 +168392,9 @@
  {
   "filename": "RDPA2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 3061196,
+  "size": 3286767,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pa",
@@ -168377,9 +168407,9 @@
  {
   "filename": "RDPB2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1673595,
+  "size": 1680970,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pb",
@@ -168392,9 +168422,9 @@
  {
   "filename": "RDPE2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4210844,
+  "size": 4364300,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pe",
@@ -168407,9 +168437,9 @@
  {
   "filename": "RDPI2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 1359492,
+  "size": 1397759,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pi",
@@ -168422,9 +168452,9 @@
  {
   "filename": "RDPR2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 7341754,
+  "size": 7441182,
   "dataset": "sih-rd",
   "partition": {
    "uf": "pr",
@@ -168437,9 +168467,9 @@
  {
   "filename": "RDRJ2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 6359447,
+  "size": 6443577,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rj",
@@ -168452,9 +168482,9 @@
  {
   "filename": "RDRN2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 800232,
+  "size": 1461493,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rn",
@@ -168467,9 +168497,9 @@
  {
   "filename": "RDRO2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 639269,
+  "size": 703209,
   "dataset": "sih-rd",
   "partition": {
    "uf": "ro",
@@ -168480,11 +168510,26 @@
   "preliminary": false
  },
  {
+  "filename": "RDRR2609.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRR2609.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 41498,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "rr",
+   "year": 2026,
+   "month": 9,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
   "filename": "RDRS2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 5451515,
+  "size": 6077942,
   "dataset": "sih-rd",
   "partition": {
    "uf": "rs",
@@ -168497,9 +168542,9 @@
  {
   "filename": "RDSC2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 4882528,
+  "size": 4880572,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sc",
@@ -168512,9 +168557,9 @@
  {
   "filename": "RDSE2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 848907,
+  "size": 849338,
   "dataset": "sih-rd",
   "partition": {
    "uf": "se",
@@ -168527,9 +168572,9 @@
  {
   "filename": "RDSP2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 20053090,
+  "size": 20144265,
   "dataset": "sih-rd",
   "partition": {
    "uf": "sp",
@@ -168542,14 +168587,404 @@
  {
   "filename": "RDTO2609.dbc",
   "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2609.dbc",
-  "datetime": "2026-11-10T19:02:00",
+  "datetime": "2026-12-12T23:49:00",
   "extension": "dbc",
-  "size": 687217,
+  "size": 694726,
   "dataset": "sih-rd",
   "partition": {
    "uf": "to",
    "year": 2026,
    "month": 9,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDAC2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 307730,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "ac",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDAL2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAL2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 1095153,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "al",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDAM2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAM2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 1427347,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "am",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDAP2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDAP2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 423549,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "ap",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDBA2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDBA2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 5783420,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "ba",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDCE2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDCE2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 3849569,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "ce",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDDF2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDDF2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 1619474,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "df",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDES2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDES2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 1956194,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "es",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDGO2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDGO2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 2916131,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "go",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDMA2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMA2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 2452434,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "ma",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDMG2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMG2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 10274147,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "mg",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDMS2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMS2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 1346423,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "ms",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDMT2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDMT2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 1661218,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "mt",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDPA2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPA2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 3039667,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "pa",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDPB2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPB2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 1691767,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "pb",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDPE2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPE2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 4306373,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "pe",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDPI2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPI2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 1406266,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "pi",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDPR2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDPR2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 7442460,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "pr",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDRJ2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRJ2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 6448612,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "rj",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDRN2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRN2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 1413223,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "rn",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDRO2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRO2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 598135,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "ro",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDRS2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDRS2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 5845093,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "rs",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDSC2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSC2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 4870853,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "sc",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDSE2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSE2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 851512,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "se",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDSP2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDSP2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 20799719,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "sp",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "RDTO2610.dbc",
+  "full_path": "/dissemin/publicos/SIHSUS/200801_/Dados/RDTO2610.dbc",
+  "datetime": "2026-12-12T23:49:00",
+  "extension": "dbc",
+  "size": 646657,
+  "dataset": "sih-rd",
+  "partition": {
+   "uf": "to",
+   "year": 2026,
+   "month": 10,
    "subpartition": null
   },
   "preliminary": false
