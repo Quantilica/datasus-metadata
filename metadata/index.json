@@ -471,14 +471,14 @@
   "sih-sp": {
    "name": "SP - Serviços Profissionais",
    "source": "sih",
-   "n_files": 9492,
-   "total_size": 59623579133,
+   "n_files": 9521,
+   "total_size": 57940217971,
    "partition_n_ufs": 27,
    "partition_period_start": "1997-06",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 352,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 353,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-10T19:18:00"
+   "latest_update": "2026-12-13T00:29:00"
   },
   "sim-do-cid09": {
    "name": "Declarações de Óbito CID-9",
