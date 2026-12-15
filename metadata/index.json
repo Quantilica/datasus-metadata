@@ -1489,8 +1489,8 @@
   "sia": {
    "source_name": "SIA: Sistema de Informações Ambulatoriais",
    "n_files": 4,
-   "total_size": 88844887,
-   "latest_update": "2026-12-09T19:06:00"
+   "total_size": 88844966,
+   "latest_update": "2026-12-14T16:27:00"
   },
   "sih": {
    "source_name": "SIH: Sistema de Informação Hospitalar",
