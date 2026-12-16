@@ -163,5 +163,20 @@
    "subpartition": null
   },
   "preliminary": false
+ },
+ {
+  "filename": "DNEX2025.dbc",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNEX2025.dbc",
+  "datetime": "2026-12-15T10:53:00",
+  "extension": "dbc",
+  "size": 45118,
+  "dataset": "sinasc-dnex",
+  "partition": {
+   "uf": null,
+   "year": 2025,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": false
  }
 ]

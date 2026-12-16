@@ -12991,10 +12991,10 @@
  },
  {
   "filename": "DNAC2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNAC2025.dbc",
-  "datetime": "2026-08-27T10:53:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNAC2025.dbc",
+  "datetime": "2026-12-14T11:52:00",
   "extension": "dbc",
-  "size": 680608,
+  "size": 684222,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "ac",
@@ -13002,14 +13002,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNAL2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNAL2025.dbc",
-  "datetime": "2026-08-27T10:53:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNAL2025.dbc",
+  "datetime": "2026-12-14T11:52:00",
   "extension": "dbc",
-  "size": 2247869,
+  "size": 2254452,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "al",
@@ -13017,14 +13017,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNAM2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNAM2025.dbc",
-  "datetime": "2026-08-27T10:53:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNAM2025.dbc",
+  "datetime": "2026-12-14T11:52:00",
   "extension": "dbc",
-  "size": 3265531,
+  "size": 3269430,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "am",
@@ -13032,14 +13032,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNAP2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNAP2025.dbc",
-  "datetime": "2026-08-27T10:53:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNAP2025.dbc",
+  "datetime": "2026-12-14T11:52:00",
   "extension": "dbc",
-  "size": 599984,
+  "size": 602715,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "ap",
@@ -13047,14 +13047,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNBA2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNBA2025.dbc",
-  "datetime": "2026-08-27T10:53:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNBA2025.dbc",
+  "datetime": "2026-12-14T11:52:00",
   "extension": "dbc",
-  "size": 7911843,
+  "size": 7972296,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "ba",
@@ -13062,14 +13062,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNBR2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNBR2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNBR2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 120800491,
+  "size": 121156681,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "br",
@@ -13077,14 +13077,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNCE2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNCE2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNCE2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 5162465,
+  "size": 5163869,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "ce",
@@ -13092,14 +13092,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNDF2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNDF2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNDF2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 1763603,
+  "size": 1758726,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "df",
@@ -13107,14 +13107,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNES2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNES2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNES2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 2454786,
+  "size": 2473347,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "es",
@@ -13122,14 +13122,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNGO2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNGO2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNGO2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 4956216,
+  "size": 4989869,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "go",
@@ -13137,14 +13137,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNMA2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNMA2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNMA2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 4437224,
+  "size": 4440598,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "ma",
@@ -13152,14 +13152,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNMG2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNMG2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNMG2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 11334282,
+  "size": 11368709,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "mg",
@@ -13167,14 +13167,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNMS2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNMS2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNMS2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 2024271,
+  "size": 2027954,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "ms",
@@ -13182,14 +13182,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNMT2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNMT2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNMT2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 2825849,
+  "size": 2827648,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "mt",
@@ -13197,14 +13197,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNPA2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNPA2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNPA2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 5812326,
+  "size": 5814664,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "pa",
@@ -13212,14 +13212,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNPB2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNPB2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNPB2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 2452317,
+  "size": 2454405,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "pb",
@@ -13227,14 +13227,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNPE2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNPE2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNPE2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 5675788,
+  "size": 5685846,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "pe",
@@ -13242,14 +13242,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNPI2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNPI2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNPI2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 1976675,
+  "size": 1983549,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "pi",
@@ -13257,14 +13257,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNPR2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNPR2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNPR2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 6950423,
+  "size": 6968484,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "pr",
@@ -13272,14 +13272,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNRJ2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNRJ2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNRJ2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 8262519,
+  "size": 8303560,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "rj",
@@ -13287,14 +13287,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNRN2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNRN2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNRN2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 1860665,
+  "size": 1861654,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "rn",
@@ -13302,14 +13302,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNRO2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNRO2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNRO2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 1144088,
+  "size": 1147203,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "ro",
@@ -13317,14 +13317,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNRR2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNRR2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNRR2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 604758,
+  "size": 608721,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "rr",
@@ -13332,14 +13332,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNRS2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNRS2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNRS2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 5791537,
+  "size": 5799086,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "rs",
@@ -13347,14 +13347,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNSC2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNSC2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNSC2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 4888636,
+  "size": 4906786,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "sc",
@@ -13362,14 +13362,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNSE2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNSE2025.dbc",
-  "datetime": "2026-08-27T10:54:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNSE2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 1391433,
+  "size": 1391456,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "se",
@@ -13377,14 +13377,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNSP2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNSP2025.dbc",
-  "datetime": "2026-08-27T10:55:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNSP2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 23426817,
+  "size": 23492874,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "sp",
@@ -13392,14 +13392,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNTO2025.dbc",
-  "full_path": "/dissemin/publicos/SINASC/PRELIM/DNRES/DNTO2025.dbc",
-  "datetime": "2026-08-27T10:55:00",
+  "full_path": "/dissemin/publicos/SINASC/1996_/Dados/DNRES/DNTO2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 1130004,
+  "size": 1135843,
   "dataset": "sinasc-dn",
   "partition": {
    "uf": "to",
@@ -13407,7 +13407,7 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DNAC2026.dbc",

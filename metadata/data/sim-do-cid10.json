@@ -12181,10 +12181,10 @@
  },
  {
   "filename": "DOAC2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOAC2025.dbc",
-  "datetime": "2026-08-28T13:39:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOAC2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 345174,
+  "size": 345948,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "ac",
@@ -12192,14 +12192,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOAL2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOAL2025.dbc",
-  "datetime": "2026-08-28T13:39:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOAL2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 1850819,
+  "size": 1866752,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "al",
@@ -12207,14 +12207,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOAM2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOAM2025.dbc",
-  "datetime": "2026-08-28T13:39:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOAM2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 1650169,
+  "size": 1664654,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "am",
@@ -12222,14 +12222,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOAP2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOAP2025.dbc",
-  "datetime": "2026-08-28T13:39:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOAP2025.dbc",
+  "datetime": "2026-12-14T11:53:00",
   "extension": "dbc",
-  "size": 321390,
+  "size": 323165,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "ap",
@@ -12237,14 +12237,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOBA2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOBA2025.dbc",
-  "datetime": "2026-08-28T13:39:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOBA2025.dbc",
+  "datetime": "2026-12-14T11:54:00",
   "extension": "dbc",
-  "size": 8452456,
+  "size": 8503878,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "ba",
@@ -12252,14 +12252,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOBR2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOBR2025.dbc",
-  "datetime": "2026-08-30T11:29:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOBR2025.dbc",
+  "datetime": "2026-12-15T11:53:00",
   "extension": "dbc",
-  "size": 125337828,
+  "size": 125931276,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "br",
@@ -12267,14 +12267,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOCE2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOCE2025.dbc",
-  "datetime": "2026-08-28T13:40:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOCE2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 5169704,
+  "size": 5168384,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "ce",
@@ -12282,14 +12282,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DODF2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DODF2025.dbc",
-  "datetime": "2026-08-28T13:40:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DODF2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 1296826,
+  "size": 1296999,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "df",
@@ -12297,14 +12297,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOES2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOES2025.dbc",
-  "datetime": "2026-08-28T13:40:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOES2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 2436774,
+  "size": 2453712,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "es",
@@ -12312,14 +12312,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOGO2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOGO2025.dbc",
-  "datetime": "2026-08-28T13:40:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOGO2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 4425435,
+  "size": 4462949,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "go",
@@ -12327,14 +12327,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOMA2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOMA2025.dbc",
-  "datetime": "2026-08-28T13:40:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOMA2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 3278015,
+  "size": 3272570,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "ma",
@@ -12342,14 +12342,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOMG2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOMG2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOMG2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 12623345,
+  "size": 12721882,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "mg",
@@ -12357,14 +12357,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOMS2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOMS2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOMS2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 1638523,
+  "size": 1642882,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "ms",
@@ -12372,14 +12372,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOMT2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOMT2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOMT2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 2001945,
+  "size": 2005897,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "mt",
@@ -12387,14 +12387,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOPA2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOPA2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOPA2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 3852490,
+  "size": 3863053,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "pa",
@@ -12402,14 +12402,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOPB2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOPB2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOPB2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 2367926,
+  "size": 2380211,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "pb",
@@ -12417,14 +12417,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOPE2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOPE2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOPE2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 5894536,
+  "size": 5933396,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "pe",
@@ -12432,14 +12432,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOPI2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOPI2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOPI2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 1881637,
+  "size": 1890089,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "pi",
@@ -12447,14 +12447,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOPR2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOPR2025.dbc",
-  "datetime": "2026-08-30T11:30:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOPR2025.dbc",
+  "datetime": "2026-12-14T11:55:00",
   "extension": "dbc",
-  "size": 7427188,
+  "size": 7454145,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "pr",
@@ -12462,14 +12462,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DORJ2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DORJ2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DORJ2025.dbc",
+  "datetime": "2026-12-14T11:56:00",
   "extension": "dbc",
-  "size": 12232512,
+  "size": 12253582,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "rj",
@@ -12477,14 +12477,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DORN2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DORN2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DORN2025.dbc",
+  "datetime": "2026-12-14T11:56:00",
   "extension": "dbc",
-  "size": 1894550,
+  "size": 1908539,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "rn",
@@ -12492,14 +12492,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DORO2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DORO2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DORO2025.dbc",
+  "datetime": "2026-12-14T11:56:00",
   "extension": "dbc",
-  "size": 882541,
+  "size": 885701,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "ro",
@@ -12507,14 +12507,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DORR2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DORR2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DORR2025.dbc",
+  "datetime": "2026-12-14T11:56:00",
   "extension": "dbc",
-  "size": 288861,
+  "size": 290442,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "rr",
@@ -12522,14 +12522,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DORS2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DORS2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DORS2025.dbc",
+  "datetime": "2026-12-14T11:56:00",
   "extension": "dbc",
-  "size": 7614284,
+  "size": 7714818,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "rs",
@@ -12537,14 +12537,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOSC2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOSC2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOSC2025.dbc",
+  "datetime": "2026-12-14T11:56:00",
   "extension": "dbc",
-  "size": 4303881,
+  "size": 4326231,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "sc",
@@ -12552,14 +12552,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOSE2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOSE2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOSE2025.dbc",
+  "datetime": "2026-12-14T11:56:00",
   "extension": "dbc",
-  "size": 1241597,
+  "size": 1250316,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "se",
@@ -12567,14 +12567,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOSP2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOSP2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOSP2025.dbc",
+  "datetime": "2026-12-15T11:54:00",
   "extension": "dbc",
-  "size": 28337530,
+  "size": 28452363,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "sp",
@@ -12582,14 +12582,14 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOTO2025.dbc",
-  "full_path": "/dissemin/publicos/SIM/PRELIM/DORES/DOTO2025.dbc",
-  "datetime": "2026-08-28T13:41:00",
+  "full_path": "/dissemin/publicos/SIM/CID10/DORES/DOTO2025.dbc",
+  "datetime": "2026-12-14T11:56:00",
   "extension": "dbc",
-  "size": 857563,
+  "size": 868877,
   "dataset": "sim-do-cid10",
   "partition": {
    "uf": "to",
@@ -12597,7 +12597,7 @@
    "month": null,
    "subpartition": null
   },
-  "preliminary": true
+  "preliminary": false
  },
  {
   "filename": "DOAC2026.dbc",

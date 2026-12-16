@@ -433,5 +433,20 @@
    "subpartition": null
   },
   "preliminary": false
+ },
+ {
+  "filename": "DOEXT25.dbc",
+  "full_path": "/dissemin/publicos/SIM/CID10/DOFET/DOEXT25.dbc",
+  "datetime": "2026-12-14T11:55:00",
+  "extension": "dbc",
+  "size": 14104050,
+  "dataset": "sim-doext-cid10",
+  "partition": {
+   "uf": null,
+   "year": 2025,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": false
  }
 ]
