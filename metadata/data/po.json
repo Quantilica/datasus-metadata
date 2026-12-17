@@ -2,9 +2,9 @@
  {
   "filename": "POBR2013.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2013.dbc",
-  "datetime": "2026-11-16T21:54:00",
+  "datetime": "2026-12-16T21:02:00",
   "extension": "dbc",
-  "size": 6892607,
+  "size": 6877311,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -17,9 +17,9 @@
  {
   "filename": "POBR2014.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2014.dbc",
-  "datetime": "2026-11-16T21:54:00",
+  "datetime": "2026-12-16T21:02:00",
   "extension": "dbc",
-  "size": 6918189,
+  "size": 6906187,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -32,9 +32,9 @@
  {
   "filename": "POBR2015.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2015.dbc",
-  "datetime": "2026-11-16T21:54:00",
+  "datetime": "2026-12-16T21:02:00",
   "extension": "dbc",
-  "size": 7044506,
+  "size": 7028383,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -47,9 +47,9 @@
  {
   "filename": "POBR2016.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2016.dbc",
-  "datetime": "2026-11-16T21:54:00",
+  "datetime": "2026-12-16T21:02:00",
   "extension": "dbc",
-  "size": 7276256,
+  "size": 7261845,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -62,9 +62,9 @@
  {
   "filename": "POBR2017.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2017.dbc",
-  "datetime": "2026-11-16T21:54:00",
+  "datetime": "2026-12-16T21:02:00",
   "extension": "dbc",
-  "size": 7562674,
+  "size": 7549098,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -77,9 +77,9 @@
  {
   "filename": "POBR2018.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2018.dbc",
-  "datetime": "2026-11-16T21:54:00",
+  "datetime": "2026-12-16T21:02:00",
   "extension": "dbc",
-  "size": 13079449,
+  "size": 13021474,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -92,9 +92,9 @@
  {
   "filename": "POBR2019.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2019.dbc",
-  "datetime": "2026-11-16T21:54:00",
+  "datetime": "2026-12-16T21:02:00",
   "extension": "dbc",
-  "size": 20189586,
+  "size": 20018594,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -107,9 +107,9 @@
  {
   "filename": "POBR2020.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2020.dbc",
-  "datetime": "2026-11-16T21:54:00",
+  "datetime": "2026-12-16T21:02:00",
   "extension": "dbc",
-  "size": 18337760,
+  "size": 18188405,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -122,9 +122,9 @@
  {
   "filename": "POBR2021.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2021.dbc",
-  "datetime": "2026-11-16T21:54:00",
+  "datetime": "2026-12-16T21:02:00",
   "extension": "dbc",
-  "size": 20543748,
+  "size": 20355784,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -137,9 +137,9 @@
  {
   "filename": "POBR2022.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2022.dbc",
-  "datetime": "2026-11-16T21:55:00",
+  "datetime": "2026-12-16T21:13:00",
   "extension": "dbc",
-  "size": 22586142,
+  "size": 22355346,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -152,9 +152,9 @@
  {
   "filename": "POBR2023.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2023.dbc",
-  "datetime": "2026-11-16T21:55:00",
+  "datetime": "2026-12-16T21:02:00",
   "extension": "dbc",
-  "size": 24069014,
+  "size": 23814868,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -167,9 +167,9 @@
  {
   "filename": "POBR2024.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2024.dbc",
-  "datetime": "2026-11-16T21:55:00",
+  "datetime": "2026-12-16T21:03:00",
   "extension": "dbc",
-  "size": 22671924,
+  "size": 22421382,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -182,9 +182,9 @@
  {
   "filename": "POBR2025.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2025.dbc",
-  "datetime": "2026-11-16T21:55:00",
+  "datetime": "2026-12-16T21:03:00",
   "extension": "dbc",
-  "size": 18954331,
+  "size": 18780379,
   "dataset": "po",
   "partition": {
    "uf": "br",
@@ -197,9 +197,9 @@
  {
   "filename": "POBR2026.dbc",
   "full_path": "/dissemin/publicos/PAINEL_ONCOLOGIA/DADOS/POBR2026.dbc",
-  "datetime": "2026-11-16T21:55:00",
+  "datetime": "2026-12-16T21:03:00",
   "extension": "dbc",
-  "size": 8111763,
+  "size": 8500611,
   "dataset": "po",
   "partition": {
    "uf": "br",

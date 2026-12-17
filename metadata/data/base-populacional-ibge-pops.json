@@ -377,13 +377,28 @@
  {
   "filename": "POPSBR25.zip",
   "full_path": "/dissemin/publicos/IBGE/POPSVS/POPSBR25.zip",
-  "datetime": "2025-10-29T09:46:00",
+  "datetime": "2026-12-16T09:43:00",
   "extension": "zip",
-  "size": 4750600,
+  "size": 8334975,
   "dataset": "base-populacional-ibge-pops",
   "partition": {
    "uf": "br",
    "year": 2025,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "POPSBR26.zip",
+  "full_path": "/dissemin/publicos/IBGE/POPSVS/POPSBR26.zip",
+  "datetime": "2026-12-16T09:40:00",
+  "extension": "zip",
+  "size": 3487593,
+  "dataset": "base-populacional-ibge-pops",
+  "partition": {
+   "uf": "br",
+   "year": 2026,
    "month": null,
    "subpartition": null
   },

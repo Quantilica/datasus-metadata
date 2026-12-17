@@ -15,14 +15,14 @@
   "base-populacional-ibge-pops": {
    "name": "POPS - Estimativas por Sexo e Idade",
    "source": "base-populacional-ibge",
-   "n_files": 26,
-   "total_size": 90021290,
+   "n_files": 27,
+   "total_size": 97093258,
    "partition_n_ufs": 1,
    "partition_period_start": "2000",
-   "partition_period_end": "2025",
-   "partition_n_periods": 26,
+   "partition_period_end": "2026",
+   "partition_n_periods": 27,
    "partition_periodicity": "yearly",
-   "latest_update": "2025-10-29T09:46:00"
+   "latest_update": "2026-12-16T09:43:00"
   },
   "base-populacional-ibge-popt": {
    "name": "POPT - Estimativas TCU",
@@ -268,13 +268,13 @@
    "name": "Painel de Oncologia",
    "source": "po",
    "n_files": 14,
-   "total_size": 204237949,
+   "total_size": 203079667,
    "partition_n_ufs": 1,
    "partition_period_start": "2013",
    "partition_period_end": "2026",
    "partition_n_periods": 14,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-11-16T21:55:00"
+   "latest_update": "2026-12-16T21:13:00"
   },
   "resp": {
    "name": "Notificações de casos suspeitos de SCZ",
@@ -712,13 +712,13 @@
    "name": "Febre de Chikungunya",
    "source": "sinan",
    "n_files": 13,
-   "total_size": 100401894,
+   "total_size": 100986276,
    "partition_n_ufs": 1,
    "partition_period_start": "2014",
    "partition_period_end": "2026",
    "partition_n_periods": 13,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-12-07T15:46:00"
+   "latest_update": "2026-12-15T11:59:00"
   },
   "sinan-cole": {
    "name": "Cólera",
@@ -748,13 +748,13 @@
    "name": "Dengue",
    "source": "sinan",
    "n_files": 27,
-   "total_size": 1078597656,
+   "total_size": 1078941156,
    "partition_n_ufs": 1,
    "partition_period_start": "2000",
    "partition_period_end": "2026",
    "partition_n_periods": 27,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-12-07T16:41:00"
+   "latest_update": "2026-12-15T11:57:00"
   },
   "sinan-derm": {
    "name": "Dermatoses ocupacionais",
