@@ -388,5 +388,20 @@
    "subpartition": null
   },
   "preliminary": false
+ },
+ {
+  "filename": "LEIVBR26.dbc",
+  "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/LEIVBR26.dbc",
+  "datetime": "2026-12-08T15:24:00",
+  "extension": "dbc",
+  "size": 425541,
+  "dataset": "sinan-leiv",
+  "partition": {
+   "uf": "br",
+   "year": 2026,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": true
  }
 ]

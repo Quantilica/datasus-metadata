@@ -939,14 +939,14 @@
   "sinan-leiv": {
    "name": "Leishmaniose Visceral",
    "source": "sinan",
-   "n_files": 26,
-   "total_size": 13423706,
+   "n_files": 27,
+   "total_size": 13849247,
    "partition_n_ufs": 1,
    "partition_period_start": "2000",
-   "partition_period_end": "2025",
-   "partition_n_periods": 26,
+   "partition_period_end": "2026",
+   "partition_n_periods": 27,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-09-03T16:07:00"
+   "latest_update": "2026-12-08T15:24:00"
   },
   "sinan-lept": {
    "name": "Leptospirose",
@@ -975,14 +975,14 @@
   "sinan-ltan": {
    "name": "Leishmaniose Tegumentar Americana",
    "source": "sinan",
-   "n_files": 26,
-   "total_size": 38750493,
+   "n_files": 27,
+   "total_size": 39369729,
    "partition_n_ufs": 1,
    "partition_period_start": "2000",
-   "partition_period_end": "2025",
-   "partition_n_periods": 26,
+   "partition_period_end": "2026",
+   "partition_n_periods": 27,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-09-14T12:23:00"
+   "latest_update": "2026-12-08T15:24:00"
   },
   "sinan-mala": {
    "name": "Malária",

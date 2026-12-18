@@ -388,5 +388,20 @@
    "subpartition": null
   },
   "preliminary": false
+ },
+ {
+  "filename": "LTANBR26.dbc",
+  "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/LTANBR26.dbc",
+  "datetime": "2026-12-08T15:24:00",
+  "extension": "dbc",
+  "size": 619236,
+  "dataset": "sinan-ltan",
+  "partition": {
+   "uf": "br",
+   "year": 2026,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": true
  }
 ]
