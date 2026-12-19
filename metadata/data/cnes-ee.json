@@ -48028,5 +48028,20 @@
    "subpartition": null
   },
   "preliminary": false
+ },
+ {
+  "filename": "EESP2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/EE/EESP2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 1140,
+  "dataset": "cnes-ee",
+  "partition": {
+   "uf": "sp",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
  }
 ]

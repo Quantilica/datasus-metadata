@@ -102463,5 +102463,410 @@
    "subpartition": null
   },
   "preliminary": false
+ },
+ {
+  "filename": "LTAC2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTAC2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 3621,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "ac",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTAL2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTAL2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 9681,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "al",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTAM2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTAM2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 9941,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "am",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTAP2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTAP2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 2513,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "ap",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTBA2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTBA2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 50311,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "ba",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTCE2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTCE2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 25962,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "ce",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTDF2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTDF2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 8187,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "df",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTES2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTES2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 13347,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "es",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTGO2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTGO2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 33221,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "go",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTMA2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTMA2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 23017,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "ma",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTMG2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTMG2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 63251,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "mg",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTMS2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTMS2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 11941,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "ms",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTMT2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTMT2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 15096,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "mt",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTPA2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTPA2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 25078,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "pa",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTPB2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTPB2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 16395,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "pb",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTPE2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTPE2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 28815,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "pe",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTPI2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTPI2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 13096,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "pi",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTPR2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTPR2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 39714,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "pr",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTRJ2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTRJ2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 46388,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "rj",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTRN2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTRN2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 13835,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "rn",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTRO2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTRO2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 10131,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "ro",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTRR2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTRR2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 2373,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "rr",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTRS2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTRS2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 35319,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "rs",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTSC2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTSC2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 25537,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "sc",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTSE2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTSE2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 5816,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "se",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTSP2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTSP2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 101018,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "sp",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "LTTO2611.dbc",
+  "full_path": "/dissemin/publicos/CNES/200508_/Dados/LT/LTTO2611.dbc",
+  "datetime": "2026-12-18T22:43:00",
+  "extension": "dbc",
+  "size": 8488,
+  "dataset": "cnes-lt",
+  "partition": {
+   "uf": "to",
+   "year": 2026,
+   "month": 11,
+   "subpartition": null
+  },
+  "preliminary": false
  }
 ]
