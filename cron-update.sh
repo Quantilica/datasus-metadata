@@ -58,6 +58,9 @@ fi
 # MODO DE EXECUÇÃO (Payload do cronjob): Executado automaticamente pelo timer
 # ==============================================================================
 
+# O systemd do usuário não garante ~/.local/bin (onde está o uv) no PATH.
+export PATH="${HOME}/.local/bin:${PATH}"
+
 # Entra na pasta do repositório
 cd "$REPO_DIR" || exit 1
 
