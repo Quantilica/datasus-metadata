@@ -52922,7 +52922,7 @@
  {
   "filename": "ACFAC2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
   "size": 2050,
   "dataset": "sia-acf",
@@ -52937,9 +52937,9 @@
  {
   "filename": "ACFAL2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6353,
+  "size": 6398,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -52952,9 +52952,9 @@
  {
   "filename": "ACFAM2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2667,
+  "size": 2664,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -52967,9 +52967,9 @@
  {
   "filename": "ACFAP2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2498,
+  "size": 2506,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -52982,9 +52982,9 @@
  {
   "filename": "ACFBA2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 15799,
+  "size": 16010,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -52997,9 +52997,9 @@
  {
   "filename": "ACFCE2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11985,
+  "size": 11697,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -53012,9 +53012,9 @@
  {
   "filename": "ACFDF2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2960,
+  "size": 2979,
   "dataset": "sia-acf",
   "partition": {
    "uf": "df",
@@ -53027,9 +53027,9 @@
  {
   "filename": "ACFES2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4275,
+  "size": 4241,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -53042,9 +53042,9 @@
  {
   "filename": "ACFGO2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4834,
+  "size": 4903,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -53057,9 +53057,9 @@
  {
   "filename": "ACFMA2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 7310,
+  "size": 7276,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -53072,9 +53072,9 @@
  {
   "filename": "ACFMG2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 26753,
+  "size": 27032,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -53087,9 +53087,9 @@
  {
   "filename": "ACFMS2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3949,
+  "size": 3865,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -53102,9 +53102,9 @@
  {
   "filename": "ACFMT2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4952,
+  "size": 4857,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -53117,9 +53117,9 @@
  {
   "filename": "ACFPA2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6661,
+  "size": 6723,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -53132,9 +53132,9 @@
  {
   "filename": "ACFPB2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4797,
+  "size": 4964,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -53147,9 +53147,9 @@
  {
   "filename": "ACFPE2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12794,
+  "size": 12726,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -53162,9 +53162,9 @@
  {
   "filename": "ACFPI2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4533,
+  "size": 4523,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -53177,9 +53177,9 @@
  {
   "filename": "ACFPR2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12542,
+  "size": 12547,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -53192,9 +53192,9 @@
  {
   "filename": "ACFRJ2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 16626,
+  "size": 16773,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -53207,9 +53207,9 @@
  {
   "filename": "ACFRN2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5368,
+  "size": 5323,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -53222,9 +53222,9 @@
  {
   "filename": "ACFRO2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2907,
+  "size": 2894,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -53237,9 +53237,9 @@
  {
   "filename": "ACFRR2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRR2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2161,
+  "size": 2158,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rr",
@@ -53252,9 +53252,9 @@
  {
   "filename": "ACFRS2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 14195,
+  "size": 14511,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -53267,9 +53267,9 @@
  {
   "filename": "ACFSC2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 8271,
+  "size": 8203,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -53282,9 +53282,9 @@
  {
   "filename": "ACFSE2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2675,
+  "size": 2677,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -53297,9 +53297,9 @@
  {
   "filename": "ACFSP2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 30366,
+  "size": 30360,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -53312,7 +53312,7 @@
  {
   "filename": "ACFTO2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2511.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
   "size": 2065,
   "dataset": "sia-acf",
@@ -53327,7 +53327,7 @@
  {
   "filename": "ACFAC2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
   "size": 1986,
   "dataset": "sia-acf",
@@ -53342,9 +53342,9 @@
  {
   "filename": "ACFAL2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4668,
+  "size": 4630,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -53357,9 +53357,9 @@
  {
   "filename": "ACFAM2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2978,
+  "size": 3059,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -53372,9 +53372,9 @@
  {
   "filename": "ACFAP2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2432,
+  "size": 2436,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -53387,9 +53387,9 @@
  {
   "filename": "ACFBA2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 16591,
+  "size": 16476,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -53402,9 +53402,9 @@
  {
   "filename": "ACFCE2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 8741,
+  "size": 8876,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -53417,9 +53417,9 @@
  {
   "filename": "ACFDF2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2433,
+  "size": 2441,
   "dataset": "sia-acf",
   "partition": {
    "uf": "df",
@@ -53432,9 +53432,9 @@
  {
   "filename": "ACFES2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4862,
+  "size": 4746,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -53447,9 +53447,9 @@
  {
   "filename": "ACFGO2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5857,
+  "size": 5831,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -53462,9 +53462,9 @@
  {
   "filename": "ACFMA2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6613,
+  "size": 6363,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -53477,9 +53477,9 @@
  {
   "filename": "ACFMG2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 22531,
+  "size": 23091,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -53492,9 +53492,9 @@
  {
   "filename": "ACFMS2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5726,
+  "size": 5698,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -53507,9 +53507,9 @@
  {
   "filename": "ACFMT2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5697,
+  "size": 5488,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -53522,9 +53522,9 @@
  {
   "filename": "ACFPA2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4400,
+  "size": 4475,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -53537,9 +53537,9 @@
  {
   "filename": "ACFPB2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4463,
+  "size": 4563,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -53552,9 +53552,9 @@
  {
   "filename": "ACFPE2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11876,
+  "size": 11573,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -53567,9 +53567,9 @@
  {
   "filename": "ACFPI2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4595,
+  "size": 4615,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -53582,9 +53582,9 @@
  {
   "filename": "ACFPR2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11731,
+  "size": 11872,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -53597,9 +53597,9 @@
  {
   "filename": "ACFRJ2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 14471,
+  "size": 14510,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -53612,9 +53612,9 @@
  {
   "filename": "ACFRN2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5296,
+  "size": 5431,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -53627,9 +53627,9 @@
  {
   "filename": "ACFRO2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2393,
+  "size": 2396,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -53642,9 +53642,9 @@
  {
   "filename": "ACFRS2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12798,
+  "size": 12548,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -53657,9 +53657,9 @@
  {
   "filename": "ACFSC2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 8801,
+  "size": 8922,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -53672,9 +53672,9 @@
  {
   "filename": "ACFSE2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3319,
+  "size": 3368,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -53687,9 +53687,9 @@
  {
   "filename": "ACFSP2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 31902,
+  "size": 32642,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -53702,9 +53702,9 @@
  {
   "filename": "ACFTO2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2512.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2240,
+  "size": 2228,
   "dataset": "sia-acf",
   "partition": {
    "uf": "to",
@@ -53717,9 +53717,9 @@
  {
   "filename": "ACFAC2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2333,
+  "size": 2338,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ac",
@@ -53732,9 +53732,9 @@
  {
   "filename": "ACFAL2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5192,
+  "size": 5185,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -53747,9 +53747,9 @@
  {
   "filename": "ACFAM2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3217,
+  "size": 3206,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -53762,9 +53762,9 @@
  {
   "filename": "ACFAP2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2460,
+  "size": 2461,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -53777,9 +53777,9 @@
  {
   "filename": "ACFBA2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 14682,
+  "size": 14942,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -53792,9 +53792,9 @@
  {
   "filename": "ACFCE2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11923,
+  "size": 11724,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -53807,9 +53807,9 @@
  {
   "filename": "ACFDF2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2942,
+  "size": 2929,
   "dataset": "sia-acf",
   "partition": {
    "uf": "df",
@@ -53822,9 +53822,9 @@
  {
   "filename": "ACFES2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4674,
+  "size": 4685,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -53837,9 +53837,9 @@
  {
   "filename": "ACFGO2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6366,
+  "size": 6412,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -53852,9 +53852,9 @@
  {
   "filename": "ACFMA2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6595,
+  "size": 6822,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -53867,9 +53867,9 @@
  {
   "filename": "ACFMG2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 22693,
+  "size": 22346,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -53882,9 +53882,9 @@
  {
   "filename": "ACFMS2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4001,
+  "size": 4044,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -53897,9 +53897,9 @@
  {
   "filename": "ACFMT2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5073,
+  "size": 4970,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -53912,9 +53912,9 @@
  {
   "filename": "ACFPA2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 7989,
+  "size": 8027,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -53927,9 +53927,9 @@
  {
   "filename": "ACFPB2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3745,
+  "size": 3675,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -53942,9 +53942,9 @@
  {
   "filename": "ACFPE2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 14088,
+  "size": 14042,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -53957,9 +53957,9 @@
  {
   "filename": "ACFPI2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4382,
+  "size": 4357,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -53972,9 +53972,9 @@
  {
   "filename": "ACFPR2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11889,
+  "size": 12249,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -53987,9 +53987,9 @@
  {
   "filename": "ACFRJ2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 14767,
+  "size": 14876,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -54002,9 +54002,9 @@
  {
   "filename": "ACFRN2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5454,
+  "size": 5514,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -54017,9 +54017,9 @@
  {
   "filename": "ACFRO2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2483,
+  "size": 2471,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -54032,9 +54032,9 @@
  {
   "filename": "ACFRS2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 13254,
+  "size": 13511,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -54047,9 +54047,9 @@
  {
   "filename": "ACFSC2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 7394,
+  "size": 7385,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -54062,9 +54062,9 @@
  {
   "filename": "ACFSE2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3600,
+  "size": 3601,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -54077,9 +54077,9 @@
  {
   "filename": "ACFSP2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 32955,
+  "size": 32880,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -54092,9 +54092,9 @@
  {
   "filename": "ACFTO2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2601.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2259,
+  "size": 2257,
   "dataset": "sia-acf",
   "partition": {
    "uf": "to",
@@ -54107,7 +54107,7 @@
  {
   "filename": "ACFAC2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
   "size": 2023,
   "dataset": "sia-acf",
@@ -54122,9 +54122,9 @@
  {
   "filename": "ACFAL2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5356,
+  "size": 5267,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -54137,9 +54137,9 @@
  {
   "filename": "ACFAM2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2891,
+  "size": 2922,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -54152,9 +54152,9 @@
  {
   "filename": "ACFAP2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2407,
+  "size": 2417,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -54167,9 +54167,9 @@
  {
   "filename": "ACFBA2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 14379,
+  "size": 14237,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -54182,9 +54182,9 @@
  {
   "filename": "ACFCE2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11950,
+  "size": 11832,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -54197,7 +54197,7 @@
  {
   "filename": "ACFDF2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
   "size": 1988,
   "dataset": "sia-acf",
@@ -54212,9 +54212,9 @@
  {
   "filename": "ACFES2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5272,
+  "size": 5195,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -54227,9 +54227,9 @@
  {
   "filename": "ACFGO2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4957,
+  "size": 4940,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -54242,9 +54242,9 @@
  {
   "filename": "ACFMA2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 7185,
+  "size": 7191,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -54257,9 +54257,9 @@
  {
   "filename": "ACFMG2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 24608,
+  "size": 24847,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -54272,9 +54272,9 @@
  {
   "filename": "ACFMS2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5129,
+  "size": 5275,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -54287,9 +54287,9 @@
  {
   "filename": "ACFMT2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5566,
+  "size": 5565,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -54302,9 +54302,9 @@
  {
   "filename": "ACFPA2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6225,
+  "size": 6307,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -54317,9 +54317,9 @@
  {
   "filename": "ACFPB2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3921,
+  "size": 3915,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -54332,9 +54332,9 @@
  {
   "filename": "ACFPE2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 13998,
+  "size": 14081,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -54347,9 +54347,9 @@
  {
   "filename": "ACFPI2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3752,
+  "size": 3833,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -54362,9 +54362,9 @@
  {
   "filename": "ACFPR2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 10829,
+  "size": 11039,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -54377,9 +54377,9 @@
  {
   "filename": "ACFRJ2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 15297,
+  "size": 15304,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -54392,9 +54392,9 @@
  {
   "filename": "ACFRN2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4926,
+  "size": 4971,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -54407,9 +54407,9 @@
  {
   "filename": "ACFRO2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2636,
+  "size": 2634,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -54422,9 +54422,9 @@
  {
   "filename": "ACFRS2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11723,
+  "size": 11674,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -54437,9 +54437,9 @@
  {
   "filename": "ACFSC2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 9516,
+  "size": 9245,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -54452,9 +54452,9 @@
  {
   "filename": "ACFSE2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2975,
+  "size": 2951,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -54467,9 +54467,9 @@
  {
   "filename": "ACFSP2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 28633,
+  "size": 29114,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -54482,9 +54482,9 @@
  {
   "filename": "ACFTO2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2602.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2518,
+  "size": 2527,
   "dataset": "sia-acf",
   "partition": {
    "uf": "to",
@@ -54497,9 +54497,9 @@
  {
   "filename": "ACFAC2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2215,
+  "size": 2220,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ac",
@@ -54512,9 +54512,9 @@
  {
   "filename": "ACFAL2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6202,
+  "size": 6118,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -54527,9 +54527,9 @@
  {
   "filename": "ACFAM2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2924,
+  "size": 2910,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -54542,9 +54542,9 @@
  {
   "filename": "ACFAP2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2542,
+  "size": 2524,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -54557,9 +54557,9 @@
  {
   "filename": "ACFBA2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 16327,
+  "size": 16832,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -54572,9 +54572,9 @@
  {
   "filename": "ACFCE2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11361,
+  "size": 11676,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -54587,9 +54587,9 @@
  {
   "filename": "ACFDF2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2554,
+  "size": 2552,
   "dataset": "sia-acf",
   "partition": {
    "uf": "df",
@@ -54602,9 +54602,9 @@
  {
   "filename": "ACFES2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4716,
+  "size": 4762,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -54617,9 +54617,9 @@
  {
   "filename": "ACFGO2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5901,
+  "size": 5903,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -54632,9 +54632,9 @@
  {
   "filename": "ACFMA2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6261,
+  "size": 6256,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -54647,9 +54647,9 @@
  {
   "filename": "ACFMG2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 28325,
+  "size": 28484,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -54662,9 +54662,9 @@
  {
   "filename": "ACFMS2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4884,
+  "size": 4964,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -54677,9 +54677,9 @@
  {
   "filename": "ACFMT2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5413,
+  "size": 5367,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -54692,9 +54692,9 @@
  {
   "filename": "ACFPA2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5229,
+  "size": 5375,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -54707,9 +54707,9 @@
  {
   "filename": "ACFPB2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4693,
+  "size": 4770,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -54722,9 +54722,9 @@
  {
   "filename": "ACFPE2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12197,
+  "size": 11961,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -54737,9 +54737,9 @@
  {
   "filename": "ACFPI2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4252,
+  "size": 4268,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -54752,9 +54752,9 @@
  {
   "filename": "ACFPR2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12254,
+  "size": 12189,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -54767,9 +54767,9 @@
  {
   "filename": "ACFRJ2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 17611,
+  "size": 17175,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -54782,9 +54782,9 @@
  {
   "filename": "ACFRN2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6207,
+  "size": 6183,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -54797,9 +54797,9 @@
  {
   "filename": "ACFRO2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3251,
+  "size": 3246,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -54812,9 +54812,9 @@
  {
   "filename": "ACFRR2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRR2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2382,
+  "size": 2391,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rr",
@@ -54827,9 +54827,9 @@
  {
   "filename": "ACFRS2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 13563,
+  "size": 13650,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -54842,9 +54842,9 @@
  {
   "filename": "ACFSC2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 10226,
+  "size": 10246,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -54857,9 +54857,9 @@
  {
   "filename": "ACFSE2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2988,
+  "size": 2994,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -54872,9 +54872,9 @@
  {
   "filename": "ACFSP2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 38071,
+  "size": 38286,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -54887,9 +54887,9 @@
  {
   "filename": "ACFTO2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2603.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2705,
+  "size": 2706,
   "dataset": "sia-acf",
   "partition": {
    "uf": "to",
@@ -54902,9 +54902,9 @@
  {
   "filename": "ACFAC2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2627,
+  "size": 2562,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ac",
@@ -54917,9 +54917,9 @@
  {
   "filename": "ACFAL2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4607,
+  "size": 4526,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -54932,9 +54932,9 @@
  {
   "filename": "ACFAM2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2934,
+  "size": 2919,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -54947,9 +54947,9 @@
  {
   "filename": "ACFAP2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2388,
+  "size": 2390,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -54962,9 +54962,9 @@
  {
   "filename": "ACFBA2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 17103,
+  "size": 17389,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -54977,9 +54977,9 @@
  {
   "filename": "ACFCE2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12464,
+  "size": 12327,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -54992,9 +54992,9 @@
  {
   "filename": "ACFDF2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3351,
+  "size": 3340,
   "dataset": "sia-acf",
   "partition": {
    "uf": "df",
@@ -55007,9 +55007,9 @@
  {
   "filename": "ACFES2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5220,
+  "size": 5243,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -55022,9 +55022,9 @@
  {
   "filename": "ACFGO2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 7361,
+  "size": 7109,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -55037,9 +55037,9 @@
  {
   "filename": "ACFMA2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5795,
+  "size": 5791,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -55052,9 +55052,9 @@
  {
   "filename": "ACFMG2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 26143,
+  "size": 26814,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -55067,9 +55067,9 @@
  {
   "filename": "ACFMS2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3680,
+  "size": 3790,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -55082,9 +55082,9 @@
  {
   "filename": "ACFMT2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4498,
+  "size": 4543,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -55097,9 +55097,9 @@
  {
   "filename": "ACFPA2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5683,
+  "size": 5844,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -55112,9 +55112,9 @@
  {
   "filename": "ACFPB2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5002,
+  "size": 4816,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -55127,9 +55127,9 @@
  {
   "filename": "ACFPE2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11541,
+  "size": 11344,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -55142,9 +55142,9 @@
  {
   "filename": "ACFPI2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4069,
+  "size": 4094,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -55157,9 +55157,9 @@
  {
   "filename": "ACFPR2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12312,
+  "size": 12423,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -55172,9 +55172,9 @@
  {
   "filename": "ACFRJ2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 15089,
+  "size": 14820,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -55187,9 +55187,9 @@
  {
   "filename": "ACFRN2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5231,
+  "size": 5291,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -55202,9 +55202,9 @@
  {
   "filename": "ACFRO2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3166,
+  "size": 3157,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -55217,9 +55217,9 @@
  {
   "filename": "ACFRR2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRR2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2600,
+  "size": 2584,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rr",
@@ -55232,9 +55232,9 @@
  {
   "filename": "ACFRS2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 13322,
+  "size": 13361,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -55247,9 +55247,9 @@
  {
   "filename": "ACFSC2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 9030,
+  "size": 9024,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -55262,9 +55262,9 @@
  {
   "filename": "ACFSE2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2559,
+  "size": 2563,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -55277,9 +55277,9 @@
  {
   "filename": "ACFSP2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 35619,
+  "size": 35976,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -55292,9 +55292,9 @@
  {
   "filename": "ACFTO2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2604.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2448,
+  "size": 2422,
   "dataset": "sia-acf",
   "partition": {
    "uf": "to",
@@ -55307,9 +55307,9 @@
  {
   "filename": "ACFAC2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2259,
+  "size": 2249,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ac",
@@ -55322,9 +55322,9 @@
  {
   "filename": "ACFAL2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4610,
+  "size": 4880,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -55337,9 +55337,9 @@
  {
   "filename": "ACFAM2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2716,
+  "size": 2718,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -55352,9 +55352,9 @@
  {
   "filename": "ACFAP2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2309,
+  "size": 2299,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -55367,9 +55367,9 @@
  {
   "filename": "ACFBA2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 14550,
+  "size": 14222,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -55382,9 +55382,9 @@
  {
   "filename": "ACFCE2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11023,
+  "size": 10931,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -55397,9 +55397,9 @@
  {
   "filename": "ACFDF2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2209,
+  "size": 2203,
   "dataset": "sia-acf",
   "partition": {
    "uf": "df",
@@ -55412,9 +55412,9 @@
  {
   "filename": "ACFES2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4544,
+  "size": 4605,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -55427,9 +55427,9 @@
  {
   "filename": "ACFGO2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 7056,
+  "size": 6874,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -55442,9 +55442,9 @@
  {
   "filename": "ACFMA2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 7143,
+  "size": 7117,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -55457,9 +55457,9 @@
  {
   "filename": "ACFMG2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 24232,
+  "size": 24421,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -55472,9 +55472,9 @@
  {
   "filename": "ACFMS2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4075,
+  "size": 4112,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -55487,9 +55487,9 @@
  {
   "filename": "ACFMT2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4896,
+  "size": 4923,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -55502,9 +55502,9 @@
  {
   "filename": "ACFPA2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6113,
+  "size": 5928,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -55517,9 +55517,9 @@
  {
   "filename": "ACFPB2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3165,
+  "size": 3199,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -55532,9 +55532,9 @@
  {
   "filename": "ACFPE2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 14486,
+  "size": 14073,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -55547,9 +55547,9 @@
  {
   "filename": "ACFPI2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3573,
+  "size": 3544,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -55562,9 +55562,9 @@
  {
   "filename": "ACFPR2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11857,
+  "size": 11396,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -55577,9 +55577,9 @@
  {
   "filename": "ACFRJ2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 14388,
+  "size": 14790,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -55592,9 +55592,9 @@
  {
   "filename": "ACFRN2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4829,
+  "size": 4846,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -55607,9 +55607,9 @@
  {
   "filename": "ACFRO2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2998,
+  "size": 3006,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -55622,7 +55622,7 @@
  {
   "filename": "ACFRR2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRR2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
   "size": 2466,
   "dataset": "sia-acf",
@@ -55637,9 +55637,9 @@
  {
   "filename": "ACFRS2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 10200,
+  "size": 10104,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -55652,9 +55652,9 @@
  {
   "filename": "ACFSC2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 8759,
+  "size": 8694,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -55667,9 +55667,9 @@
  {
   "filename": "ACFSE2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2959,
+  "size": 2914,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -55682,9 +55682,9 @@
  {
   "filename": "ACFSP2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 32031,
+  "size": 32131,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -55697,9 +55697,9 @@
  {
   "filename": "ACFTO2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2605.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2709,
+  "size": 2699,
   "dataset": "sia-acf",
   "partition": {
    "uf": "to",
@@ -55712,9 +55712,9 @@
  {
   "filename": "ACFAC2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2527,
+  "size": 2530,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ac",
@@ -55727,9 +55727,9 @@
  {
   "filename": "ACFAL2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4455,
+  "size": 4430,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -55742,9 +55742,9 @@
  {
   "filename": "ACFAM2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2759,
+  "size": 2787,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -55757,9 +55757,9 @@
  {
   "filename": "ACFAP2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2181,
+  "size": 2183,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -55772,9 +55772,9 @@
  {
   "filename": "ACFBA2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 15361,
+  "size": 15215,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -55787,9 +55787,9 @@
  {
   "filename": "ACFCE2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12937,
+  "size": 13100,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -55802,9 +55802,9 @@
  {
   "filename": "ACFDF2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2947,
+  "size": 2949,
   "dataset": "sia-acf",
   "partition": {
    "uf": "df",
@@ -55817,9 +55817,9 @@
  {
   "filename": "ACFES2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4861,
+  "size": 4908,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -55832,9 +55832,9 @@
  {
   "filename": "ACFGO2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6026,
+  "size": 6087,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -55847,9 +55847,9 @@
  {
   "filename": "ACFMA2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5952,
+  "size": 5861,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -55862,9 +55862,9 @@
  {
   "filename": "ACFMG2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 27178,
+  "size": 27571,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -55877,9 +55877,9 @@
  {
   "filename": "ACFMS2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4568,
+  "size": 4549,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -55892,9 +55892,9 @@
  {
   "filename": "ACFMT2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4842,
+  "size": 4671,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -55907,9 +55907,9 @@
  {
   "filename": "ACFPA2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5643,
+  "size": 5641,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -55922,9 +55922,9 @@
  {
   "filename": "ACFPB2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3884,
+  "size": 3895,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -55937,9 +55937,9 @@
  {
   "filename": "ACFPE2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 13376,
+  "size": 13360,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -55952,9 +55952,9 @@
  {
   "filename": "ACFPI2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3719,
+  "size": 3771,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -55967,9 +55967,9 @@
  {
   "filename": "ACFPR2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 10906,
+  "size": 10578,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -55982,9 +55982,9 @@
  {
   "filename": "ACFRJ2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12744,
+  "size": 13298,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -55997,9 +55997,9 @@
  {
   "filename": "ACFRN2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4143,
+  "size": 4119,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -56012,9 +56012,9 @@
  {
   "filename": "ACFRO2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2672,
+  "size": 2663,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -56027,9 +56027,9 @@
  {
   "filename": "ACFRR2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRR2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2238,
+  "size": 2243,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rr",
@@ -56042,9 +56042,9 @@
  {
   "filename": "ACFRS2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11435,
+  "size": 11170,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -56057,9 +56057,9 @@
  {
   "filename": "ACFSC2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 7162,
+  "size": 6911,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -56072,9 +56072,9 @@
  {
   "filename": "ACFSE2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2845,
+  "size": 2779,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -56087,9 +56087,9 @@
  {
   "filename": "ACFSP2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 30595,
+  "size": 30660,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -56102,9 +56102,9 @@
  {
   "filename": "ACFTO2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2606.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2525,
+  "size": 2537,
   "dataset": "sia-acf",
   "partition": {
    "uf": "to",
@@ -56117,9 +56117,9 @@
  {
   "filename": "ACFAC2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2379,
+  "size": 2372,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ac",
@@ -56132,9 +56132,9 @@
  {
   "filename": "ACFAL2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4589,
+  "size": 4456,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -56147,9 +56147,9 @@
  {
   "filename": "ACFAM2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3133,
+  "size": 3110,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -56162,9 +56162,9 @@
  {
   "filename": "ACFAP2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2285,
+  "size": 2277,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -56177,9 +56177,9 @@
  {
   "filename": "ACFBA2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 14730,
+  "size": 15439,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -56192,9 +56192,9 @@
  {
   "filename": "ACFCE2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11890,
+  "size": 12133,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -56207,9 +56207,9 @@
  {
   "filename": "ACFDF2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2583,
+  "size": 2576,
   "dataset": "sia-acf",
   "partition": {
    "uf": "df",
@@ -56222,9 +56222,9 @@
  {
   "filename": "ACFES2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4829,
+  "size": 4880,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -56237,9 +56237,9 @@
  {
   "filename": "ACFGO2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4837,
+  "size": 4729,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -56252,9 +56252,9 @@
  {
   "filename": "ACFMA2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6756,
+  "size": 7015,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -56267,9 +56267,9 @@
  {
   "filename": "ACFMG2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 24605,
+  "size": 24671,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -56282,9 +56282,9 @@
  {
   "filename": "ACFMS2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4799,
+  "size": 4694,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -56297,9 +56297,9 @@
  {
   "filename": "ACFMT2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4475,
+  "size": 4462,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -56312,9 +56312,9 @@
  {
   "filename": "ACFPA2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4110,
+  "size": 5959,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -56327,9 +56327,9 @@
  {
   "filename": "ACFPB2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3467,
+  "size": 2999,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -56342,9 +56342,9 @@
  {
   "filename": "ACFPE2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 13618,
+  "size": 13379,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -56357,9 +56357,9 @@
  {
   "filename": "ACFPI2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3454,
+  "size": 3511,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -56372,9 +56372,9 @@
  {
   "filename": "ACFPR2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11422,
+  "size": 11389,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -56387,9 +56387,9 @@
  {
   "filename": "ACFRJ2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 15310,
+  "size": 15282,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -56402,9 +56402,9 @@
  {
   "filename": "ACFRN2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5283,
+  "size": 5332,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -56417,9 +56417,9 @@
  {
   "filename": "ACFRO2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2709,
+  "size": 2745,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -56432,7 +56432,7 @@
  {
   "filename": "ACFRR2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRR2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
   "size": 2261,
   "dataset": "sia-acf",
@@ -56447,9 +56447,9 @@
  {
   "filename": "ACFRS2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 9559,
+  "size": 9196,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -56462,9 +56462,9 @@
  {
   "filename": "ACFSC2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 7890,
+  "size": 7927,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -56477,9 +56477,9 @@
  {
   "filename": "ACFSE2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3271,
+  "size": 3300,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -56492,9 +56492,9 @@
  {
   "filename": "ACFSP2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 32744,
+  "size": 32655,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -56507,9 +56507,9 @@
  {
   "filename": "ACFTO2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2607.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2254,
+  "size": 2257,
   "dataset": "sia-acf",
   "partition": {
    "uf": "to",
@@ -56522,9 +56522,9 @@
  {
   "filename": "ACFAC2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2428,
+  "size": 2404,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ac",
@@ -56537,9 +56537,9 @@
  {
   "filename": "ACFAL2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4679,
+  "size": 4520,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -56552,9 +56552,9 @@
  {
   "filename": "ACFAM2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2875,
+  "size": 2858,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -56567,9 +56567,9 @@
  {
   "filename": "ACFAP2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2295,
+  "size": 2285,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -56582,9 +56582,9 @@
  {
   "filename": "ACFBA2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 13914,
+  "size": 14301,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -56597,9 +56597,9 @@
  {
   "filename": "ACFCE2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11625,
+  "size": 12107,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -56612,9 +56612,9 @@
  {
   "filename": "ACFDF2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3195,
+  "size": 3259,
   "dataset": "sia-acf",
   "partition": {
    "uf": "df",
@@ -56627,9 +56627,9 @@
  {
   "filename": "ACFES2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5147,
+  "size": 5178,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -56642,9 +56642,9 @@
  {
   "filename": "ACFGO2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5424,
+  "size": 5485,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -56657,9 +56657,9 @@
  {
   "filename": "ACFMA2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5655,
+  "size": 5545,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -56672,9 +56672,9 @@
  {
   "filename": "ACFMG2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 28401,
+  "size": 27388,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -56687,9 +56687,9 @@
  {
   "filename": "ACFMS2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3619,
+  "size": 3579,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -56702,9 +56702,9 @@
  {
   "filename": "ACFMT2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3880,
+  "size": 4233,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -56717,9 +56717,9 @@
  {
   "filename": "ACFPA2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3779,
+  "size": 4406,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -56732,9 +56732,9 @@
  {
   "filename": "ACFPB2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3658,
+  "size": 3980,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -56747,9 +56747,9 @@
  {
   "filename": "ACFPE2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11532,
+  "size": 11936,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -56762,9 +56762,9 @@
  {
   "filename": "ACFPI2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4033,
+  "size": 4027,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -56777,9 +56777,9 @@
  {
   "filename": "ACFPR2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11964,
+  "size": 11911,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -56792,9 +56792,9 @@
  {
   "filename": "ACFRJ2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11310,
+  "size": 11378,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -56807,9 +56807,9 @@
  {
   "filename": "ACFRN2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4163,
+  "size": 4123,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -56822,9 +56822,9 @@
  {
   "filename": "ACFRO2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2329,
+  "size": 2542,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -56837,9 +56837,9 @@
  {
   "filename": "ACFRR2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRR2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2172,
+  "size": 2166,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rr",
@@ -56852,9 +56852,9 @@
  {
   "filename": "ACFRS2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 10195,
+  "size": 9967,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -56867,9 +56867,9 @@
  {
   "filename": "ACFSC2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 7909,
+  "size": 7955,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -56882,9 +56882,9 @@
  {
   "filename": "ACFSE2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2834,
+  "size": 2782,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -56897,9 +56897,9 @@
  {
   "filename": "ACFSP2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 32281,
+  "size": 32910,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -56912,9 +56912,9 @@
  {
   "filename": "ACFTO2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2608.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2261,
+  "size": 2265,
   "dataset": "sia-acf",
   "partition": {
    "uf": "to",
@@ -56927,9 +56927,9 @@
  {
   "filename": "ACFAC2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2326,
+  "size": 2332,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ac",
@@ -56942,9 +56942,9 @@
  {
   "filename": "ACFAL2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4817,
+  "size": 4850,
   "dataset": "sia-acf",
   "partition": {
    "uf": "al",
@@ -56957,9 +56957,9 @@
  {
   "filename": "ACFAM2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2776,
+  "size": 2784,
   "dataset": "sia-acf",
   "partition": {
    "uf": "am",
@@ -56972,9 +56972,9 @@
  {
   "filename": "ACFAP2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2378,
+  "size": 2368,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ap",
@@ -56987,9 +56987,9 @@
  {
   "filename": "ACFBA2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12375,
+  "size": 13209,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ba",
@@ -57002,9 +57002,9 @@
  {
   "filename": "ACFCE2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11179,
+  "size": 11357,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ce",
@@ -57017,9 +57017,9 @@
  {
   "filename": "ACFDF2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2970,
+  "size": 2935,
   "dataset": "sia-acf",
   "partition": {
    "uf": "df",
@@ -57032,9 +57032,9 @@
  {
   "filename": "ACFES2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 5734,
+  "size": 5770,
   "dataset": "sia-acf",
   "partition": {
    "uf": "es",
@@ -57047,9 +57047,9 @@
  {
   "filename": "ACFGO2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6445,
+  "size": 6576,
   "dataset": "sia-acf",
   "partition": {
    "uf": "go",
@@ -57062,9 +57062,9 @@
  {
   "filename": "ACFMA2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 6416,
+  "size": 6622,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ma",
@@ -57077,9 +57077,9 @@
  {
   "filename": "ACFMG2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 22820,
+  "size": 24520,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mg",
@@ -57092,9 +57092,9 @@
  {
   "filename": "ACFMS2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3648,
+  "size": 4060,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ms",
@@ -57107,9 +57107,9 @@
  {
   "filename": "ACFMT2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3497,
+  "size": 4204,
   "dataset": "sia-acf",
   "partition": {
    "uf": "mt",
@@ -57122,9 +57122,9 @@
  {
   "filename": "ACFPA2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2624,
+  "size": 3841,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pa",
@@ -57137,9 +57137,9 @@
  {
   "filename": "ACFPB2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 3962,
+  "size": 4061,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pb",
@@ -57152,9 +57152,9 @@
  {
   "filename": "ACFPE2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 10103,
+  "size": 10149,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pe",
@@ -57167,9 +57167,9 @@
  {
   "filename": "ACFPI2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2910,
+  "size": 3703,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pi",
@@ -57182,9 +57182,9 @@
  {
   "filename": "ACFPR2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 11168,
+  "size": 11355,
   "dataset": "sia-acf",
   "partition": {
    "uf": "pr",
@@ -57197,9 +57197,9 @@
  {
   "filename": "ACFRJ2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12186,
+  "size": 12713,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rj",
@@ -57212,9 +57212,9 @@
  {
   "filename": "ACFRN2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 4590,
+  "size": 4764,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rn",
@@ -57227,9 +57227,9 @@
  {
   "filename": "ACFRO2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2298,
+  "size": 2294,
   "dataset": "sia-acf",
   "partition": {
    "uf": "ro",
@@ -57242,9 +57242,9 @@
  {
   "filename": "ACFRS2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 12757,
+  "size": 12569,
   "dataset": "sia-acf",
   "partition": {
    "uf": "rs",
@@ -57257,9 +57257,9 @@
  {
   "filename": "ACFSC2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 8211,
+  "size": 8444,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sc",
@@ -57272,9 +57272,9 @@
  {
   "filename": "ACFSE2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2786,
+  "size": 2799,
   "dataset": "sia-acf",
   "partition": {
    "uf": "se",
@@ -57287,9 +57287,9 @@
  {
   "filename": "ACFSP2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 32972,
+  "size": 33279,
   "dataset": "sia-acf",
   "partition": {
    "uf": "sp",
@@ -57302,14 +57302,419 @@
  {
   "filename": "ACFTO2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2609.dbc",
-  "datetime": "2026-11-19T15:37:00",
+  "datetime": "2026-12-21T16:27:00",
   "extension": "dbc",
-  "size": 2594,
+  "size": 2596,
   "dataset": "sia-acf",
   "partition": {
    "uf": "to",
    "year": 2026,
    "month": 9,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFAC2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAC2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 2303,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "ac",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFAL2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAL2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 4597,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "al",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFAM2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAM2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 2783,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "am",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFAP2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFAP2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 2311,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "ap",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFBA2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFBA2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 14473,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "ba",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFCE2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFCE2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 9544,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "ce",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFDF2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFDF2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 2225,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "df",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFES2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFES2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 5521,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "es",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFGO2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFGO2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 6319,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "go",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFMA2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMA2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 5264,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "ma",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFMG2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMG2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 23765,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "mg",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFMS2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMS2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 3180,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "ms",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFMT2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFMT2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 4070,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "mt",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFPA2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPA2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 4091,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "pa",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFPB2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPB2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 3450,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "pb",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFPE2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPE2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 10133,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "pe",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFPI2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPI2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 3315,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "pi",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFPR2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFPR2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 11691,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "pr",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFRJ2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRJ2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 14589,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "rj",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFRN2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRN2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 5011,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "rn",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFRO2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRO2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 2620,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "ro",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFRR2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRR2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 2150,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "rr",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFRS2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFRS2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 10676,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "rs",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFSC2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSC2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 8627,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "sc",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFSE2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSE2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 3080,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "se",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFSP2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFSP2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 31362,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "sp",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ACFTO2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ACFTO2610.dbc",
+  "datetime": "2026-12-21T16:27:00",
+  "extension": "dbc",
+  "size": 2842,
+  "dataset": "sia-acf",
+  "partition": {
+   "uf": "to",
+   "year": 2026,
+   "month": 10,
    "subpartition": null
   },
   "preliminary": false

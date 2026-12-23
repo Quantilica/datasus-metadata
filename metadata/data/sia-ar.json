@@ -78497,9 +78497,9 @@
  {
   "filename": "ARAC2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 3993,
+  "size": 3953,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ac",
@@ -78512,9 +78512,9 @@
  {
   "filename": "ARAL2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13315,
+  "size": 13235,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -78527,9 +78527,9 @@
  {
   "filename": "ARAM2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 3566,
+  "size": 3535,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -78542,9 +78542,9 @@
  {
   "filename": "ARBA2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 54845,
+  "size": 54569,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -78557,9 +78557,9 @@
  {
   "filename": "ARCE2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 54486,
+  "size": 54103,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -78572,9 +78572,9 @@
  {
   "filename": "ARDF2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12988,
+  "size": 13104,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -78587,9 +78587,9 @@
  {
   "filename": "ARES2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 22440,
+  "size": 22435,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -78602,9 +78602,9 @@
  {
   "filename": "ARGO2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 28468,
+  "size": 28741,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -78617,9 +78617,9 @@
  {
   "filename": "ARMA2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 22754,
+  "size": 22564,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -78632,9 +78632,9 @@
  {
   "filename": "ARMG2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 174217,
+  "size": 174333,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -78647,9 +78647,9 @@
  {
   "filename": "ARMS2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 9282,
+  "size": 9253,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -78662,9 +78662,9 @@
  {
   "filename": "ARMT2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 9693,
+  "size": 9627,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -78677,9 +78677,9 @@
  {
   "filename": "ARPA2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 19604,
+  "size": 19532,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pa",
@@ -78692,9 +78692,9 @@
  {
   "filename": "ARPB2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 20188,
+  "size": 20206,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -78707,7 +78707,7 @@
  {
   "filename": "ARPE2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
   "size": 41084,
   "dataset": "sia-ar",
@@ -78722,9 +78722,9 @@
  {
   "filename": "ARPI2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11047,
+  "size": 11083,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -78737,9 +78737,9 @@
  {
   "filename": "ARPR2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 107379,
+  "size": 107521,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -78752,9 +78752,9 @@
  {
   "filename": "ARRJ2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 80211,
+  "size": 80433,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -78767,9 +78767,9 @@
  {
   "filename": "ARRN2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 19399,
+  "size": 19364,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -78782,9 +78782,9 @@
  {
   "filename": "ARRO2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12275,
+  "size": 12258,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -78797,9 +78797,9 @@
  {
   "filename": "ARRS2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 103474,
+  "size": 103582,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -78812,9 +78812,9 @@
  {
   "filename": "ARSC2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 59066,
+  "size": 58832,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -78827,9 +78827,9 @@
  {
   "filename": "ARSE2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 8259,
+  "size": 8294,
   "dataset": "sia-ar",
   "partition": {
    "uf": "se",
@@ -78842,9 +78842,9 @@
  {
   "filename": "ARSP2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 318382,
+  "size": 318177,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -78857,9 +78857,9 @@
  {
   "filename": "ARTO2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2511.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 9716,
+  "size": 9647,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
@@ -78872,9 +78872,9 @@
  {
   "filename": "ARAC2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4181,
+  "size": 4173,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ac",
@@ -78887,9 +78887,9 @@
  {
   "filename": "ARAL2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11290,
+  "size": 11321,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -78902,9 +78902,9 @@
  {
   "filename": "ARAM2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 8225,
+  "size": 8334,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -78917,7 +78917,7 @@
  {
   "filename": "ARAP2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
   "size": 2632,
   "dataset": "sia-ar",
@@ -78932,9 +78932,9 @@
  {
   "filename": "ARBA2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 59812,
+  "size": 60940,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -78947,9 +78947,9 @@
  {
   "filename": "ARCE2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 49232,
+  "size": 49160,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -78962,9 +78962,9 @@
  {
   "filename": "ARDF2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13312,
+  "size": 13075,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -78977,9 +78977,9 @@
  {
   "filename": "ARES2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 23267,
+  "size": 23343,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -78992,9 +78992,9 @@
  {
   "filename": "ARGO2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 24096,
+  "size": 23732,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -79007,9 +79007,9 @@
  {
   "filename": "ARMA2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 18259,
+  "size": 18077,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -79022,9 +79022,9 @@
  {
   "filename": "ARMG2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 186084,
+  "size": 181344,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -79037,9 +79037,9 @@
  {
   "filename": "ARMS2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11913,
+  "size": 11853,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -79052,9 +79052,9 @@
  {
   "filename": "ARMT2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13142,
+  "size": 13049,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -79067,9 +79067,9 @@
  {
   "filename": "ARPA2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 18591,
+  "size": 18587,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pa",
@@ -79082,9 +79082,9 @@
  {
   "filename": "ARPB2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 22294,
+  "size": 22407,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -79097,9 +79097,9 @@
  {
   "filename": "ARPE2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 39804,
+  "size": 40014,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pe",
@@ -79112,9 +79112,9 @@
  {
   "filename": "ARPI2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13844,
+  "size": 13947,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -79127,9 +79127,9 @@
  {
   "filename": "ARPR2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 103413,
+  "size": 105719,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -79142,9 +79142,9 @@
  {
   "filename": "ARRJ2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 72362,
+  "size": 73328,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -79157,9 +79157,9 @@
  {
   "filename": "ARRN2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 15965,
+  "size": 15956,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -79172,9 +79172,9 @@
  {
   "filename": "ARRO2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11060,
+  "size": 11111,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -79187,9 +79187,9 @@
  {
   "filename": "ARRS2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 99986,
+  "size": 100831,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -79202,9 +79202,9 @@
  {
   "filename": "ARSC2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 51970,
+  "size": 52545,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -79217,7 +79217,7 @@
  {
   "filename": "ARSE2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
   "size": 9594,
   "dataset": "sia-ar",
@@ -79232,9 +79232,9 @@
  {
   "filename": "ARSP2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 315238,
+  "size": 318389,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -79247,9 +79247,9 @@
  {
   "filename": "ARTO2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2512.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11132,
+  "size": 11016,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
@@ -79262,7 +79262,7 @@
  {
   "filename": "ARAC2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
   "size": 3779,
   "dataset": "sia-ar",
@@ -79277,9 +79277,9 @@
  {
   "filename": "ARAL2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 15130,
+  "size": 15149,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -79292,9 +79292,9 @@
  {
   "filename": "ARAM2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 6982,
+  "size": 6917,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -79307,9 +79307,9 @@
  {
   "filename": "ARAP2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 3816,
+  "size": 3775,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ap",
@@ -79322,9 +79322,9 @@
  {
   "filename": "ARBA2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 59591,
+  "size": 59196,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -79337,9 +79337,9 @@
  {
   "filename": "ARCE2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 52466,
+  "size": 52164,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -79352,9 +79352,9 @@
  {
   "filename": "ARDF2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 10285,
+  "size": 10322,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -79367,9 +79367,9 @@
  {
   "filename": "ARES2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 24678,
+  "size": 24817,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -79382,9 +79382,9 @@
  {
   "filename": "ARGO2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 25070,
+  "size": 25074,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -79397,9 +79397,9 @@
  {
   "filename": "ARMA2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 20354,
+  "size": 20458,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -79412,9 +79412,9 @@
  {
   "filename": "ARMG2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 174463,
+  "size": 174250,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -79427,9 +79427,9 @@
  {
   "filename": "ARMS2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12491,
+  "size": 12393,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -79442,9 +79442,9 @@
  {
   "filename": "ARMT2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12435,
+  "size": 12303,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -79457,9 +79457,9 @@
  {
   "filename": "ARPA2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 16102,
+  "size": 16253,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pa",
@@ -79472,9 +79472,9 @@
  {
   "filename": "ARPB2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 21505,
+  "size": 21537,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -79487,9 +79487,9 @@
  {
   "filename": "ARPE2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 41278,
+  "size": 41370,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pe",
@@ -79502,9 +79502,9 @@
  {
   "filename": "ARPI2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 14409,
+  "size": 14339,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -79517,9 +79517,9 @@
  {
   "filename": "ARPR2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 107943,
+  "size": 106895,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -79532,9 +79532,9 @@
  {
   "filename": "ARRJ2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 66427,
+  "size": 66158,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -79547,9 +79547,9 @@
  {
   "filename": "ARRN2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 17859,
+  "size": 17632,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -79562,9 +79562,9 @@
  {
   "filename": "ARRO2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12066,
+  "size": 11992,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -79577,9 +79577,9 @@
  {
   "filename": "ARRS2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 102302,
+  "size": 102172,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -79592,9 +79592,9 @@
  {
   "filename": "ARSC2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 61919,
+  "size": 61962,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -79607,9 +79607,9 @@
  {
   "filename": "ARSE2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 8462,
+  "size": 8497,
   "dataset": "sia-ar",
   "partition": {
    "uf": "se",
@@ -79622,9 +79622,9 @@
  {
   "filename": "ARSP2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 317510,
+  "size": 317066,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -79637,9 +79637,9 @@
  {
   "filename": "ARTO2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2601.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 9834,
+  "size": 9824,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
@@ -79652,9 +79652,9 @@
  {
   "filename": "ARAC2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4204,
+  "size": 4201,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ac",
@@ -79667,9 +79667,9 @@
  {
   "filename": "ARAL2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 14335,
+  "size": 14271,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -79682,9 +79682,9 @@
  {
   "filename": "ARAM2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4980,
+  "size": 4953,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -79697,9 +79697,9 @@
  {
   "filename": "ARAP2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 3735,
+  "size": 3750,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ap",
@@ -79712,9 +79712,9 @@
  {
   "filename": "ARBA2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 63522,
+  "size": 63289,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -79727,9 +79727,9 @@
  {
   "filename": "ARCE2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 38683,
+  "size": 38893,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -79742,9 +79742,9 @@
  {
   "filename": "ARDF2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 9992,
+  "size": 10005,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -79757,9 +79757,9 @@
  {
   "filename": "ARES2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 24568,
+  "size": 24732,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -79772,9 +79772,9 @@
  {
   "filename": "ARGO2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 21254,
+  "size": 21129,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -79787,9 +79787,9 @@
  {
   "filename": "ARMA2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 18857,
+  "size": 18984,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -79802,9 +79802,9 @@
  {
   "filename": "ARMG2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 165857,
+  "size": 166973,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -79817,9 +79817,9 @@
  {
   "filename": "ARMS2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13859,
+  "size": 13820,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -79832,9 +79832,9 @@
  {
   "filename": "ARMT2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12496,
+  "size": 12514,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -79847,9 +79847,9 @@
  {
   "filename": "ARPA2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 20508,
+  "size": 20540,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pa",
@@ -79862,9 +79862,9 @@
  {
   "filename": "ARPB2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 21790,
+  "size": 22000,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -79877,9 +79877,9 @@
  {
   "filename": "ARPE2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 38647,
+  "size": 38997,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pe",
@@ -79892,9 +79892,9 @@
  {
   "filename": "ARPI2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12882,
+  "size": 12760,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -79907,9 +79907,9 @@
  {
   "filename": "ARPR2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 102088,
+  "size": 102379,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -79922,9 +79922,9 @@
  {
   "filename": "ARRJ2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 71827,
+  "size": 72980,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -79937,9 +79937,9 @@
  {
   "filename": "ARRN2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 17722,
+  "size": 17739,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -79952,9 +79952,9 @@
  {
   "filename": "ARRO2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12551,
+  "size": 12566,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -79967,9 +79967,9 @@
  {
   "filename": "ARRS2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 90519,
+  "size": 92527,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -79982,9 +79982,9 @@
  {
   "filename": "ARSC2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 66368,
+  "size": 68163,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -79997,9 +79997,9 @@
  {
   "filename": "ARSE2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 6955,
+  "size": 6970,
   "dataset": "sia-ar",
   "partition": {
    "uf": "se",
@@ -80012,9 +80012,9 @@
  {
   "filename": "ARSP2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 306202,
+  "size": 309876,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -80027,9 +80027,9 @@
  {
   "filename": "ARTO2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2602.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 9573,
+  "size": 9679,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
@@ -80042,9 +80042,9 @@
  {
   "filename": "ARAC2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4538,
+  "size": 4513,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ac",
@@ -80057,9 +80057,9 @@
  {
   "filename": "ARAL2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 17974,
+  "size": 17818,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -80072,9 +80072,9 @@
  {
   "filename": "ARAM2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 20286,
+  "size": 20207,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -80087,9 +80087,9 @@
  {
   "filename": "ARAP2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4186,
+  "size": 4179,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ap",
@@ -80102,9 +80102,9 @@
  {
   "filename": "ARBA2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 63126,
+  "size": 63258,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -80117,9 +80117,9 @@
  {
   "filename": "ARCE2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 43921,
+  "size": 43833,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -80132,9 +80132,9 @@
  {
   "filename": "ARDF2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 15735,
+  "size": 15716,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -80147,9 +80147,9 @@
  {
   "filename": "ARES2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 24492,
+  "size": 24612,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -80162,9 +80162,9 @@
  {
   "filename": "ARGO2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 25704,
+  "size": 25861,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -80177,9 +80177,9 @@
  {
   "filename": "ARMA2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 23370,
+  "size": 23448,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -80192,9 +80192,9 @@
  {
   "filename": "ARMG2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 195203,
+  "size": 195256,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -80207,9 +80207,9 @@
  {
   "filename": "ARMS2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13396,
+  "size": 13377,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -80222,9 +80222,9 @@
  {
   "filename": "ARMT2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13780,
+  "size": 13718,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -80237,9 +80237,9 @@
  {
   "filename": "ARPA2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 16675,
+  "size": 16448,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pa",
@@ -80252,9 +80252,9 @@
  {
   "filename": "ARPB2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 27567,
+  "size": 27443,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -80267,9 +80267,9 @@
  {
   "filename": "ARPE2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 40092,
+  "size": 44038,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pe",
@@ -80282,9 +80282,9 @@
  {
   "filename": "ARPI2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 14019,
+  "size": 13938,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -80297,9 +80297,9 @@
  {
   "filename": "ARPR2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 115289,
+  "size": 115550,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -80312,9 +80312,9 @@
  {
   "filename": "ARRJ2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 77767,
+  "size": 77719,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -80327,9 +80327,9 @@
  {
   "filename": "ARRN2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 18672,
+  "size": 18725,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -80342,9 +80342,9 @@
  {
   "filename": "ARRO2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 14772,
+  "size": 14782,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -80357,9 +80357,9 @@
  {
   "filename": "ARRS2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 103941,
+  "size": 103696,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -80372,9 +80372,9 @@
  {
   "filename": "ARSC2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 76190,
+  "size": 76240,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -80387,9 +80387,9 @@
  {
   "filename": "ARSE2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 7446,
+  "size": 7436,
   "dataset": "sia-ar",
   "partition": {
    "uf": "se",
@@ -80402,9 +80402,9 @@
  {
   "filename": "ARSP2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 345715,
+  "size": 345825,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -80417,9 +80417,9 @@
  {
   "filename": "ARTO2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2603.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11437,
+  "size": 11261,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
@@ -80432,9 +80432,9 @@
  {
   "filename": "ARAC2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 5228,
+  "size": 5267,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ac",
@@ -80447,9 +80447,9 @@
  {
   "filename": "ARAL2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13284,
+  "size": 13307,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -80462,9 +80462,9 @@
  {
   "filename": "ARAM2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 10949,
+  "size": 10849,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -80477,9 +80477,9 @@
  {
   "filename": "ARAP2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4804,
+  "size": 4815,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ap",
@@ -80492,9 +80492,9 @@
  {
   "filename": "ARBA2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 64847,
+  "size": 63795,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -80507,9 +80507,9 @@
  {
   "filename": "ARCE2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 42528,
+  "size": 42821,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -80522,9 +80522,9 @@
  {
   "filename": "ARDF2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 7142,
+  "size": 7165,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -80537,9 +80537,9 @@
  {
   "filename": "ARES2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 25814,
+  "size": 25787,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -80552,9 +80552,9 @@
  {
   "filename": "ARGO2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 21730,
+  "size": 21831,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -80567,9 +80567,9 @@
  {
   "filename": "ARMA2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 21331,
+  "size": 21163,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -80582,9 +80582,9 @@
  {
   "filename": "ARMG2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 175427,
+  "size": 179892,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -80597,9 +80597,9 @@
  {
   "filename": "ARMS2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13469,
+  "size": 13329,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -80612,9 +80612,9 @@
  {
   "filename": "ARMT2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12160,
+  "size": 12173,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -80627,9 +80627,9 @@
  {
   "filename": "ARPA2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 14611,
+  "size": 14771,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pa",
@@ -80642,9 +80642,9 @@
  {
   "filename": "ARPB2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 23629,
+  "size": 23508,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -80657,9 +80657,9 @@
  {
   "filename": "ARPE2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 40309,
+  "size": 45156,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pe",
@@ -80672,9 +80672,9 @@
  {
   "filename": "ARPI2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 15438,
+  "size": 15357,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -80687,9 +80687,9 @@
  {
   "filename": "ARPR2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 99037,
+  "size": 96198,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -80702,9 +80702,9 @@
  {
   "filename": "ARRJ2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 85053,
+  "size": 82272,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -80717,9 +80717,9 @@
  {
   "filename": "ARRN2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 16211,
+  "size": 16230,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -80732,9 +80732,9 @@
  {
   "filename": "ARRO2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11394,
+  "size": 11450,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -80747,9 +80747,9 @@
  {
   "filename": "ARRS2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 102415,
+  "size": 100684,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -80762,9 +80762,9 @@
  {
   "filename": "ARSC2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 67921,
+  "size": 66758,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -80777,9 +80777,9 @@
  {
   "filename": "ARSE2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 10212,
+  "size": 10325,
   "dataset": "sia-ar",
   "partition": {
    "uf": "se",
@@ -80792,9 +80792,9 @@
  {
   "filename": "ARSP2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 301804,
+  "size": 315834,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -80807,9 +80807,9 @@
  {
   "filename": "ARTO2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2604.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 9571,
+  "size": 9508,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
@@ -80822,7 +80822,7 @@
  {
   "filename": "ARAC2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
   "size": 4343,
   "dataset": "sia-ar",
@@ -80837,9 +80837,9 @@
  {
   "filename": "ARAL2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 15215,
+  "size": 15344,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -80852,9 +80852,9 @@
  {
   "filename": "ARAM2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11384,
+  "size": 11410,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -80867,9 +80867,9 @@
  {
   "filename": "ARAP2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 3936,
+  "size": 3935,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ap",
@@ -80882,9 +80882,9 @@
  {
   "filename": "ARBA2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 55678,
+  "size": 56354,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -80897,9 +80897,9 @@
  {
   "filename": "ARCE2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 43627,
+  "size": 43526,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -80912,9 +80912,9 @@
  {
   "filename": "ARDF2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 10709,
+  "size": 10696,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -80927,9 +80927,9 @@
  {
   "filename": "ARES2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 23409,
+  "size": 23600,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -80942,9 +80942,9 @@
  {
   "filename": "ARGO2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 25849,
+  "size": 25853,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -80957,9 +80957,9 @@
  {
   "filename": "ARMA2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 19061,
+  "size": 19028,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -80972,9 +80972,9 @@
  {
   "filename": "ARMG2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 186411,
+  "size": 187289,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -80987,9 +80987,9 @@
  {
   "filename": "ARMS2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 15736,
+  "size": 15800,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -81002,9 +81002,9 @@
  {
   "filename": "ARMT2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13235,
+  "size": 13327,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -81017,9 +81017,9 @@
  {
   "filename": "ARPA2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13403,
+  "size": 13148,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pa",
@@ -81032,9 +81032,9 @@
  {
   "filename": "ARPB2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 19314,
+  "size": 19203,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -81047,9 +81047,9 @@
  {
   "filename": "ARPE2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 41338,
+  "size": 45973,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pe",
@@ -81062,9 +81062,9 @@
  {
   "filename": "ARPI2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 14617,
+  "size": 14703,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -81077,9 +81077,9 @@
  {
   "filename": "ARPR2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 101960,
+  "size": 100737,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -81092,9 +81092,9 @@
  {
   "filename": "ARRJ2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 75369,
+  "size": 74313,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -81107,9 +81107,9 @@
  {
   "filename": "ARRN2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 16797,
+  "size": 16602,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -81122,9 +81122,9 @@
  {
   "filename": "ARRO2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 10892,
+  "size": 10830,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -81137,9 +81137,9 @@
  {
   "filename": "ARRS2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 104643,
+  "size": 103486,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -81152,9 +81152,9 @@
  {
   "filename": "ARSC2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 69374,
+  "size": 68916,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -81167,9 +81167,9 @@
  {
   "filename": "ARSE2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 10024,
+  "size": 10079,
   "dataset": "sia-ar",
   "partition": {
    "uf": "se",
@@ -81182,9 +81182,9 @@
  {
   "filename": "ARSP2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 336696,
+  "size": 335718,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -81197,9 +81197,9 @@
  {
   "filename": "ARTO2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2605.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 9179,
+  "size": 9045,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
@@ -81212,9 +81212,9 @@
  {
   "filename": "ARAC2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4352,
+  "size": 4369,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ac",
@@ -81227,9 +81227,9 @@
  {
   "filename": "ARAL2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12747,
+  "size": 12848,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -81242,9 +81242,9 @@
  {
   "filename": "ARAM2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11679,
+  "size": 11535,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -81257,9 +81257,9 @@
  {
   "filename": "ARAP2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4606,
+  "size": 4607,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ap",
@@ -81272,9 +81272,9 @@
  {
   "filename": "ARBA2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 59142,
+  "size": 58133,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -81287,9 +81287,9 @@
  {
   "filename": "ARCE2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 49137,
+  "size": 49127,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -81302,9 +81302,9 @@
  {
   "filename": "ARDF2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 3994,
+  "size": 4015,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -81317,9 +81317,9 @@
  {
   "filename": "ARES2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 14933,
+  "size": 14891,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -81332,9 +81332,9 @@
  {
   "filename": "ARGO2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 22928,
+  "size": 22864,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -81347,9 +81347,9 @@
  {
   "filename": "ARMA2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 17288,
+  "size": 17274,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -81362,9 +81362,9 @@
  {
   "filename": "ARMG2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 182497,
+  "size": 187604,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -81377,9 +81377,9 @@
  {
   "filename": "ARMS2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12908,
+  "size": 12979,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -81392,9 +81392,9 @@
  {
   "filename": "ARMT2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12585,
+  "size": 12430,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -81407,9 +81407,9 @@
  {
   "filename": "ARPA2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11480,
+  "size": 11500,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pa",
@@ -81422,9 +81422,9 @@
  {
   "filename": "ARPB2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 15438,
+  "size": 15552,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -81437,9 +81437,9 @@
  {
   "filename": "ARPE2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 40453,
+  "size": 43478,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pe",
@@ -81452,9 +81452,9 @@
  {
   "filename": "ARPI2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 14081,
+  "size": 14090,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -81467,9 +81467,9 @@
  {
   "filename": "ARPR2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 108568,
+  "size": 106443,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -81482,9 +81482,9 @@
  {
   "filename": "ARRJ2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 88403,
+  "size": 86265,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -81497,9 +81497,9 @@
  {
   "filename": "ARRN2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 18531,
+  "size": 18450,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -81512,9 +81512,9 @@
  {
   "filename": "ARRO2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12263,
+  "size": 12328,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -81527,9 +81527,9 @@
  {
   "filename": "ARRS2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 109141,
+  "size": 107341,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -81542,9 +81542,9 @@
  {
   "filename": "ARSC2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 65071,
+  "size": 63111,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -81557,9 +81557,9 @@
  {
   "filename": "ARSE2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 17386,
+  "size": 17258,
   "dataset": "sia-ar",
   "partition": {
    "uf": "se",
@@ -81572,9 +81572,9 @@
  {
   "filename": "ARSP2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 311694,
+  "size": 325032,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -81587,9 +81587,9 @@
  {
   "filename": "ARTO2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2606.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 9729,
+  "size": 9731,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
@@ -81602,9 +81602,9 @@
  {
   "filename": "ARAC2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 5000,
+  "size": 4997,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ac",
@@ -81617,9 +81617,9 @@
  {
   "filename": "ARAL2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 15904,
+  "size": 15839,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -81632,9 +81632,9 @@
  {
   "filename": "ARAM2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12938,
+  "size": 13021,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -81647,9 +81647,9 @@
  {
   "filename": "ARAP2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4601,
+  "size": 4626,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ap",
@@ -81662,9 +81662,9 @@
  {
   "filename": "ARBA2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 66388,
+  "size": 66514,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -81677,9 +81677,9 @@
  {
   "filename": "ARCE2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 51883,
+  "size": 52122,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -81692,9 +81692,9 @@
  {
   "filename": "ARDF2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13925,
+  "size": 13881,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -81707,9 +81707,9 @@
  {
   "filename": "ARES2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 21960,
+  "size": 21878,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -81722,9 +81722,9 @@
  {
   "filename": "ARGO2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 22868,
+  "size": 22818,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -81737,9 +81737,9 @@
  {
   "filename": "ARMA2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 18671,
+  "size": 18790,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -81752,9 +81752,9 @@
  {
   "filename": "ARMG2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 192114,
+  "size": 191639,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -81767,9 +81767,9 @@
  {
   "filename": "ARMS2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12959,
+  "size": 13030,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -81782,9 +81782,9 @@
  {
   "filename": "ARMT2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 14639,
+  "size": 14572,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -81797,9 +81797,9 @@
  {
   "filename": "ARPA2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 10971,
+  "size": 12057,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pa",
@@ -81812,9 +81812,9 @@
  {
   "filename": "ARPB2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 18547,
+  "size": 20288,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -81827,9 +81827,9 @@
  {
   "filename": "ARPE2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 45620,
+  "size": 50208,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pe",
@@ -81842,9 +81842,9 @@
  {
   "filename": "ARPI2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 16090,
+  "size": 16421,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -81857,9 +81857,9 @@
  {
   "filename": "ARPR2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 111411,
+  "size": 110518,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -81872,9 +81872,9 @@
  {
   "filename": "ARRJ2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 86957,
+  "size": 86884,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -81887,9 +81887,9 @@
  {
   "filename": "ARRN2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 17849,
+  "size": 18186,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -81902,9 +81902,9 @@
  {
   "filename": "ARRO2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11797,
+  "size": 11762,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -81917,9 +81917,9 @@
  {
   "filename": "ARRS2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 109614,
+  "size": 109692,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -81932,9 +81932,9 @@
  {
   "filename": "ARSC2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 66006,
+  "size": 66214,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -81947,9 +81947,9 @@
  {
   "filename": "ARSE2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 17428,
+  "size": 17294,
   "dataset": "sia-ar",
   "partition": {
    "uf": "se",
@@ -81962,9 +81962,9 @@
  {
   "filename": "ARSP2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 320700,
+  "size": 320226,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -81977,9 +81977,9 @@
  {
   "filename": "ARTO2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2607.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 7106,
+  "size": 7101,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
@@ -81992,9 +81992,9 @@
  {
   "filename": "ARAC2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4494,
+  "size": 4529,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ac",
@@ -82007,9 +82007,9 @@
  {
   "filename": "ARAL2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11126,
+  "size": 11018,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -82022,9 +82022,9 @@
  {
   "filename": "ARAM2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 10219,
+  "size": 10249,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -82037,9 +82037,9 @@
  {
   "filename": "ARAP2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4531,
+  "size": 4526,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ap",
@@ -82052,9 +82052,9 @@
  {
   "filename": "ARBA2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 69525,
+  "size": 69405,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -82067,9 +82067,9 @@
  {
   "filename": "ARCE2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 50322,
+  "size": 50575,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -82082,9 +82082,9 @@
  {
   "filename": "ARDF2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 10414,
+  "size": 10354,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -82097,9 +82097,9 @@
  {
   "filename": "ARES2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 23471,
+  "size": 23336,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -82112,9 +82112,9 @@
  {
   "filename": "ARGO2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 24890,
+  "size": 24766,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -82127,9 +82127,9 @@
  {
   "filename": "ARMA2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 17061,
+  "size": 16942,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -82142,9 +82142,9 @@
  {
   "filename": "ARMG2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 188548,
+  "size": 189725,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -82157,9 +82157,9 @@
  {
   "filename": "ARMS2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11281,
+  "size": 11184,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -82172,9 +82172,9 @@
  {
   "filename": "ARMT2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12518,
+  "size": 12616,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -82187,9 +82187,9 @@
  {
   "filename": "ARPA2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12560,
+  "size": 15810,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pa",
@@ -82202,9 +82202,9 @@
  {
   "filename": "ARPB2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 16350,
+  "size": 16160,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -82217,9 +82217,9 @@
  {
   "filename": "ARPE2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 45761,
+  "size": 49076,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pe",
@@ -82232,9 +82232,9 @@
  {
   "filename": "ARPI2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13461,
+  "size": 13424,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -82247,9 +82247,9 @@
  {
   "filename": "ARPR2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 110417,
+  "size": 109832,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -82262,9 +82262,9 @@
  {
   "filename": "ARRJ2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 83125,
+  "size": 81964,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -82277,9 +82277,9 @@
  {
   "filename": "ARRN2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 19017,
+  "size": 19051,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -82292,9 +82292,9 @@
  {
   "filename": "ARRO2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11229,
+  "size": 11308,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -82307,9 +82307,9 @@
  {
   "filename": "ARRS2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 107395,
+  "size": 107348,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -82322,9 +82322,9 @@
  {
   "filename": "ARSC2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 70278,
+  "size": 70562,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -82337,9 +82337,9 @@
  {
   "filename": "ARSE2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 8515,
+  "size": 8507,
   "dataset": "sia-ar",
   "partition": {
    "uf": "se",
@@ -82352,9 +82352,9 @@
  {
   "filename": "ARSP2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 357882,
+  "size": 356699,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -82367,9 +82367,9 @@
  {
   "filename": "ARTO2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2608.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 8067,
+  "size": 8162,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
@@ -82382,9 +82382,9 @@
  {
   "filename": "ARAC2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4508,
+  "size": 4466,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ac",
@@ -82397,9 +82397,9 @@
  {
   "filename": "ARAL2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 13401,
+  "size": 13411,
   "dataset": "sia-ar",
   "partition": {
    "uf": "al",
@@ -82412,9 +82412,9 @@
  {
   "filename": "ARAM2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 9072,
+  "size": 9014,
   "dataset": "sia-ar",
   "partition": {
    "uf": "am",
@@ -82427,9 +82427,9 @@
  {
   "filename": "ARAP2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 5334,
+  "size": 5341,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ap",
@@ -82442,9 +82442,9 @@
  {
   "filename": "ARBA2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 57621,
+  "size": 57732,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ba",
@@ -82457,9 +82457,9 @@
  {
   "filename": "ARCE2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 50894,
+  "size": 50002,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ce",
@@ -82472,9 +82472,9 @@
  {
   "filename": "ARDF2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 5857,
+  "size": 5887,
   "dataset": "sia-ar",
   "partition": {
    "uf": "df",
@@ -82487,9 +82487,9 @@
  {
   "filename": "ARES2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 19117,
+  "size": 19011,
   "dataset": "sia-ar",
   "partition": {
    "uf": "es",
@@ -82502,9 +82502,9 @@
  {
   "filename": "ARGO2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 20805,
+  "size": 20975,
   "dataset": "sia-ar",
   "partition": {
    "uf": "go",
@@ -82517,9 +82517,9 @@
  {
   "filename": "ARMA2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 16722,
+  "size": 16563,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ma",
@@ -82532,9 +82532,9 @@
  {
   "filename": "ARMG2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 187791,
+  "size": 192790,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mg",
@@ -82547,9 +82547,9 @@
  {
   "filename": "ARMS2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 11845,
+  "size": 14248,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ms",
@@ -82562,9 +82562,9 @@
  {
   "filename": "ARMT2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 16917,
+  "size": 16883,
   "dataset": "sia-ar",
   "partition": {
    "uf": "mt",
@@ -82575,11 +82575,26 @@
   "preliminary": false
  },
  {
+  "filename": "ARPA2609.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2609.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 10335,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "pa",
+   "year": 2026,
+   "month": 9,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
   "filename": "ARPB2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 16123,
+  "size": 16178,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pb",
@@ -82592,9 +82607,9 @@
  {
   "filename": "ARPE2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 40566,
+  "size": 40954,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pe",
@@ -82607,9 +82622,9 @@
  {
   "filename": "ARPI2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 4585,
+  "size": 14294,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pi",
@@ -82622,9 +82637,9 @@
  {
   "filename": "ARPR2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 109456,
+  "size": 109508,
   "dataset": "sia-ar",
   "partition": {
    "uf": "pr",
@@ -82637,9 +82652,9 @@
  {
   "filename": "ARRJ2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 64465,
+  "size": 75333,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rj",
@@ -82652,9 +82667,9 @@
  {
   "filename": "ARRN2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 18999,
+  "size": 18846,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rn",
@@ -82667,9 +82682,9 @@
  {
   "filename": "ARRO2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 12989,
+  "size": 12741,
   "dataset": "sia-ar",
   "partition": {
    "uf": "ro",
@@ -82682,9 +82697,9 @@
  {
   "filename": "ARRS2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 99785,
+  "size": 99702,
   "dataset": "sia-ar",
   "partition": {
    "uf": "rs",
@@ -82697,9 +82712,9 @@
  {
   "filename": "ARSC2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 69372,
+  "size": 69708,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sc",
@@ -82712,9 +82727,9 @@
  {
   "filename": "ARSE2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 7851,
+  "size": 7841,
   "dataset": "sia-ar",
   "partition": {
    "uf": "se",
@@ -82727,9 +82742,9 @@
  {
   "filename": "ARSP2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 334199,
+  "size": 339013,
   "dataset": "sia-ar",
   "partition": {
    "uf": "sp",
@@ -82742,14 +82757,404 @@
  {
   "filename": "ARTO2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2609.dbc",
-  "datetime": "2026-11-19T15:38:00",
+  "datetime": "2026-12-21T16:28:00",
   "extension": "dbc",
-  "size": 7345,
+  "size": 7333,
   "dataset": "sia-ar",
   "partition": {
    "uf": "to",
    "year": 2026,
    "month": 9,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARAC2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAC2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 4392,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "ac",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARAL2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAL2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 11083,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "al",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARAM2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAM2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 9808,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "am",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARAP2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARAP2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 4710,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "ap",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARBA2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARBA2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 62421,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "ba",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARCE2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARCE2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 73360,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "ce",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARDF2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARDF2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 6955,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "df",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARES2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARES2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 23193,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "es",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARGO2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARGO2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 22337,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "go",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARMA2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMA2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 15756,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "ma",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARMG2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMG2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 176480,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "mg",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARMS2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMS2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 12953,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "ms",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARMT2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARMT2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 11317,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "mt",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARPA2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPA2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 13319,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "pa",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARPB2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPB2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 13110,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "pb",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARPE2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPE2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 50774,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "pe",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARPI2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPI2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 12931,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "pi",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARPR2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARPR2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 110437,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "pr",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARRJ2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRJ2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 69831,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "rj",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARRN2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRN2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 16535,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "rn",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARRO2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRO2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 10988,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "ro",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARRS2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARRS2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 106786,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "rs",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARSC2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSC2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 61794,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "sc",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARSE2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSE2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 7869,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "se",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARSP2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARSP2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 335716,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "sp",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "ARTO2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/ARTO2610.dbc",
+  "datetime": "2026-12-21T16:28:00",
+  "extension": "dbc",
+  "size": 3910,
+  "dataset": "sia-ar",
+  "partition": {
+   "uf": "to",
+   "year": 2026,
+   "month": 10,
    "subpartition": null
   },
   "preliminary": false

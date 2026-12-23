@@ -62267,7 +62267,7 @@
  {
   "filename": "PSAC2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2511.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 51354,
   "dataset": "sia-ps",
@@ -62282,7 +62282,7 @@
  {
   "filename": "PSAL2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2511.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 600949,
   "dataset": "sia-ps",
@@ -62297,7 +62297,7 @@
  {
   "filename": "PSAM2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2511.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 237970,
   "dataset": "sia-ps",
@@ -62312,7 +62312,7 @@
  {
   "filename": "PSAP2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2511.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 27329,
   "dataset": "sia-ps",
@@ -62327,9 +62327,9 @@
  {
   "filename": "PSBA2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2511.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2377838,
+  "size": 2384835,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ba",
@@ -62342,7 +62342,7 @@
  {
   "filename": "PSCE2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2511.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1535750,
   "dataset": "sia-ps",
@@ -62357,7 +62357,7 @@
  {
   "filename": "PSDF2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 361893,
   "dataset": "sia-ps",
@@ -62372,7 +62372,7 @@
  {
   "filename": "PSES2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 340753,
   "dataset": "sia-ps",
@@ -62387,7 +62387,7 @@
  {
   "filename": "PSGO2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 666071,
   "dataset": "sia-ps",
@@ -62402,7 +62402,7 @@
  {
   "filename": "PSMA2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 849708,
   "dataset": "sia-ps",
@@ -62417,7 +62417,7 @@
  {
   "filename": "PSMG2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 4030928,
   "dataset": "sia-ps",
@@ -62432,7 +62432,7 @@
  {
   "filename": "PSMS2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 670502,
   "dataset": "sia-ps",
@@ -62447,7 +62447,7 @@
  {
   "filename": "PSMT2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 381593,
   "dataset": "sia-ps",
@@ -62462,7 +62462,7 @@
  {
   "filename": "PSPA2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1031184,
   "dataset": "sia-ps",
@@ -62477,7 +62477,7 @@
  {
   "filename": "PSPB2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1020878,
   "dataset": "sia-ps",
@@ -62492,7 +62492,7 @@
  {
   "filename": "PSPE2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1986283,
   "dataset": "sia-ps",
@@ -62507,7 +62507,7 @@
  {
   "filename": "PSPI2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 539143,
   "dataset": "sia-ps",
@@ -62522,7 +62522,7 @@
  {
   "filename": "PSPR2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1862559,
   "dataset": "sia-ps",
@@ -62537,7 +62537,7 @@
  {
   "filename": "PSRJ2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 2270157,
   "dataset": "sia-ps",
@@ -62552,7 +62552,7 @@
  {
   "filename": "PSRN2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 282377,
   "dataset": "sia-ps",
@@ -62567,7 +62567,7 @@
  {
   "filename": "PSRO2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 175760,
   "dataset": "sia-ps",
@@ -62582,7 +62582,7 @@
  {
   "filename": "PSRR2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 27327,
   "dataset": "sia-ps",
@@ -62597,7 +62597,7 @@
  {
   "filename": "PSRS2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 2149898,
   "dataset": "sia-ps",
@@ -62612,7 +62612,7 @@
  {
   "filename": "PSSC2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1485842,
   "dataset": "sia-ps",
@@ -62627,7 +62627,7 @@
  {
   "filename": "PSSE2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 688737,
   "dataset": "sia-ps",
@@ -62642,7 +62642,7 @@
  {
   "filename": "PSSP2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 8718671,
   "dataset": "sia-ps",
@@ -62657,7 +62657,7 @@
  {
   "filename": "PSTO2511.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2511.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 574679,
   "dataset": "sia-ps",
@@ -62672,7 +62672,7 @@
  {
   "filename": "PSAC2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2512.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 47480,
   "dataset": "sia-ps",
@@ -62687,7 +62687,7 @@
  {
   "filename": "PSAL2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2512.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 561722,
   "dataset": "sia-ps",
@@ -62702,7 +62702,7 @@
  {
   "filename": "PSAM2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2512.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 224577,
   "dataset": "sia-ps",
@@ -62717,7 +62717,7 @@
  {
   "filename": "PSAP2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2512.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 26036,
   "dataset": "sia-ps",
@@ -62732,7 +62732,7 @@
  {
   "filename": "PSBA2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2512.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1944279,
   "dataset": "sia-ps",
@@ -62747,7 +62747,7 @@
  {
   "filename": "PSCE2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2512.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1309005,
   "dataset": "sia-ps",
@@ -62762,7 +62762,7 @@
  {
   "filename": "PSDF2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 310717,
   "dataset": "sia-ps",
@@ -62777,7 +62777,7 @@
  {
   "filename": "PSES2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 373215,
   "dataset": "sia-ps",
@@ -62792,7 +62792,7 @@
  {
   "filename": "PSGO2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 500301,
   "dataset": "sia-ps",
@@ -62807,7 +62807,7 @@
  {
   "filename": "PSMA2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 749288,
   "dataset": "sia-ps",
@@ -62822,7 +62822,7 @@
  {
   "filename": "PSMG2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 3424606,
   "dataset": "sia-ps",
@@ -62837,7 +62837,7 @@
  {
   "filename": "PSMS2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 615595,
   "dataset": "sia-ps",
@@ -62852,7 +62852,7 @@
  {
   "filename": "PSMT2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 370342,
   "dataset": "sia-ps",
@@ -62867,7 +62867,7 @@
  {
   "filename": "PSPA2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 900408,
   "dataset": "sia-ps",
@@ -62882,7 +62882,7 @@
  {
   "filename": "PSPB2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 855463,
   "dataset": "sia-ps",
@@ -62897,7 +62897,7 @@
  {
   "filename": "PSPE2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1724542,
   "dataset": "sia-ps",
@@ -62912,7 +62912,7 @@
  {
   "filename": "PSPI2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 342730,
   "dataset": "sia-ps",
@@ -62927,7 +62927,7 @@
  {
   "filename": "PSPR2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1610600,
   "dataset": "sia-ps",
@@ -62942,7 +62942,7 @@
  {
   "filename": "PSRJ2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 2203644,
   "dataset": "sia-ps",
@@ -62957,7 +62957,7 @@
  {
   "filename": "PSRN2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 261254,
   "dataset": "sia-ps",
@@ -62972,7 +62972,7 @@
  {
   "filename": "PSRO2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 152136,
   "dataset": "sia-ps",
@@ -62987,7 +62987,7 @@
  {
   "filename": "PSRR2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 20771,
   "dataset": "sia-ps",
@@ -63002,7 +63002,7 @@
  {
   "filename": "PSRS2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 2171220,
   "dataset": "sia-ps",
@@ -63017,7 +63017,7 @@
  {
   "filename": "PSSC2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1170230,
   "dataset": "sia-ps",
@@ -63032,7 +63032,7 @@
  {
   "filename": "PSSE2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 490813,
   "dataset": "sia-ps",
@@ -63047,7 +63047,7 @@
  {
   "filename": "PSSP2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 7455507,
   "dataset": "sia-ps",
@@ -63062,7 +63062,7 @@
  {
   "filename": "PSTO2512.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2512.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 396456,
   "dataset": "sia-ps",
@@ -63077,7 +63077,7 @@
  {
   "filename": "PSAC2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2601.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 44713,
   "dataset": "sia-ps",
@@ -63092,7 +63092,7 @@
  {
   "filename": "PSAL2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2601.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 574211,
   "dataset": "sia-ps",
@@ -63107,7 +63107,7 @@
  {
   "filename": "PSAM2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2601.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 199182,
   "dataset": "sia-ps",
@@ -63122,7 +63122,7 @@
  {
   "filename": "PSAP2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2601.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 22066,
   "dataset": "sia-ps",
@@ -63137,7 +63137,7 @@
  {
   "filename": "PSBA2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2601.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1932649,
   "dataset": "sia-ps",
@@ -63152,7 +63152,7 @@
  {
   "filename": "PSCE2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2601.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1456329,
   "dataset": "sia-ps",
@@ -63167,7 +63167,7 @@
  {
   "filename": "PSDF2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 397853,
   "dataset": "sia-ps",
@@ -63182,7 +63182,7 @@
  {
   "filename": "PSES2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 396526,
   "dataset": "sia-ps",
@@ -63197,7 +63197,7 @@
  {
   "filename": "PSGO2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 733421,
   "dataset": "sia-ps",
@@ -63212,7 +63212,7 @@
  {
   "filename": "PSMA2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 846099,
   "dataset": "sia-ps",
@@ -63227,7 +63227,7 @@
  {
   "filename": "PSMG2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 3491924,
   "dataset": "sia-ps",
@@ -63242,7 +63242,7 @@
  {
   "filename": "PSMS2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 518901,
   "dataset": "sia-ps",
@@ -63257,7 +63257,7 @@
  {
   "filename": "PSMT2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 337179,
   "dataset": "sia-ps",
@@ -63272,9 +63272,9 @@
  {
   "filename": "PSPA2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 930380,
+  "size": 937191,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pa",
@@ -63287,7 +63287,7 @@
  {
   "filename": "PSPB2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 863636,
   "dataset": "sia-ps",
@@ -63302,7 +63302,7 @@
  {
   "filename": "PSPE2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1757714,
   "dataset": "sia-ps",
@@ -63317,7 +63317,7 @@
  {
   "filename": "PSPI2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 552340,
   "dataset": "sia-ps",
@@ -63332,7 +63332,7 @@
  {
   "filename": "PSPR2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1650682,
   "dataset": "sia-ps",
@@ -63347,7 +63347,7 @@
  {
   "filename": "PSRJ2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 2318770,
   "dataset": "sia-ps",
@@ -63362,7 +63362,7 @@
  {
   "filename": "PSRN2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 248812,
   "dataset": "sia-ps",
@@ -63377,9 +63377,9 @@
  {
   "filename": "PSRO2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 135566,
+  "size": 148880,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ro",
@@ -63392,7 +63392,7 @@
  {
   "filename": "PSRR2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 27728,
   "dataset": "sia-ps",
@@ -63407,7 +63407,7 @@
  {
   "filename": "PSRS2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1865597,
   "dataset": "sia-ps",
@@ -63422,7 +63422,7 @@
  {
   "filename": "PSSC2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1151414,
   "dataset": "sia-ps",
@@ -63437,7 +63437,7 @@
  {
   "filename": "PSSE2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 526623,
   "dataset": "sia-ps",
@@ -63452,7 +63452,7 @@
  {
   "filename": "PSSP2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 8128720,
   "dataset": "sia-ps",
@@ -63467,7 +63467,7 @@
  {
   "filename": "PSTO2601.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2601.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 345231,
   "dataset": "sia-ps",
@@ -63482,7 +63482,7 @@
  {
   "filename": "PSAC2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2602.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 40040,
   "dataset": "sia-ps",
@@ -63497,9 +63497,9 @@
  {
   "filename": "PSAL2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2602.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 327257,
+  "size": 327254,
   "dataset": "sia-ps",
   "partition": {
    "uf": "al",
@@ -63512,7 +63512,7 @@
  {
   "filename": "PSAM2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2602.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 108774,
   "dataset": "sia-ps",
@@ -63527,7 +63527,7 @@
  {
   "filename": "PSAP2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2602.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 7957,
   "dataset": "sia-ps",
@@ -63542,9 +63542,9 @@
  {
   "filename": "PSBA2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2602.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1363635,
+  "size": 1363506,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ba",
@@ -63557,9 +63557,9 @@
  {
   "filename": "PSCE2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2602.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1010309,
+  "size": 1010295,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ce",
@@ -63572,7 +63572,7 @@
  {
   "filename": "PSDF2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 223617,
   "dataset": "sia-ps",
@@ -63587,7 +63587,7 @@
  {
   "filename": "PSES2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 172530,
   "dataset": "sia-ps",
@@ -63602,7 +63602,7 @@
  {
   "filename": "PSGO2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 410563,
   "dataset": "sia-ps",
@@ -63617,7 +63617,7 @@
  {
   "filename": "PSMA2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 464017,
   "dataset": "sia-ps",
@@ -63632,9 +63632,9 @@
  {
   "filename": "PSMG2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2149370,
+  "size": 2151660,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mg",
@@ -63647,9 +63647,9 @@
  {
   "filename": "PSMS2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 310420,
+  "size": 310414,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ms",
@@ -63662,9 +63662,9 @@
  {
   "filename": "PSMT2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 214485,
+  "size": 214665,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mt",
@@ -63677,9 +63677,9 @@
  {
   "filename": "PSPA2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 625092,
+  "size": 1082654,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pa",
@@ -63692,9 +63692,9 @@
  {
   "filename": "PSPB2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 558298,
+  "size": 1101894,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pb",
@@ -63707,9 +63707,9 @@
  {
   "filename": "PSPE2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 777770,
+  "size": 777741,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pe",
@@ -63722,9 +63722,9 @@
  {
   "filename": "PSPI2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 275827,
+  "size": 524319,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pi",
@@ -63737,9 +63737,9 @@
  {
   "filename": "PSPR2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 994849,
+  "size": 1858623,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pr",
@@ -63752,9 +63752,9 @@
  {
   "filename": "PSRJ2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1267104,
+  "size": 2026413,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rj",
@@ -63767,9 +63767,9 @@
  {
   "filename": "PSRN2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 141193,
+  "size": 196055,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rn",
@@ -63782,9 +63782,9 @@
  {
   "filename": "PSRO2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 122153,
+  "size": 157293,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ro",
@@ -63797,9 +63797,9 @@
  {
   "filename": "PSRR2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 25784,
+  "size": 34991,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rr",
@@ -63812,9 +63812,9 @@
  {
   "filename": "PSRS2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1231743,
+  "size": 1726859,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rs",
@@ -63827,9 +63827,9 @@
  {
   "filename": "PSSC2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 728343,
+  "size": 1228920,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sc",
@@ -63842,9 +63842,9 @@
  {
   "filename": "PSSE2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 312004,
+  "size": 559800,
   "dataset": "sia-ps",
   "partition": {
    "uf": "se",
@@ -63857,9 +63857,9 @@
  {
   "filename": "PSSP2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 4696829,
+  "size": 7667696,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sp",
@@ -63872,9 +63872,9 @@
  {
   "filename": "PSTO2602.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2602.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 205615,
+  "size": 435798,
   "dataset": "sia-ps",
   "partition": {
    "uf": "to",
@@ -63887,7 +63887,7 @@
  {
   "filename": "PSAC2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2603.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 45338,
   "dataset": "sia-ps",
@@ -63902,7 +63902,7 @@
  {
   "filename": "PSAL2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2603.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 351905,
   "dataset": "sia-ps",
@@ -63917,7 +63917,7 @@
  {
   "filename": "PSAM2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2603.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 153720,
   "dataset": "sia-ps",
@@ -63932,7 +63932,7 @@
  {
   "filename": "PSAP2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2603.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 19203,
   "dataset": "sia-ps",
@@ -63947,7 +63947,7 @@
  {
   "filename": "PSBA2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2603.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1490904,
   "dataset": "sia-ps",
@@ -63962,7 +63962,7 @@
  {
   "filename": "PSCE2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2603.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1145805,
   "dataset": "sia-ps",
@@ -63977,7 +63977,7 @@
  {
   "filename": "PSDF2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 265067,
   "dataset": "sia-ps",
@@ -63992,7 +63992,7 @@
  {
   "filename": "PSES2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 173593,
   "dataset": "sia-ps",
@@ -64007,7 +64007,7 @@
  {
   "filename": "PSGO2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 467915,
   "dataset": "sia-ps",
@@ -64022,7 +64022,7 @@
  {
   "filename": "PSMA2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 508947,
   "dataset": "sia-ps",
@@ -64037,9 +64037,9 @@
  {
   "filename": "PSMG2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2473118,
+  "size": 2476559,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mg",
@@ -64052,7 +64052,7 @@
  {
   "filename": "PSMS2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 384379,
   "dataset": "sia-ps",
@@ -64067,7 +64067,7 @@
  {
   "filename": "PSMT2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 250414,
   "dataset": "sia-ps",
@@ -64082,9 +64082,9 @@
  {
   "filename": "PSPA2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 718508,
+  "size": 727312,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pa",
@@ -64097,7 +64097,7 @@
  {
   "filename": "PSPB2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 627281,
   "dataset": "sia-ps",
@@ -64112,7 +64112,7 @@
  {
   "filename": "PSPE2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 863648,
   "dataset": "sia-ps",
@@ -64127,7 +64127,7 @@
  {
   "filename": "PSPI2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 317661,
   "dataset": "sia-ps",
@@ -64142,9 +64142,9 @@
  {
   "filename": "PSPR2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1036447,
+  "size": 1040807,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pr",
@@ -64157,9 +64157,9 @@
  {
   "filename": "PSRJ2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1536563,
+  "size": 1536533,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rj",
@@ -64172,7 +64172,7 @@
  {
   "filename": "PSRN2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 187732,
   "dataset": "sia-ps",
@@ -64187,9 +64187,9 @@
  {
   "filename": "PSRO2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 129293,
+  "size": 142935,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ro",
@@ -64202,7 +64202,7 @@
  {
   "filename": "PSRR2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 23476,
   "dataset": "sia-ps",
@@ -64217,9 +64217,9 @@
  {
   "filename": "PSRS2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1433274,
+  "size": 1433200,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rs",
@@ -64232,9 +64232,9 @@
  {
   "filename": "PSSC2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 759437,
+  "size": 759337,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sc",
@@ -64247,9 +64247,9 @@
  {
   "filename": "PSSE2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 314253,
+  "size": 314110,
   "dataset": "sia-ps",
   "partition": {
    "uf": "se",
@@ -64262,7 +64262,7 @@
  {
   "filename": "PSSP2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 5195300,
   "dataset": "sia-ps",
@@ -64277,7 +64277,7 @@
  {
   "filename": "PSTO2603.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2603.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 247072,
   "dataset": "sia-ps",
@@ -64292,7 +64292,7 @@
  {
   "filename": "PSAC2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2604.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 41424,
   "dataset": "sia-ps",
@@ -64307,7 +64307,7 @@
  {
   "filename": "PSAL2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2604.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 299888,
   "dataset": "sia-ps",
@@ -64322,7 +64322,7 @@
  {
   "filename": "PSAM2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2604.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 222971,
   "dataset": "sia-ps",
@@ -64337,7 +64337,7 @@
  {
   "filename": "PSAP2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2604.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 16608,
   "dataset": "sia-ps",
@@ -64352,9 +64352,9 @@
  {
   "filename": "PSBA2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2604.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1406349,
+  "size": 1406233,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ba",
@@ -64367,7 +64367,7 @@
  {
   "filename": "PSCE2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2604.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1167238,
   "dataset": "sia-ps",
@@ -64382,7 +64382,7 @@
  {
   "filename": "PSDF2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 244892,
   "dataset": "sia-ps",
@@ -64397,7 +64397,7 @@
  {
   "filename": "PSES2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 219162,
   "dataset": "sia-ps",
@@ -64412,7 +64412,7 @@
  {
   "filename": "PSGO2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 434648,
   "dataset": "sia-ps",
@@ -64427,9 +64427,9 @@
  {
   "filename": "PSMA2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 484839,
+  "size": 496058,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ma",
@@ -64442,9 +64442,9 @@
  {
   "filename": "PSMG2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2134423,
+  "size": 2137578,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mg",
@@ -64457,7 +64457,7 @@
  {
   "filename": "PSMS2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 379070,
   "dataset": "sia-ps",
@@ -64472,7 +64472,7 @@
  {
   "filename": "PSMT2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 246559,
   "dataset": "sia-ps",
@@ -64487,9 +64487,9 @@
  {
   "filename": "PSPA2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 664941,
+  "size": 677632,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pa",
@@ -64502,9 +64502,9 @@
  {
   "filename": "PSPB2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 574536,
+  "size": 577961,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pb",
@@ -64517,7 +64517,7 @@
  {
   "filename": "PSPE2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 934645,
   "dataset": "sia-ps",
@@ -64532,7 +64532,7 @@
  {
   "filename": "PSPI2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 329602,
   "dataset": "sia-ps",
@@ -64547,9 +64547,9 @@
  {
   "filename": "PSPR2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 917095,
+  "size": 919626,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pr",
@@ -64562,9 +64562,9 @@
  {
   "filename": "PSRJ2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 987231,
+  "size": 987265,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rj",
@@ -64577,7 +64577,7 @@
  {
   "filename": "PSRN2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 189913,
   "dataset": "sia-ps",
@@ -64592,9 +64592,9 @@
  {
   "filename": "PSRO2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 123840,
+  "size": 135400,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ro",
@@ -64607,7 +64607,7 @@
  {
   "filename": "PSRR2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 22215,
   "dataset": "sia-ps",
@@ -64622,9 +64622,9 @@
  {
   "filename": "PSRS2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1369529,
+  "size": 1369427,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rs",
@@ -64637,7 +64637,7 @@
  {
   "filename": "PSSC2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 801006,
   "dataset": "sia-ps",
@@ -64652,9 +64652,9 @@
  {
   "filename": "PSSE2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 326626,
+  "size": 327796,
   "dataset": "sia-ps",
   "partition": {
    "uf": "se",
@@ -64667,7 +64667,7 @@
  {
   "filename": "PSSP2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 4920504,
   "dataset": "sia-ps",
@@ -64682,7 +64682,7 @@
  {
   "filename": "PSTO2604.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2604.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 234919,
   "dataset": "sia-ps",
@@ -64697,7 +64697,7 @@
  {
   "filename": "PSAC2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2605.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 35177,
   "dataset": "sia-ps",
@@ -64712,9 +64712,9 @@
  {
   "filename": "PSAL2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2605.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 711303,
+  "size": 763035,
   "dataset": "sia-ps",
   "partition": {
    "uf": "al",
@@ -64727,7 +64727,7 @@
  {
   "filename": "PSAM2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2605.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 335905,
   "dataset": "sia-ps",
@@ -64742,7 +64742,7 @@
  {
   "filename": "PSAP2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2605.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 29816,
   "dataset": "sia-ps",
@@ -64757,7 +64757,7 @@
  {
   "filename": "PSBA2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2605.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 2103757,
   "dataset": "sia-ps",
@@ -64772,7 +64772,7 @@
  {
   "filename": "PSCE2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2605.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1596907,
   "dataset": "sia-ps",
@@ -64787,7 +64787,7 @@
  {
   "filename": "PSDF2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 556032,
   "dataset": "sia-ps",
@@ -64802,9 +64802,9 @@
  {
   "filename": "PSES2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 354921,
+  "size": 355460,
   "dataset": "sia-ps",
   "partition": {
    "uf": "es",
@@ -64817,9 +64817,9 @@
  {
   "filename": "PSGO2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 739827,
+  "size": 769480,
   "dataset": "sia-ps",
   "partition": {
    "uf": "go",
@@ -64832,9 +64832,9 @@
  {
   "filename": "PSMA2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 921062,
+  "size": 935438,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ma",
@@ -64847,9 +64847,9 @@
  {
   "filename": "PSMG2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 3923145,
+  "size": 3935659,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mg",
@@ -64862,7 +64862,7 @@
  {
   "filename": "PSMS2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 598933,
   "dataset": "sia-ps",
@@ -64877,7 +64877,7 @@
  {
   "filename": "PSMT2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 330603,
   "dataset": "sia-ps",
@@ -64892,9 +64892,9 @@
  {
   "filename": "PSPA2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1086899,
+  "size": 1094174,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pa",
@@ -64907,9 +64907,9 @@
  {
   "filename": "PSPB2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1002256,
+  "size": 1007966,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pb",
@@ -64922,7 +64922,7 @@
  {
   "filename": "PSPE2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1966954,
   "dataset": "sia-ps",
@@ -64937,7 +64937,7 @@
  {
   "filename": "PSPI2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 620089,
   "dataset": "sia-ps",
@@ -64952,7 +64952,7 @@
  {
   "filename": "PSPR2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1693562,
   "dataset": "sia-ps",
@@ -64967,7 +64967,7 @@
  {
   "filename": "PSRJ2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 2614397,
   "dataset": "sia-ps",
@@ -64982,7 +64982,7 @@
  {
   "filename": "PSRN2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 291095,
   "dataset": "sia-ps",
@@ -64997,7 +64997,7 @@
  {
   "filename": "PSRO2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 226155,
   "dataset": "sia-ps",
@@ -65012,7 +65012,7 @@
  {
   "filename": "PSRR2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 29605,
   "dataset": "sia-ps",
@@ -65027,9 +65027,9 @@
  {
   "filename": "PSRS2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2258439,
+  "size": 2253170,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rs",
@@ -65042,7 +65042,7 @@
  {
   "filename": "PSSC2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 1465968,
   "dataset": "sia-ps",
@@ -65057,9 +65057,9 @@
  {
   "filename": "PSSE2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 548251,
+  "size": 527070,
   "dataset": "sia-ps",
   "partition": {
    "uf": "se",
@@ -65072,9 +65072,9 @@
  {
   "filename": "PSSP2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 8603263,
+  "size": 8602078,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sp",
@@ -65087,7 +65087,7 @@
  {
   "filename": "PSTO2605.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2605.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 569391,
   "dataset": "sia-ps",
@@ -65102,9 +65102,9 @@
  {
   "filename": "PSAC2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2606.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 39969,
+  "size": 51535,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ac",
@@ -65117,9 +65117,9 @@
  {
   "filename": "PSAL2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2606.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 308529,
+  "size": 591066,
   "dataset": "sia-ps",
   "partition": {
    "uf": "al",
@@ -65132,9 +65132,9 @@
  {
   "filename": "PSAM2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2606.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 160539,
+  "size": 253651,
   "dataset": "sia-ps",
   "partition": {
    "uf": "am",
@@ -65147,9 +65147,9 @@
  {
   "filename": "PSAP2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2606.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 16533,
+  "size": 35479,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ap",
@@ -65162,9 +65162,9 @@
  {
   "filename": "PSBA2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2606.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1368584,
+  "size": 2042417,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ba",
@@ -65177,9 +65177,9 @@
  {
   "filename": "PSCE2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2606.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1129164,
+  "size": 1597361,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ce",
@@ -65192,9 +65192,9 @@
  {
   "filename": "PSDF2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 265355,
+  "size": 517114,
   "dataset": "sia-ps",
   "partition": {
    "uf": "df",
@@ -65207,9 +65207,9 @@
  {
   "filename": "PSES2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 188689,
+  "size": 336341,
   "dataset": "sia-ps",
   "partition": {
    "uf": "es",
@@ -65222,9 +65222,9 @@
  {
   "filename": "PSGO2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 452601,
+  "size": 763977,
   "dataset": "sia-ps",
   "partition": {
    "uf": "go",
@@ -65237,9 +65237,9 @@
  {
   "filename": "PSMA2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 480608,
+  "size": 904688,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ma",
@@ -65252,9 +65252,9 @@
  {
   "filename": "PSMG2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2286516,
+  "size": 3960279,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mg",
@@ -65267,9 +65267,9 @@
  {
   "filename": "PSMS2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 404379,
+  "size": 606204,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ms",
@@ -65282,9 +65282,9 @@
  {
   "filename": "PSMT2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 246061,
+  "size": 418481,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mt",
@@ -65297,9 +65297,9 @@
  {
   "filename": "PSPA2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 658351,
+  "size": 1029222,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pa",
@@ -65312,9 +65312,9 @@
  {
   "filename": "PSPB2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 504006,
+  "size": 822640,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pb",
@@ -65327,9 +65327,9 @@
  {
   "filename": "PSPE2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 946793,
+  "size": 2045087,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pe",
@@ -65342,9 +65342,9 @@
  {
   "filename": "PSPI2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 337165,
+  "size": 579713,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pi",
@@ -65357,9 +65357,9 @@
  {
   "filename": "PSPR2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 982952,
+  "size": 1730340,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pr",
@@ -65372,9 +65372,9 @@
  {
   "filename": "PSRJ2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1455651,
+  "size": 2528135,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rj",
@@ -65387,9 +65387,9 @@
  {
   "filename": "PSRN2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 167924,
+  "size": 269214,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rn",
@@ -65402,9 +65402,9 @@
  {
   "filename": "PSRO2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 144602,
+  "size": 172067,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ro",
@@ -65417,9 +65417,9 @@
  {
   "filename": "PSRR2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 25768,
+  "size": 32700,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rr",
@@ -65432,9 +65432,9 @@
  {
   "filename": "PSRS2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1559618,
+  "size": 2477452,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rs",
@@ -65447,9 +65447,9 @@
  {
   "filename": "PSSC2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 814908,
+  "size": 1439574,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sc",
@@ -65462,9 +65462,9 @@
  {
   "filename": "PSSE2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 306458,
+  "size": 580608,
   "dataset": "sia-ps",
   "partition": {
    "uf": "se",
@@ -65477,9 +65477,9 @@
  {
   "filename": "PSSP2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 4966755,
+  "size": 8444678,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sp",
@@ -65492,9 +65492,9 @@
  {
   "filename": "PSTO2606.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2606.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 233419,
+  "size": 465852,
   "dataset": "sia-ps",
   "partition": {
    "uf": "to",
@@ -65507,7 +65507,7 @@
  {
   "filename": "PSAC2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2607.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 29183,
   "dataset": "sia-ps",
@@ -65522,7 +65522,7 @@
  {
   "filename": "PSAL2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2607.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 702685,
   "dataset": "sia-ps",
@@ -65537,9 +65537,9 @@
  {
   "filename": "PSAM2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2607.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 247245,
+  "size": 254552,
   "dataset": "sia-ps",
   "partition": {
    "uf": "am",
@@ -65552,9 +65552,9 @@
  {
   "filename": "PSAP2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2607.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 30838,
+  "size": 33734,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ap",
@@ -65567,9 +65567,9 @@
  {
   "filename": "PSBA2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2607.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2246868,
+  "size": 2327772,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ba",
@@ -65582,9 +65582,9 @@
  {
   "filename": "PSCE2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2607.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1667772,
+  "size": 1710272,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ce",
@@ -65597,7 +65597,7 @@
  {
   "filename": "PSDF2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 514616,
   "dataset": "sia-ps",
@@ -65612,7 +65612,7 @@
  {
   "filename": "PSES2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 359177,
   "dataset": "sia-ps",
@@ -65627,9 +65627,9 @@
  {
   "filename": "PSGO2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 692016,
+  "size": 704294,
   "dataset": "sia-ps",
   "partition": {
    "uf": "go",
@@ -65642,9 +65642,9 @@
  {
   "filename": "PSMA2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 811961,
+  "size": 911129,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ma",
@@ -65657,9 +65657,9 @@
  {
   "filename": "PSMG2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 3957542,
+  "size": 3984324,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mg",
@@ -65672,7 +65672,7 @@
  {
   "filename": "PSMS2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 700056,
   "dataset": "sia-ps",
@@ -65687,9 +65687,9 @@
  {
   "filename": "PSMT2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 373875,
+  "size": 427557,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mt",
@@ -65702,9 +65702,9 @@
  {
   "filename": "PSPA2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 919404,
+  "size": 956075,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pa",
@@ -65717,9 +65717,9 @@
  {
   "filename": "PSPB2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1056519,
+  "size": 1073156,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pb",
@@ -65732,9 +65732,9 @@
  {
   "filename": "PSPE2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2159816,
+  "size": 2167938,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pe",
@@ -65747,7 +65747,7 @@
  {
   "filename": "PSPI2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
   "size": 494860,
   "dataset": "sia-ps",
@@ -65762,9 +65762,9 @@
  {
   "filename": "PSPR2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1823439,
+  "size": 1921267,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pr",
@@ -65777,9 +65777,9 @@
  {
   "filename": "PSRJ2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2725484,
+  "size": 2733792,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rj",
@@ -65792,9 +65792,9 @@
  {
   "filename": "PSRN2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 285210,
+  "size": 292154,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rn",
@@ -65807,9 +65807,9 @@
  {
   "filename": "PSRO2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 167114,
+  "size": 215611,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ro",
@@ -65822,9 +65822,9 @@
  {
   "filename": "PSRR2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 29406,
+  "size": 29950,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rr",
@@ -65837,9 +65837,9 @@
  {
   "filename": "PSRS2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2512131,
+  "size": 2555830,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rs",
@@ -65852,9 +65852,9 @@
  {
   "filename": "PSSC2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1428806,
+  "size": 1477492,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sc",
@@ -65867,9 +65867,9 @@
  {
   "filename": "PSSE2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 639463,
+  "size": 632526,
   "dataset": "sia-ps",
   "partition": {
    "uf": "se",
@@ -65882,9 +65882,9 @@
  {
   "filename": "PSSP2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 8480919,
+  "size": 8453397,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sp",
@@ -65897,9 +65897,9 @@
  {
   "filename": "PSTO2607.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2607.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 445753,
+  "size": 458230,
   "dataset": "sia-ps",
   "partition": {
    "uf": "to",
@@ -65912,9 +65912,9 @@
  {
   "filename": "PSAC2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2608.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 35036,
+  "size": 44950,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ac",
@@ -65927,9 +65927,9 @@
  {
   "filename": "PSAL2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2608.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 333492,
+  "size": 626370,
   "dataset": "sia-ps",
   "partition": {
    "uf": "al",
@@ -65942,9 +65942,9 @@
  {
   "filename": "PSAM2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2608.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 142086,
+  "size": 219295,
   "dataset": "sia-ps",
   "partition": {
    "uf": "am",
@@ -65957,9 +65957,9 @@
  {
   "filename": "PSAP2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2608.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 14593,
+  "size": 29964,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ap",
@@ -65972,9 +65972,9 @@
  {
   "filename": "PSBA2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2608.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1319964,
+  "size": 2060703,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ba",
@@ -65987,9 +65987,9 @@
  {
   "filename": "PSCE2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2608.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1119147,
+  "size": 1569393,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ce",
@@ -66002,9 +66002,9 @@
  {
   "filename": "PSDF2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 283978,
+  "size": 522313,
   "dataset": "sia-ps",
   "partition": {
    "uf": "df",
@@ -66017,9 +66017,9 @@
  {
   "filename": "PSES2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 200027,
+  "size": 336851,
   "dataset": "sia-ps",
   "partition": {
    "uf": "es",
@@ -66032,9 +66032,9 @@
  {
   "filename": "PSGO2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 455040,
+  "size": 753017,
   "dataset": "sia-ps",
   "partition": {
    "uf": "go",
@@ -66047,9 +66047,9 @@
  {
   "filename": "PSMA2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 382703,
+  "size": 844400,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ma",
@@ -66062,9 +66062,9 @@
  {
   "filename": "PSMG2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2033617,
+  "size": 3529287,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mg",
@@ -66077,9 +66077,9 @@
  {
   "filename": "PSMS2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 346400,
+  "size": 522624,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ms",
@@ -66092,9 +66092,9 @@
  {
   "filename": "PSMT2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 119913,
+  "size": 321087,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mt",
@@ -66107,9 +66107,9 @@
  {
   "filename": "PSPA2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 452842,
+  "size": 859380,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pa",
@@ -66122,9 +66122,9 @@
  {
   "filename": "PSPB2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 536121,
+  "size": 1001997,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pb",
@@ -66137,9 +66137,9 @@
  {
   "filename": "PSPE2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 991554,
+  "size": 2265599,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pe",
@@ -66152,9 +66152,9 @@
  {
   "filename": "PSPI2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 226793,
+  "size": 375322,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pi",
@@ -66167,9 +66167,9 @@
  {
   "filename": "PSPR2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 860368,
+  "size": 1587239,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pr",
@@ -66182,9 +66182,9 @@
  {
   "filename": "PSRJ2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1408766,
+  "size": 2264933,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rj",
@@ -66197,9 +66197,9 @@
  {
   "filename": "PSRN2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 154941,
+  "size": 263702,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rn",
@@ -66212,9 +66212,9 @@
  {
   "filename": "PSRO2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 55119,
+  "size": 126010,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ro",
@@ -66227,9 +66227,9 @@
  {
   "filename": "PSRR2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 17815,
+  "size": 33360,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rr",
@@ -66242,9 +66242,9 @@
  {
   "filename": "PSRS2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1439235,
+  "size": 2186612,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rs",
@@ -66257,9 +66257,9 @@
  {
   "filename": "PSSC2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 797904,
+  "size": 1459981,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sc",
@@ -66272,9 +66272,9 @@
  {
   "filename": "PSSE2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 280386,
+  "size": 518591,
   "dataset": "sia-ps",
   "partition": {
    "uf": "se",
@@ -66287,9 +66287,9 @@
  {
   "filename": "PSSP2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 4995397,
+  "size": 8217763,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sp",
@@ -66302,9 +66302,9 @@
  {
   "filename": "PSTO2608.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2608.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 129163,
+  "size": 277816,
   "dataset": "sia-ps",
   "partition": {
    "uf": "to",
@@ -66317,9 +66317,9 @@
  {
   "filename": "PSAC2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2609.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 41438,
+  "size": 46729,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ac",
@@ -66332,9 +66332,9 @@
  {
   "filename": "PSAL2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2609.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 287900,
+  "size": 335868,
   "dataset": "sia-ps",
   "partition": {
    "uf": "al",
@@ -66347,9 +66347,9 @@
  {
   "filename": "PSAM2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2609.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 140228,
+  "size": 163766,
   "dataset": "sia-ps",
   "partition": {
    "uf": "am",
@@ -66362,9 +66362,9 @@
  {
   "filename": "PSAP2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAP2609.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 16660,
+  "size": 33516,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ap",
@@ -66377,9 +66377,9 @@
  {
   "filename": "PSBA2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2609.dbc",
-  "datetime": "2026-11-19T15:52:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1202370,
+  "size": 1431822,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ba",
@@ -66392,9 +66392,9 @@
  {
   "filename": "PSCE2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1129637,
+  "size": 1190680,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ce",
@@ -66407,9 +66407,9 @@
  {
   "filename": "PSDF2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 297798,
+  "size": 554378,
   "dataset": "sia-ps",
   "partition": {
    "uf": "df",
@@ -66422,9 +66422,9 @@
  {
   "filename": "PSES2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 197460,
+  "size": 340239,
   "dataset": "sia-ps",
   "partition": {
    "uf": "es",
@@ -66437,9 +66437,9 @@
  {
   "filename": "PSGO2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 408241,
+  "size": 471837,
   "dataset": "sia-ps",
   "partition": {
    "uf": "go",
@@ -66452,9 +66452,9 @@
  {
   "filename": "PSMA2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 290056,
+  "size": 394411,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ma",
@@ -66467,9 +66467,9 @@
  {
   "filename": "PSMG2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 2013507,
+  "size": 4655023,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mg",
@@ -66482,9 +66482,9 @@
  {
   "filename": "PSMS2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 386780,
+  "size": 574422,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ms",
@@ -66497,9 +66497,9 @@
  {
   "filename": "PSMT2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 115648,
+  "size": 399922,
   "dataset": "sia-ps",
   "partition": {
    "uf": "mt",
@@ -66512,9 +66512,9 @@
  {
   "filename": "PSPA2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 350795,
+  "size": 1201390,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pa",
@@ -66527,9 +66527,9 @@
  {
   "filename": "PSPB2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 420935,
+  "size": 597015,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pb",
@@ -66542,9 +66542,9 @@
  {
   "filename": "PSPE2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 856471,
+  "size": 2148279,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pe",
@@ -66557,9 +66557,9 @@
  {
   "filename": "PSPI2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 237064,
+  "size": 360245,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pi",
@@ -66572,9 +66572,9 @@
  {
   "filename": "PSPR2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 863621,
+  "size": 1602569,
   "dataset": "sia-ps",
   "partition": {
    "uf": "pr",
@@ -66587,9 +66587,9 @@
  {
   "filename": "PSRJ2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1313469,
+  "size": 1445146,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rj",
@@ -66602,9 +66602,9 @@
  {
   "filename": "PSRN2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 134076,
+  "size": 153350,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rn",
@@ -66617,9 +66617,9 @@
  {
   "filename": "PSRO2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 43052,
+  "size": 55765,
   "dataset": "sia-ps",
   "partition": {
    "uf": "ro",
@@ -66632,9 +66632,9 @@
  {
   "filename": "PSRR2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 17860,
+  "size": 27053,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rr",
@@ -66647,9 +66647,9 @@
  {
   "filename": "PSRS2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 1325902,
+  "size": 2248809,
   "dataset": "sia-ps",
   "partition": {
    "uf": "rs",
@@ -66662,9 +66662,9 @@
  {
   "filename": "PSSC2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 787316,
+  "size": 1105240,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sc",
@@ -66677,9 +66677,9 @@
  {
   "filename": "PSSE2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 289958,
+  "size": 357993,
   "dataset": "sia-ps",
   "partition": {
    "uf": "se",
@@ -66692,9 +66692,9 @@
  {
   "filename": "PSSP2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 5240804,
+  "size": 8856448,
   "dataset": "sia-ps",
   "partition": {
    "uf": "sp",
@@ -66707,14 +66707,404 @@
  {
   "filename": "PSTO2609.dbc",
   "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2609.dbc",
-  "datetime": "2026-11-19T15:53:00",
+  "datetime": "2026-12-21T16:42:00",
   "extension": "dbc",
-  "size": 263930,
+  "size": 593038,
   "dataset": "sia-ps",
   "partition": {
    "uf": "to",
    "year": 2026,
    "month": 9,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSAC2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAC2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 32703,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "ac",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSAL2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAL2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 334091,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "al",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSAM2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSAM2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 47925,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "am",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSBA2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSBA2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 1341492,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "ba",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSCE2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSCE2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 1050309,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "ce",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSDF2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSDF2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 488392,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "df",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSES2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSES2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 157455,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "es",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSGO2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSGO2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 567613,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "go",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSMA2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMA2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 549257,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "ma",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSMG2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMG2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 2299909,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "mg",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSMS2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMS2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 438682,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "ms",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSMT2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSMT2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 300141,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "mt",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSPA2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPA2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 419627,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "pa",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSPB2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPB2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 566904,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "pb",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSPE2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPE2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 1513517,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "pe",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSPI2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPI2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 151876,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "pi",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSPR2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSPR2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 1259541,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "pr",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSRJ2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRJ2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 1788196,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "rj",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSRN2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRN2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 87083,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "rn",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSRO2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRO2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 27149,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "ro",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSRR2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRR2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 6945,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "rr",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSRS2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSRS2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 1010123,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "rs",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSSC2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSC2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 1096408,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "sc",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSSE2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSE2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 376036,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "se",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSSP2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSSP2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 8131152,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "sp",
+   "year": 2026,
+   "month": 10,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "PSTO2610.dbc",
+  "full_path": "/dissemin/publicos/SIASUS/200801_/Dados/PSTO2610.dbc",
+  "datetime": "2026-12-21T16:42:00",
+  "extension": "dbc",
+  "size": 424594,
+  "dataset": "sia-ps",
+  "partition": {
+   "uf": "to",
+   "year": 2026,
+   "month": 10,
    "subpartition": null
   },
   "preliminary": false

@@ -303,50 +303,50 @@
   "sia-abo": {
    "name": "APAC Acompanhamento Pós Cirurgia Bariátrica",
    "source": "sia",
-   "n_files": 1635,
-   "total_size": 39260706,
+   "n_files": 1650,
+   "total_size": 39574570,
    "partition_n_ufs": 18,
    "partition_period_start": "2014-01",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 153,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 154,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-19T15:37:00"
+   "latest_update": "2026-12-21T16:27:00"
   },
   "sia-acf": {
    "name": "APAC Confeção de Fístula Arteriovenosa",
    "source": "sia",
-   "n_files": 3821,
-   "total_size": 32663760,
+   "n_files": 3848,
+   "total_size": 32878185,
    "partition_n_ufs": 27,
    "partition_period_start": "2014-08",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 146,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 147,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-19T15:37:00"
+   "latest_update": "2026-12-21T16:27:00"
   },
   "sia-ad": {
    "name": "APAC de Laudos Diversos",
    "source": "sia",
-   "n_files": 6073,
-   "total_size": 3264228762,
+   "n_files": 6100,
+   "total_size": 3291925132,
    "partition_n_ufs": 27,
    "partition_period_start": "2008-01",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 225,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 226,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-19T15:38:00"
+   "latest_update": "2026-12-21T16:27:00"
   },
   "sia-am": {
    "name": "APAC de Medicamentos",
    "source": "sia",
-   "n_files": 6013,
-   "total_size": 18932111252,
+   "n_files": 6040,
+   "total_size": 19227977004,
    "partition_n_ufs": 27,
    "partition_period_start": "2008-01",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 225,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 226,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-19T15:38:00"
+   "latest_update": "2026-12-21T16:28:00"
   },
   "sia-an": {
    "name": "APAC de Nefrologia",
@@ -363,62 +363,62 @@
   "sia-aq": {
    "name": "APAC de Quimioterapia",
    "source": "sia",
-   "n_files": 6033,
-   "total_size": 5123663976,
+   "n_files": 6061,
+   "total_size": 5164760938,
    "partition_n_ufs": 27,
    "partition_period_start": "2008-01",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 225,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 226,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-19T15:38:00"
+   "latest_update": "2026-12-21T16:28:00"
   },
   "sia-ar": {
    "name": "APAC de Radioterapia",
    "source": "sia",
-   "n_files": 5517,
-   "total_size": 361027212,
+   "n_files": 5544,
+   "total_size": 362371548,
    "partition_n_ufs": 26,
    "partition_period_start": "2008-01",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 225,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 226,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-19T15:38:00"
+   "latest_update": "2026-12-21T16:28:00"
   },
   "sia-atd": {
    "name": "APAC de Tratamento Dialítico",
    "source": "sia",
-   "n_files": 3938,
-   "total_size": 1065043151,
+   "n_files": 3965,
+   "total_size": 1073555281,
    "partition_n_ufs": 27,
    "partition_period_start": "2014-08",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 146,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 147,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-19T15:39:00"
+   "latest_update": "2026-12-21T16:28:00"
   },
   "sia-pa": {
    "name": "Produção Ambulatorial",
    "source": "sia",
-   "n_files": 10898,
-   "total_size": 223525804313,
+   "n_files": 10939,
+   "total_size": 227412784425,
    "partition_n_ufs": 27,
    "partition_period_start": "1994-07",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 387,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 388,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-19T15:52:00"
+   "latest_update": "2026-12-21T16:42:00"
   },
   "sia-ps": {
    "name": "Psicossocial",
    "source": "sia",
-   "n_files": 4448,
-   "total_size": 3315355264,
+   "n_files": 4474,
+   "total_size": 3388659492,
    "partition_n_ufs": 27,
    "partition_period_start": "2012-11",
-   "partition_period_end": "2026-09",
-   "partition_n_periods": 167,
+   "partition_period_end": "2026-10",
+   "partition_n_periods": 168,
    "partition_periodicity": "monthly",
-   "latest_update": "2026-11-19T15:53:00"
+   "latest_update": "2026-12-21T16:42:00"
   },
   "sia-sad": {
    "name": "Atenção Domiciliar",
@@ -712,13 +712,13 @@
    "name": "Febre de Chikungunya",
    "source": "sinan",
    "n_files": 13,
-   "total_size": 100986276,
+   "total_size": 100725850,
    "partition_n_ufs": 1,
    "partition_period_start": "2014",
    "partition_period_end": "2026",
    "partition_n_periods": 13,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-12-15T11:59:00"
+   "latest_update": "2026-12-22T08:14:00"
   },
   "sinan-cole": {
    "name": "Cólera",
@@ -748,13 +748,13 @@
    "name": "Dengue",
    "source": "sinan",
    "n_files": 27,
-   "total_size": 1078941156,
+   "total_size": 1079616676,
    "partition_n_ufs": 1,
    "partition_period_start": "2000",
    "partition_period_end": "2026",
    "partition_n_periods": 27,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-12-15T11:57:00"
+   "latest_update": "2026-12-22T08:12:00"
   },
   "sinan-derm": {
    "name": "Dermatoses ocupacionais",
@@ -1264,13 +1264,13 @@
    "name": "Zika Vírus",
    "source": "sinan",
    "n_files": 12,
-   "total_size": 14220917,
+   "total_size": 14229887,
    "partition_n_ufs": 1,
    "partition_period_start": "2015",
    "partition_period_end": "2026",
    "partition_n_periods": 12,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-12-07T15:46:00"
+   "latest_update": "2026-12-22T08:14:00"
   },
   "sinasc-dn": {
    "name": "Declarações de nascidos vivos",
