@@ -257,9 +257,9 @@
  {
   "filename": "RAIVBR24.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/FINAIS/RAIVBR24.dbc",
-  "datetime": "2026-06-02T12:22:00",
+  "datetime": "2026-12-24T11:22:00",
   "extension": "dbc",
-  "size": 4150,
+  "size": 4076,
   "dataset": "sinan-raiv",
   "partition": {
    "uf": "br",
@@ -272,9 +272,9 @@
  {
   "filename": "RAIVBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/RAIVBR25.dbc",
-  "datetime": "2026-06-02T12:22:00",
+  "datetime": "2026-12-24T11:22:00",
   "extension": "dbc",
-  "size": 4474,
+  "size": 4559,
   "dataset": "sinan-raiv",
   "partition": {
    "uf": "br",
@@ -287,9 +287,9 @@
  {
   "filename": "RAIVBR26.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/RAIVBR26.dbc",
-  "datetime": "2026-06-02T12:22:00",
+  "datetime": "2026-12-24T11:22:00",
   "extension": "dbc",
-  "size": 3590,
+  "size": 4049,
   "dataset": "sinan-raiv",
   "partition": {
    "uf": "br",

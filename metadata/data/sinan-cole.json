@@ -240,6 +240,36 @@
   "preliminary": false
  },
  {
+  "filename": "COLEBR23.dbc",
+  "full_path": "/dissemin/publicos/SINAN/DADOS/FINAIS/COLEBR23.dbc",
+  "datetime": "2026-12-22T09:30:00",
+  "extension": "dbc",
+  "size": 2923,
+  "dataset": "sinan-cole",
+  "partition": {
+   "uf": "br",
+   "year": 2023,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
+  "filename": "COLEBR24.dbc",
+  "full_path": "/dissemin/publicos/SINAN/DADOS/FINAIS/COLEBR24.dbc",
+  "datetime": "2026-12-24T08:00:00",
+  "extension": "dbc",
+  "size": 2923,
+  "dataset": "sinan-cole",
+  "partition": {
+   "uf": "br",
+   "year": 2024,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": false
+ },
+ {
   "filename": "COLEBR24.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/COLEBR24.dbc",
   "datetime": "2026-01-20T16:25:00",
@@ -257,13 +287,28 @@
  {
   "filename": "COLEBR25.dbc",
   "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/COLEBR25.dbc",
-  "datetime": "2026-01-20T16:25:00",
+  "datetime": "2026-12-24T08:00:00",
   "extension": "dbc",
   "size": 2923,
   "dataset": "sinan-cole",
   "partition": {
    "uf": "br",
    "year": 2025,
+   "month": null,
+   "subpartition": null
+  },
+  "preliminary": true
+ },
+ {
+  "filename": "COLEBR26.dbc",
+  "full_path": "/dissemin/publicos/SINAN/DADOS/PRELIM/COLEBR26.dbc",
+  "datetime": "2026-12-24T08:00:00",
+  "extension": "dbc",
+  "size": 2923,
+  "dataset": "sinan-cole",
+  "partition": {
+   "uf": "br",
+   "year": 2026,
    "month": null,
    "subpartition": null
   },

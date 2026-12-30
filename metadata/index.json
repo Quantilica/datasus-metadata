@@ -723,14 +723,14 @@
   "sinan-cole": {
    "name": "Cólera",
    "source": "sinan",
-   "n_files": 18,
-   "total_size": 49367,
+   "n_files": 21,
+   "total_size": 58136,
    "partition_n_ufs": 1,
    "partition_period_start": "2007",
-   "partition_period_end": "2025",
-   "partition_n_periods": 18,
+   "partition_period_end": "2026",
+   "partition_n_periods": 20,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-01-20T16:25:00"
+   "latest_update": "2026-12-24T08:00:00"
   },
   "sinan-coqu": {
    "name": "Coqueluche",
@@ -844,13 +844,13 @@
    "name": "Hanseníase",
    "source": "sinan",
    "n_files": 26,
-   "total_size": 60941117,
+   "total_size": 61298626,
    "partition_n_ufs": 1,
    "partition_period_start": "2001",
    "partition_period_end": "2026",
    "partition_n_periods": 26,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-09-29T15:31:00"
+   "latest_update": "2026-12-15T14:27:00"
   },
   "sinan-hant": {
    "name": "Hantavirose",
@@ -1084,13 +1084,13 @@
    "name": "Raiva",
    "source": "sinan",
    "n_files": 20,
-   "total_size": 163469,
+   "total_size": 163939,
    "partition_n_ufs": 1,
    "partition_period_start": "2007",
    "partition_period_end": "2026",
    "partition_n_periods": 20,
    "partition_periodicity": "yearly",
-   "latest_update": "2026-06-02T12:22:00"
+   "latest_update": "2026-12-24T11:22:00"
   },
   "sinan-rota": {
    "name": "Rotavírus",
